@@ -1,0 +1,2515 @@
+{
+ "format": "wave",
+ "corpus": "build/differential/corpus/wave/public",
+ "implementations": [
+  {
+   "name": "dr_wav",
+   "version": "0.14.5",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "libsndfile",
+   "version": "1.2.2",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "python-wave",
+   "version": "Python 3.14.7",
+   "language": "Python"
+  },
+  {
+   "name": "scipy",
+   "version": "scipy 1.18.1",
+   "language": "Python"
+  },
+  {
+   "name": "go-audio/wav",
+   "version": "1.1.0",
+   "language": "Go"
+  },
+  {
+   "name": "rust-hound",
+   "version": "3.5.1",
+   "language": "Rust"
+  },
+  {
+   "name": "rust-symphonia",
+   "version": "0.6.1",
+   "language": "Rust"
+  },
+  {
+   "name": "java-sound",
+   "version": "OpenJDK 27 (Homebrew)",
+   "language": "Java"
+  },
+  {
+   "name": "ffmpeg",
+   "version": "9.0.2 (Homebrew)",
+   "language": "C (system build)"
+  }
+ ],
+ "missing": [],
+ "distinct_files": 86,
+ "kinds": {
+  "unanimous": 40,
+  "split acceptance": 31,
+  "split values": 12,
+  "all reject": 3
+ },
+ "files": [
+  {
+   "files": [
+    "afsp/4ch.wav"
+   ],
+   "bytes": 1352316,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/6_Channel_ID.wav"
+   ],
+   "bytes": 3089060,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/8_Channel_ID.wav"
+   ],
+   "bytes": 9273320,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-Alaw-AFsp.wav"
+   ],
+   "bytes": 47210,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-symphonia"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-hound",
+    "scipy"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x6: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 6",
+    "rust-hound": "The wave format of the file is not supported.",
+    "scipy": "ValueError: Unknown wave file format: ALAW. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-AlawWE-AFsp.wav"
+   ],
+   "bytes": 47252,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "libsndfile"
+    ],
+    [
+     "go-audio/wav"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "go-audio/wav"
+     ],
+     "differs from the largest group in": "format"
+    }
+   ],
+   "rejected": [
+    "java-sound",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "python-wave": "Error: unknown extended format: 00000006-0000-0010-8000-00aa00389b71",
+    "rust-hound": "The wave format of the file is not supported.",
+    "rust-symphonia": "malformed stream: pcm: unexpected bits per sample",
+    "scipy": "ValueError: Unknown wave file format: ALAW. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-float32-AFsp.wav"
+   ],
+   "bytes": 188168,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x3: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 3"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-float32WE-AFsp.wav"
+   ],
+   "bytes": 188210,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ],
+    [
+     "go-audio/wav"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "go-audio/wav"
+     ],
+     "differs from the largest group in": "format"
+    }
+   ],
+   "rejected": [
+    "python-wave"
+   ],
+   "reject_messages": {
+    "python-wave": "Error: unknown extended format: 00000003-0000-0010-8000-00aa00389b71"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-float64-AFsp.wav"
+   ],
+   "bytes": 376112,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-hound"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x3: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 3",
+    "rust-hound": "Ill-formed WAVE file: bits per sample is not 32"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-float64WE-AFsp.wav"
+   ],
+   "bytes": 376154,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-hound"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "could not get sample decode func unhandled byte depth:64",
+    "python-wave": "Error: unknown extended format: 00000003-0000-0010-8000-00aa00389b71",
+    "rust-hound": "The sample has more bits than the destination type."
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-int12-AFsp.wav"
+   ],
+   "bytes": 94204,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "could not get sample decode func unhandled byte depth:12",
+    "rust-hound": "Ill-formed WAVE file: bits per sample is not a multiple of 8",
+    "rust-symphonia": "malformed stream: wav: bits per sample for fmt_pcm must be 8, 16, 24 or 32 bits"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-int12WE-AFsp.wav"
+   ],
+   "bytes": 94228,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "rust-hound"
+   ],
+   "reject_messages": {
+    "rust-hound": "The wave format of the file is not supported."
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-int16-AFsp.wav"
+   ],
+   "bytes": 94182,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-int16WE-AFsp.wav"
+   ],
+   "bytes": 94226,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-int24-AFsp.wav"
+   ],
+   "bytes": 141168,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-int24WE-AFsp.wav"
+   ],
+   "bytes": 141192,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-int32-AFsp.wav"
+   ],
+   "bytes": 188154,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-int32WE-AFsp.wav"
+   ],
+   "bytes": 188178,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-mulaw-AFsp.wav"
+   ],
+   "bytes": 47210,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-symphonia"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-hound",
+    "scipy"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x7: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 7",
+    "rust-hound": "The wave format of the file is not supported.",
+    "scipy": "ValueError: Unknown wave file format: MULAW. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-mulawWE-AFsp.wav"
+   ],
+   "bytes": 47252,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "libsndfile"
+    ],
+    [
+     "go-audio/wav"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "go-audio/wav"
+     ],
+     "differs from the largest group in": "format"
+    }
+   ],
+   "rejected": [
+    "java-sound",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "python-wave": "Error: unknown extended format: 00000007-0000-0010-8000-00aa00389b71",
+    "rust-hound": "The wave format of the file is not supported.",
+    "rust-symphonia": "unsupported feature: wav: unsupported fmt_ext sub-type",
+    "scipy": "ValueError: Unknown wave file format: MULAW. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-uint8-AFsp.wav"
+   ],
+   "bytes": 47196,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/M1F1-uint8WE-AFsp.wav"
+   ],
+   "bytes": 47240,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/Pmiscck.wav"
+   ],
+   "bytes": 66,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x7: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 7",
+    "rust-hound": "The wave format of the file is not supported.",
+    "rust-symphonia": "malformed stream: wav: malformed fmt_mulaw chunk",
+    "scipy": "ValueError: Unknown wave file format: MULAW. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/Ptjunk.wav"
+   ],
+   "bytes": 73,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x7: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 7",
+    "rust-hound": "The wave format of the file is not supported.",
+    "rust-symphonia": "malformed stream: wav: malformed fmt_mulaw chunk",
+    "scipy": "ValueError: Unknown wave file format: MULAW. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/addf8-Alaw-GW.wav"
+   ],
+   "bytes": 23948,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-symphonia"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-hound",
+    "scipy"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x6: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 6",
+    "rust-hound": "The wave format of the file is not supported.",
+    "scipy": "ValueError: Unknown wave file format: ALAW. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/addf8-GSM-GW.wav"
+   ],
+   "bytes": 5018,
+   "kind": "split values",
+   "groups": [
+    [
+     "ffmpeg"
+    ],
+    [
+     "libsndfile"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "libsndfile"
+     ],
+     "differs from the largest group in": "frames"
+    }
+   ],
+   "rejected": [
+    "dr_wav",
+    "go-audio/wav",
+    "java-sound",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "dr_wav": "drwav_init_memory failed",
+    "go-audio/wav": "not a valid WAVE file",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "python-wave": "Error: unknown format: 49",
+    "rust-hound": "Ill-formed WAVE file: inconsistent fmt chunk",
+    "rust-symphonia": "unsupported feature: wav: unsupported wave format",
+    "scipy": "ValueError: Unknown wave file format: GSM610. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/addf8-mulaw-GW.wav"
+   ],
+   "bytes": 23948,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-symphonia"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-hound",
+    "scipy"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x7: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 7",
+    "rust-hound": "The wave format of the file is not supported.",
+    "scipy": "ValueError: Unknown wave file format: MULAW. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/drmapan.wav"
+   ],
+   "bytes": 844172,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/stereofl.wav"
+   ],
+   "bytes": 234278,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x3: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 3"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/stereol.wav"
+   ],
+   "bytes": 118200,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/truspech.wav"
+   ],
+   "bytes": 9370,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "ffmpeg"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "dr_wav",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "dr_wav": "dr_wav cannot decode format tag 0x22",
+    "go-audio/wav": "not a valid WAVE file",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "libsndfile": "Error in WAV/W64/RF64 file. Malformed 'fmt ' chunk.",
+    "python-wave": "Error: unknown format: 34",
+    "rust-hound": "Ill-formed WAVE file: inconsistent fmt chunk",
+    "rust-symphonia": "unsupported feature: wav: unsupported wave format",
+    "scipy": "ValueError: Unknown wave file format: DSPGROUP_TRUESPEECH. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "afsp/voxware.wav"
+   ],
+   "bytes": 2706,
+   "kind": "all reject",
+   "groups": [],
+   "differences": [],
+   "rejected": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "dr_wav": "drwav_init_memory failed",
+    "ffmpeg": "Error opening output files: Invalid argument",
+    "go-audio/wav": "not a valid WAVE file",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "libsndfile": "Error in WAV/W64/RF64 file. Malformed 'fmt ' chunk.",
+    "python-wave": "Error: unknown format: 6172",
+    "rust-hound": "Ill-formed WAVE file: inconsistent fmt chunk",
+    "rust-symphonia": "unsupported feature: wav: unsupported wave format",
+    "scipy": "ValueError: Unknown wave file format: VOXWARE_RT24_SPEECH. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "cpython/pluck-pcm16.wav"
+   ],
+   "bytes": 13370,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "cpython/pluck-pcm24-ext.wav"
+   ],
+   "bytes": 19922,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "cpython/pluck-pcm24.wav"
+   ],
+   "bytes": 19984,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "cpython/pluck-pcm32.wav"
+   ],
+   "bytes": 26598,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "cpython/pluck-pcm8.wav"
+   ],
+   "bytes": 6756,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/32bit.wav"
+   ],
+   "bytes": 352844,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/8bit.wav"
+   ],
+   "bytes": 88244,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/bass.wav"
+   ],
+   "bytes": 143786,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/bwf.wav"
+   ],
+   "bytes": 27074,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ],
+    [
+     "go-audio/wav"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "go-audio/wav"
+     ],
+     "differs from the largest group in": "frames"
+    }
+   ],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/dirty-kick-24b441k.wav"
+   ],
+   "bytes": 132136,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/flloop.wav"
+   ],
+   "bytes": 434838,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/kick-16b441k.wav"
+   ],
+   "bytes": 31692,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/kick.wav"
+   ],
+   "bytes": 9012,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/listChunkInHeader.wav"
+   ],
+   "bytes": 104196,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/listinfo.wav"
+   ],
+   "bytes": 176720,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/misaligned-chunk.wav"
+   ],
+   "bytes": 3441572,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "rust-hound"
+   ],
+   "reject_messages": {
+    "rust-hound": "Failed to read enough bytes."
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "go-audio/padded24b.wav"
+   ],
+   "bytes": 24908,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-symphonia"
+    ],
+    [
+     "go-audio/wav"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "go-audio/wav"
+     ],
+     "differs from the largest group in": "frames"
+    }
+   ],
+   "rejected": [
+    "rust-hound",
+    "scipy"
+   ],
+   "reject_messages": {
+    "rust-hound": "Ill-formed WAVE file: data chunk length is not a multiple of sample size",
+    "scipy": "ValueError: cannot reshape array of size 11140 into shape (3)"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/nonstandard-01.wav"
+   ],
+   "bytes": 808,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/nonstandard-02.wav"
+   ],
+   "bytes": 84,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/pcmwaveformat-16bit-44100Hz-mono-extra.wav"
+   ],
+   "bytes": 86,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/pcmwaveformat-16bit-44100Hz-mono.wav"
+   ],
+   "bytes": 52,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/pcmwaveformat-24bit-4byte-48kHz-stereo.wav"
+   ],
+   "bytes": 60,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-symphonia"
+    ],
+    [
+     "ffmpeg"
+    ],
+    [
+     "go-audio/wav"
+    ],
+    [
+     "rust-hound"
+    ],
+    [
+     "scipy"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "ffmpeg"
+     ],
+     "differs from the largest group in": "format"
+    },
+    {
+     "group": [
+      "go-audio/wav"
+     ],
+     "differs from the largest group in": "frames"
+    },
+    {
+     "group": [
+      "rust-hound"
+     ],
+     "differs from the largest group in": "samples"
+    },
+    {
+     "group": [
+      "scipy"
+     ],
+     "differs from the largest group in": "samples"
+    }
+   ],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/pcmwaveformat-8bit-44100Hz-mono.wav"
+   ],
+   "bytes": 48,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/pop.wav"
+   ],
+   "bytes": 268,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/waveformatex-16bit-44100Hz-mono-extra.wav"
+   ],
+   "bytes": 88,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/waveformatex-16bit-44100Hz-mono.wav"
+   ],
+   "bytes": 54,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/waveformatex-16bit-44100Hz-stereo.wav"
+   ],
+   "bytes": 62,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/waveformatex-8bit-11025Hz-mono.wav"
+   ],
+   "bytes": 50,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "dr_wav"
+   ],
+   "reject_messages": {
+    "dr_wav": "drwav_init_memory failed"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/waveformatex-ieeefloat-44100Hz-mono.wav"
+   ],
+   "bytes": 62,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x3: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 3"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/waveformatextensible-24bit-192kHz-mono.wav"
+   ],
+   "bytes": 80,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/waveformatextensible-24bit-4byte-48kHz-stereo.wav"
+   ],
+   "bytes": 84,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-symphonia",
+     "scipy"
+    ],
+    [
+     "ffmpeg"
+    ],
+    [
+     "rust-hound"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "ffmpeg"
+     ],
+     "differs from the largest group in": "format"
+    },
+    {
+     "group": [
+      "rust-hound"
+     ],
+     "differs from the largest group in": "samples"
+    }
+   ],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/waveformatextensible-32bit-48kHz-stereo.wav"
+   ],
+   "bytes": 84,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/waveformatextensible-ieeefloat-44100Hz-mono.wav"
+   ],
+   "bytes": 236,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ],
+    [
+     "go-audio/wav"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "go-audio/wav"
+     ],
+     "differs from the largest group in": "format"
+    }
+   ],
+   "rejected": [
+    "python-wave"
+   ],
+   "reject_messages": {
+    "python-wave": "Error: unknown extended format: 00000003-0000-0010-8000-00aa00389b71"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-1234Hz-le-1ch-10S-20bit-extra.wav"
+   ],
+   "bytes": 74,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "could not get sample decode func unhandled byte depth:20",
+    "rust-hound": "Ill-formed WAVE file: bits per sample is not a multiple of 8",
+    "rust-symphonia": "malformed stream: wav: bits per sample for fmt_pcm must be 8, 16, 24 or 32 bits"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-44100Hz-2ch-32bit-float-be.wav"
+   ],
+   "bytes": 3586,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "libsndfile",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "ffmpeg": "/var/folders/0z/2thdxjn91z99pnplfw0z40q40000gn/T/diff_ffmpeg_h23j379c/65.wav: Not yet implemented in FFmpeg, patches welcome",
+    "go-audio/wav": "RIFX - format not supported",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "python-wave": "Error: file does not start with RIFF id",
+    "rust-hound": "Ill-formed WAVE file: no RIFF tag found",
+    "rust-symphonia": "unsupported feature: core (probe): no suitable format reader found"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-44100Hz-2ch-32bit-float-le.wav"
+   ],
+   "bytes": 3586,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x3: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 3"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-44100Hz-be-1ch-4bytes.wav"
+   ],
+   "bytes": 17720,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "libsndfile",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "dr_wav": "dr_wav cannot decode format tag 0",
+    "ffmpeg": "/var/folders/0z/2thdxjn91z99pnplfw0z40q40000gn/T/diff_ffmpeg_h23j379c/67.wav: Not yet implemented in FFmpeg, patches welcome",
+    "go-audio/wav": "RIFX - format not supported",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "python-wave": "Error: file does not start with RIFF id",
+    "rust-hound": "Ill-formed WAVE file: no RIFF tag found",
+    "rust-symphonia": "unsupported feature: core (probe): no suitable format reader found"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-44100Hz-le-1ch-4bytes-early-eof-no-data.wav"
+   ],
+   "bytes": 72,
+   "kind": "all reject",
+   "groups": [],
+   "differences": [],
+   "rejected": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "dr_wav": "drwav_init_memory failed",
+    "ffmpeg": "/var/folders/0z/2thdxjn91z99pnplfw0z40q40000gn/T/diff_ffmpeg_h23j379c/68.wav: Invalid data found when processing input",
+    "go-audio/wav": "error reading chunk header - EOF",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "libsndfile": "Error in WAV file. No 'data' chunk marker.",
+    "python-wave": "Error: fmt chunk and/or data chunk missing",
+    "rust-hound": "Failed to read enough bytes.",
+    "rust-symphonia": "unexpected end of file",
+    "scipy": "ValueError: Unexpected end of file."
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-44100Hz-le-1ch-4bytes-early-eof.wav"
+   ],
+   "bytes": 1024,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "rust-hound": "Failed to read enough bytes.",
+    "rust-symphonia": "malformed stream: riff: chunk length exceeds parent (list) chunk length"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-44100Hz-le-1ch-4bytes-incomplete-chunk.wav"
+   ],
+   "bytes": 13,
+   "kind": "all reject",
+   "groups": [],
+   "differences": [],
+   "rejected": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "dr_wav": "drwav_init_memory failed",
+    "ffmpeg": "/var/folders/0z/2thdxjn91z99pnplfw0z40q40000gn/T/diff_ffmpeg_h23j379c/70.wav: Invalid data found when processing input",
+    "go-audio/wav": "not a valid WAVE file",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "libsndfile": "Error in WAV file. No 'data' chunk marker.",
+    "python-wave": "Error: fmt chunk and/or data chunk missing",
+    "rust-hound": "Failed to read enough bytes.",
+    "rust-symphonia": "unexpected end of file",
+    "scipy": "ValueError: Incomplete chunk ID: b'f'"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-44100Hz-le-1ch-4bytes-rf64.wav"
+   ],
+   "bytes": 17756,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "libsndfile",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "java-sound",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "RF64 - format not supported",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "python-wave": "Error: file does not start with RIFF id",
+    "rust-hound": "Ill-formed WAVE file: no RIFF tag found",
+    "rust-symphonia": "unsupported feature: core (probe): no suitable format reader found"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-44100Hz-le-1ch-4bytes.wav"
+   ],
+   "bytes": 17720,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "libsndfile",
+     "rust-hound",
+     "scipy"
+    ],
+    [
+     "java-sound",
+     "python-wave"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "java-sound",
+      "python-wave"
+     ],
+     "differs from the largest group in": "frames"
+    }
+   ],
+   "rejected": [
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "rust-symphonia": "malformed stream: riff: chunk length exceeds parent (list) chunk length"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-48000Hz-2ch-64bit-float-le-wavex.wav"
+   ],
+   "bytes": 7792,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-hound"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "could not get sample decode func unhandled byte depth:64",
+    "python-wave": "Error: unknown extended format: 00000003-0000-0010-8000-00aa00389b71",
+    "rust-hound": "The sample has more bits than the destination type."
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-be-3ch-5S-24bit.wav"
+   ],
+   "bytes": 90,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "libsndfile",
+     "scipy"
+    ],
+    [
+     "ffmpeg"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "ffmpeg"
+     ],
+     "differs from the largest group in": "samples"
+    }
+   ],
+   "rejected": [
+    "go-audio/wav",
+    "java-sound",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "RIFX - format not supported",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "python-wave": "Error: file does not start with RIFF id",
+    "rust-hound": "Ill-formed WAVE file: no RIFF tag found",
+    "rust-symphonia": "unsupported feature: core (probe): no suitable format reader found"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-le-1ch-1byte-ulaw.wav"
+   ],
+   "bytes": 70,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x7: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 7",
+    "rust-hound": "The wave format of the file is not supported.",
+    "rust-symphonia": "malformed stream: wav: malformed fmt_mulaw chunk",
+    "scipy": "ValueError: Unknown wave file format: MULAW. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-le-2ch-1byteu.wav"
+   ],
+   "bytes": 1644,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-le-3ch-5S-24bit-inconsistent.wav"
+   ],
+   "bytes": 90,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-symphonia"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "rust-hound",
+    "scipy"
+   ],
+   "reject_messages": {
+    "rust-hound": "Ill-formed WAVE file: sample bits exceeds size of sample",
+    "scipy": "ValueError: WAV header is invalid: nAvgBytesPerSec must equal product of nSamplesPerSec and nBlockAlign, but file has nSamplesPerSec = 8000, nBlockAlign = 4, an"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-le-3ch-5S-24bit-rf64.wav"
+   ],
+   "bytes": 126,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "libsndfile",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "java-sound",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "RF64 - format not supported",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "python-wave": "Error: file does not start with RIFF id",
+    "rust-hound": "Ill-formed WAVE file: no RIFF tag found",
+    "rust-symphonia": "unsupported feature: core (probe): no suitable format reader found"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-le-3ch-5S-24bit.wav"
+   ],
+   "bytes": 90,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-le-3ch-5S-36bit.wav"
+   ],
+   "bytes": 120,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "java-sound",
+     "python-wave",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "ffmpeg",
+    "go-audio/wav",
+    "libsndfile",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "ffmpeg": "Error opening output files: Invalid argument",
+    "go-audio/wav": "could not get sample decode func unhandled byte depth:36",
+    "libsndfile": "File contains data in an unimplemented format.",
+    "rust-hound": "Ill-formed WAVE file: bits per sample is not a multiple of 8",
+    "rust-symphonia": "malformed stream: wav: bits per sample for fmt_pcm must be 8, 16, 24 or 32 bits"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-le-3ch-5S-45bit.wav"
+   ],
+   "bytes": 134,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "java-sound",
+     "python-wave",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "ffmpeg",
+    "go-audio/wav",
+    "libsndfile",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "ffmpeg": "Error opening output files: Invalid argument",
+    "go-audio/wav": "could not get sample decode func unhandled byte depth:45",
+    "libsndfile": "File contains data in an unimplemented format.",
+    "rust-hound": "Ill-formed WAVE file: bits per sample is not a multiple of 8",
+    "rust-symphonia": "malformed stream: wav: bits per sample for fmt_pcm must be 8, 16, 24 or 32 bits"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-le-3ch-5S-53bit.wav"
+   ],
+   "bytes": 150,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "java-sound",
+     "python-wave",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "ffmpeg",
+    "go-audio/wav",
+    "libsndfile",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "ffmpeg": "Error opening output files: Invalid argument",
+    "go-audio/wav": "could not get sample decode func unhandled byte depth:53",
+    "libsndfile": "File contains data in an unimplemented format.",
+    "rust-hound": "Ill-formed WAVE file: bits per sample is not a multiple of 8",
+    "rust-symphonia": "malformed stream: wav: bits per sample for fmt_pcm must be 8, 16, 24 or 32 bits"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-le-3ch-5S-64bit.wav"
+   ],
+   "bytes": 164,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "java-sound",
+     "python-wave",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "ffmpeg",
+    "go-audio/wav",
+    "libsndfile",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "ffmpeg": "sample -2.168404344971009e-19 is not an int32 sample",
+    "go-audio/wav": "could not get sample decode func unhandled byte depth:64",
+    "libsndfile": "File contains data in an unimplemented format.",
+    "rust-hound": "integer samples wider than 32 bits",
+    "rust-symphonia": "malformed stream: wav: bits per sample for fmt_pcm must be 8, 16, 24 or 32 bits"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-le-4ch-9S-12bit.wav"
+   ],
+   "bytes": 116,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "could not get sample decode func unhandled byte depth:12",
+    "rust-hound": "Ill-formed WAVE file: bits per sample is not a multiple of 8",
+    "rust-symphonia": "malformed stream: wav: bits per sample for fmt_pcm must be 8, 16, 24 or 32 bits"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "scipy/test-8000Hz-le-5ch-9S-5bit.wav"
+   ],
+   "bytes": 89,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "libsndfile",
+     "python-wave",
+     "scipy"
+    ],
+    [
+     "java-sound"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "java-sound"
+     ],
+     "differs from the largest group in": "samples"
+    }
+   ],
+   "rejected": [
+    "go-audio/wav",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "not a valid WAVE file",
+    "rust-hound": "Ill-formed WAVE file: bits per sample is not a multiple of 8",
+    "rust-symphonia": "malformed stream: wav: bits per sample for fmt_pcm must be 8, 16, 24 or 32 bits"
+   },
+   "failed": {}
+  }
+ ]
+}

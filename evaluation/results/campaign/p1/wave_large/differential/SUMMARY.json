@@ -1,0 +1,456 @@
+{
+  "format": "wave_large",
+  "harness_sha256": "362c41c6620ca08c0c1033425014b37341e5672661e9f69f9dc976dfa2d0dcb5",
+  "units": 30,
+  "failed_units": [],
+  "distinct_inputs": 26981,
+  "implementations": [
+    {
+      "name": "dr_wav",
+      "version": "0.14.5",
+      "language": "C (ASan+UBSan)",
+      "seconds": 27.7
+    },
+    {
+      "name": "libsndfile",
+      "version": "1.2.2",
+      "language": "C (ASan+UBSan)",
+      "seconds": 28.7
+    },
+    {
+      "name": "python-wave",
+      "version": "Python 3.14.7",
+      "language": "Python",
+      "seconds": 28.2
+    },
+    {
+      "name": "scipy",
+      "version": "scipy 1.18.1",
+      "language": "Python",
+      "seconds": 55.3
+    },
+    {
+      "name": "go-audio/wav",
+      "version": "1.1.0",
+      "language": "Go",
+      "seconds": 27.0
+    },
+    {
+      "name": "rust-hound",
+      "version": "3.5.1",
+      "language": "Rust",
+      "seconds": 26.9
+    },
+    {
+      "name": "rust-symphonia",
+      "version": "0.6.1",
+      "language": "Rust",
+      "seconds": 27.5
+    },
+    {
+      "name": "java-sound",
+      "version": "system package",
+      "language": "Java",
+      "seconds": 38.4
+    },
+    {
+      "name": "ffmpeg",
+      "version": "system package",
+      "language": "C (system build)",
+      "seconds": 2446.6
+    }
+  ],
+  "missing": [],
+  "missing_allowed": false,
+  "agreeing_inputs": 10249,
+  "classes": [
+    {
+      "signature": "rust-hound: reject",
+      "inputs": 3998,
+      "dissent": [
+        [
+          "rust-hound",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "pcm8/extensible/mono": 77,
+        "pcm24/extensible/mono": 19,
+        "pcm32/waveformatex/mono": 137,
+        "pcm8/extensible/stereo": 128,
+        "pcm32/extensible/stereo": 29,
+        "pcm32/waveformatex/stereo": 163,
+        "pcm8/extensible/multichannel": 730,
+        "pcm16/extensible/multichannel": 477,
+        "pcm32/extensible/multichannel": 159,
+        "pcm32/waveformatex/multichannel": 1651,
+        "pcm16/extensible/mono": 73,
+        "pcm16/extensible/stereo": 54,
+        "pcm24/extensible/multichannel": 224,
+        "pcm24/extensible/stereo": 43,
+        "pcm32/extensible/mono": 34
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 24,
+        "fandango": 10
+      },
+      "class_shares": {
+        "fandango": 0.260479797979798,
+        "tablao": 0.24985962942167322,
+        "tablao-nopartition": 0.11678200692041522,
+        "tablao-noturns": 0.32
+      },
+      "example_hex": "524946463200000057415645666d742012000000010001002b7e0400acf81100040020000000646174610c00000018b6d340dad7a9f1ec696733"
+    },
+    {
+      "signature": "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject",
+      "inputs": 2665,
+      "dissent": [
+        [
+          "go-audio/wav",
+          "reject"
+        ],
+        [
+          "python-wave",
+          "reject"
+        ],
+        [
+          "rust-hound",
+          "reject"
+        ],
+        [
+          "scipy",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "alaw/waveformatex/mono": 101,
+        "mulaw/waveformatex/mono": 262,
+        "alaw/waveformatex/stereo": 96,
+        "mulaw/waveformatex/stereo": 113,
+        "alaw/waveformatex/multichannel": 1021,
+        "mulaw/waveformatex/multichannel": 1072
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 30,
+        "fandango": 7
+      },
+      "class_shares": {
+        "fandango": 0.1303030303030303,
+        "tablao": 0.10005614823133072,
+        "tablao-nopartition": 0.092560553633218,
+        "tablao-noturns": 0.07055555555555555
+      },
+      "example_hex": "524946463400000057415645666d7420120000000600010000000100000001000100080000006661637404000000010000006461746101000000e100"
+    },
+    {
+      "signature": "ffmpeg: frames; rust-hound: reject",
+      "inputs": 2414,
+      "dissent": [
+        [
+          "ffmpeg",
+          "frames"
+        ],
+        [
+          "rust-hound",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "pcm16/extensible/mono": 69,
+        "pcm16/extensible/stereo": 129,
+        "pcm24/extensible/stereo": 85,
+        "pcm24/extensible/multichannel": 572,
+        "pcm32/extensible/multichannel": 623,
+        "pcm16/extensible/multichannel": 512,
+        "pcm32/extensible/mono": 139,
+        "pcm32/extensible/stereo": 233,
+        "pcm24/extensible/mono": 52
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 23,
+        "fandango": 5
+      },
+      "class_shares": {
+        "fandango": 0.11212121212121212,
+        "tablao": 0.14991577765300393,
+        "tablao-nopartition": 0.06487889273356401,
+        "tablao-noturns": 0.21366666666666667
+      },
+      "example_hex": "524946465000000057415645666d742028000000feff020010a4010080200d000800200016000a00030000000100000000001000800000aa00389b71666163740400000001000000646174610800000000ce23a5a1a4b30f"
+    },
+    {
+      "signature": "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+      "inputs": 2230,
+      "dissent": [
+        [
+          "dr_wav",
+          "accepts"
+        ],
+        [
+          "ffmpeg",
+          "accepts"
+        ],
+        [
+          "libsndfile",
+          "accepts"
+        ]
+      ],
+      "classes": {
+        "alaw/extensible/mono": 144,
+        "mulaw/extensible/mono": 143,
+        "alaw/extensible/stereo": 134,
+        "mulaw/extensible/stereo": 137,
+        "alaw/extensible/multichannel": 842,
+        "mulaw/extensible/multichannel": 830
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 3
+      },
+      "class_shares": {
+        "fandango": 0.0,
+        "tablao": 0.10005614823133072,
+        "tablao-nopartition": 0.0034602076124567475,
+        "tablao-noturns": 0.14833333333333334
+      },
+      "example_hex": "524946464a00000057415645666d742028000000feff0100759d0100759d01000100080016000800000000000700000000001000800000aa00389b716661637404000000010000006461746101000000eb00"
+    },
+    {
+      "signature": "go-audio/wav: reject; python-wave: reject",
+      "inputs": 2143,
+      "dissent": [
+        [
+          "go-audio/wav",
+          "reject"
+        ],
+        [
+          "python-wave",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "float32/waveformatex/mono": 121,
+        "float32/extensible/mono": 146,
+        "float32/waveformatex/stereo": 110,
+        "float32/extensible/stereo": 148,
+        "float32/waveformatex/multichannel": 863,
+        "float32/extensible/multichannel": 755
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 25,
+        "fandango": 3
+      },
+      "class_shares": {
+        "fandango": 0.03396464646464646,
+        "tablao": 0.10016844469399214,
+        "tablao-nopartition": 0.05795847750865052,
+        "tablao-noturns": 0.10166666666666667
+      },
+      "example_hex": "524946463600000057415645666d7420120000000300010000000100000004000400200000006661637404000000010000006461746104000000fbb9fd8d"
+    },
+    {
+      "signature": "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+      "inputs": 2013,
+      "dissent": [
+        [
+          "go-audio/wav",
+          "reject"
+        ],
+        [
+          "python-wave",
+          "reject"
+        ],
+        [
+          "rust-hound",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "float64/waveformatex/mono": 123,
+        "float64/extensible/mono": 165,
+        "float64/waveformatex/stereo": 168,
+        "float64/extensible/stereo": 161,
+        "float64/waveformatex/multichannel": 617,
+        "float64/extensible/multichannel": 779
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 28,
+        "fandango": 1
+      },
+      "class_shares": {
+        "fandango": 0.007575757575757576,
+        "tablao": 0.09994385176866928,
+        "tablao-nopartition": 0.07785467128027682,
+        "tablao-noturns": 0.10811111111111112
+      },
+      "example_hex": "524946463a00000057415645666d7420120000000300010000000200000010000800400000006661637404000000010000006461746108000000c43d620c94f7afd3"
+    },
+    {
+      "signature": "go-audio/wav: frames",
+      "inputs": 810,
+      "dissent": [
+        [
+          "go-audio/wav",
+          "frames"
+        ]
+      ],
+      "classes": {
+        "pcm8/waveformat/mono": 48,
+        "pcm24/waveformat/mono": 207,
+        "pcm24/waveformatex/mono": 61,
+        "pcm8/waveformatex/mono": 485,
+        "pcm8/extensible/mono": 8,
+        "pcm24/extensible/mono": 1
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 9,
+        "fandango": 3
+      },
+      "class_shares": {
+        "fandango": 0.12234848484848485,
+        "tablao": 0.04042672655811342,
+        "tablao-nopartition": 0.009515570934256055,
+        "tablao-noturns": 0.042
+      },
+      "example_hex": "524946462600000057415645666d7420100000000100010080730000807300000100080064617461010000000b00"
+    },
+    {
+      "signature": "ffmpeg: bits; rust-hound: reject",
+      "inputs": 282,
+      "dissent": [
+        [
+          "ffmpeg",
+          "bits"
+        ],
+        [
+          "rust-hound",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "pcm32/extensible/multichannel": 7,
+        "pcm32/extensible/mono": 1,
+        "pcm24/extensible/multichannel": 274
+      },
+      "units_exposing": {
+        "tablao": 3,
+        "tablao-nopartition": 3,
+        "tablao-noturns": 2,
+        "fandango": 1
+      },
+      "class_shares": {
+        "fandango": 0.04583333333333333,
+        "tablao": 0.07973048848961257,
+        "tablao-nopartition": 0.025951557093425604,
+        "tablao-noturns": 0.11666666666666667
+      },
+      "example_hex": "524946465000000057415645666d742028000000feff0100f83d0100e0f704000400200016001500000000000100000000001000800000aa00389b7166616374040000000200000064617461080000004c5a72ab5f794485"
+    },
+    {
+      "signature": "go-audio/wav: frames; rust-hound: reject",
+      "inputs": 73,
+      "dissent": [
+        [
+          "go-audio/wav",
+          "frames"
+        ],
+        [
+          "rust-hound",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "pcm24/extensible/mono": 18,
+        "pcm8/extensible/mono": 55
+      },
+      "units_exposing": {
+        "tablao-noturns": 20,
+        "tablao": 21
+      },
+      "class_shares": {
+        "fandango": 0.0,
+        "tablao": 0.01347557551937114,
+        "tablao-nopartition": 0.0017301038062283738,
+        "tablao-noturns": 0.02011111111111111
+      },
+      "example_hex": "524946464c00000057415645666d742028000000feff01005b1b02005b1b02000100080016000400040000000100000000001000800000aa00389b716661637404000000030000006461746103000000c0d2c400"
+    },
+    {
+      "signature": "ffmpeg: frames; go-audio/wav: frames; rust-hound: reject",
+      "inputs": 61,
+      "dissent": [
+        [
+          "ffmpeg",
+          "frames"
+        ],
+        [
+          "go-audio/wav",
+          "frames"
+        ],
+        [
+          "rust-hound",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "pcm24/extensible/mono": 61
+      },
+      "units_exposing": {
+        "tablao": 20,
+        "tablao-noturns": 23
+      },
+      "class_shares": {
+        "fandango": 0.0,
+        "tablao": 0.00673778775968557,
+        "tablao-nopartition": 0.0,
+        "tablao-noturns": 0.010222222222222223
+      },
+      "example_hex": "524946465200000057415645666d742028000000feff010076620100622704000300180016000900040000000100000000001000800000aa00389b7166616374040000000300000064617461090000001fd5c4a4e2e25300ab00"
+    },
+    {
+      "signature": "ffmpeg: format; rust-hound: samples",
+      "inputs": 43,
+      "dissent": [
+        [
+          "ffmpeg",
+          "format"
+        ],
+        [
+          "rust-hound",
+          "samples"
+        ]
+      ],
+      "classes": {
+        "pcm32/extensible/multichannel": 26,
+        "pcm32/extensible/stereo": 14,
+        "pcm32/extensible/mono": 3
+      },
+      "units_exposing": {
+        "tablao": 15,
+        "tablao-noturns": 10,
+        "fandango": 1
+      },
+      "class_shares": {
+        "fandango": 0.02537878787878788,
+        "tablao": 0.04997192588433464,
+        "tablao-nopartition": 0.02162629757785467,
+        "tablao-noturns": 0.07155555555555555
+      },
+      "example_hex": "524946465000000057415645666d742028000000feff0200ed2f0000687f01000800200016001800030000000100000000001000800000aa00389b71666163740400000001000000646174610800000065ce23a5a1a4b30f"
+    }
+  ]
+}

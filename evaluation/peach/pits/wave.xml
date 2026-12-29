@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+WAVE as specs/wave_large.fan describes it, as a Peach 3 pit.
+
+Every choice the specification leaves free is a mutable field: an alternative between values is
+a number or string with a ValidValues hint (its legal values, which Peach's ValidValuesMutator
+draws from), and an optional part is an element with minOccurs 0 that Peach's array mutators can
+add or remove. Every field the specification fixes or derives is immutable: the chunk IDs and
+the GUID tail are constants, sizes and counts are relations, and byte rate, block align, the
+fact chunk's frame count, the bytes that complete the last frame and a cue point's position are
+fixups (fixups.py). The defaults are the specification's first alternatives: PCM, one channel,
+8 bits, a 16-byte fmt chunk, no fact, LIST or cue chunk, and one sample byte.
+
+Left out: the ICRD date item of the LIST chunk (a text item with its own date syntax), which
+decides no class. Peach 3 has no mutator that switches a Choice, so the pit uses none.
+-->
+<Peach xmlns="http://peachfuzzer.com/2012/Peach">
+  <Import import="fixups"/>
+
+  <DataModel name="Wave">
+    <String name="riff_id" value="RIFF" mutable="false"/>
+    <Number name="riff_size" size="32" endian="little" mutable="false">
+      <Relation type="size" of="riff_body"/>
+    </Number>
+    <Block name="riff_body">
+      <String name="wave_id" value="WAVE" mutable="false"/>
+
+      <Block name="fmt_chunk">
+        <String name="fmt_id" value="fmt " mutable="false"/>
+        <Number name="fmt_size" size="32" endian="little" mutable="false">
+          <Relation type="size" of="fmt_body"/>
+        </Number>
+        <Block name="fmt_body">
+          <!-- PCM, IEEE float, A-law, mu-law, or WAVE_FORMAT_EXTENSIBLE -->
+          <Number name="format_tag" size="16" endian="little" value="1">
+            <Hint name="ValidValues" value="1;3;6;7;65534"/>
+          </Number>
+          <Number name="channels" size="16" endian="little" value="1">
+            <Hint name="ValidValues" value="1;2;3;4;5;6;7;8"/>
+          </Number>
+          <Number name="sample_rate" size="32" endian="little" value="8000"/>
+          <Number name="byte_rate" size="32" endian="little" mutable="false">
+            <Fixup class="ScriptFixup">
+              <Param name="class" value="fixups.WaveByteRate"/>
+              <Param name="ref" value="Wave"/>
+            </Fixup>
+          </Number>
+          <Number name="block_align" size="16" endian="little" mutable="false">
+            <Fixup class="ScriptFixup">
+              <Param name="class" value="fixups.WaveBlockAlign"/>
+              <Param name="ref" value="Wave"/>
+            </Fixup>
+          </Number>
+          <Number name="bits" size="16" endian="little" value="8">
+            <Hint name="ValidValues" value="8;16;24;32;64"/>
+          </Number>
+          <!-- absent (WAVEFORMAT), 0 (WAVEFORMATEX) or 22 (WAVEFORMATEXTENSIBLE) -->
+          <Number name="cb_size" size="16" endian="little" value="0" minOccurs="0" maxOccurs="1">
+            <Hint name="ValidValues" value="0;22"/>
+          </Number>
+          <Block name="extension" minOccurs="0" maxOccurs="1">
+            <Number name="valid_bits" size="16" endian="little" value="8"/>
+            <Number name="channel_mask" size="32" endian="little" value="0">
+              <Hint name="ValidValues" value="0;4;3;7;51;55;63;319;1599"/>
+            </Number>
+            <Number name="sub_format" size="16" endian="little" value="1">
+              <Hint name="ValidValues" value="1;3;6;7"/>
+            </Number>
+            <Blob name="guid_tail" valueType="hex" mutable="false"
+                  value="00 00 00 00 10 00 80 00 00 aa 00 38 9b 71"/>
+          </Block>
+        </Block>
+      </Block>
+
+      <Block name="fact" minOccurs="0" maxOccurs="1">
+        <String name="fact_id" value="fact" mutable="false"/>
+        <Number name="fact_size" size="32" endian="little" value="4" mutable="false"/>
+        <Number name="sample_length" size="32" endian="little" mutable="false">
+          <Fixup class="ScriptFixup">
+            <Param name="class" value="fixups.WaveFrames"/>
+            <Param name="ref" value="Wave"/>
+          </Fixup>
+        </Number>
+      </Block>
+
+      <Block name="info_list" minOccurs="0" maxOccurs="1">
+        <String name="list_id" value="LIST" mutable="false"/>
+        <Number name="list_size" size="32" endian="little" mutable="false">
+          <Relation type="size" of="list_body"/>
+        </Number>
+        <Block name="list_body">
+          <String name="info_id" value="INFO" mutable="false"/>
+          <Block name="info_item" minOccurs="1" maxOccurs="4">
+            <String name="item_id" value="IARL">
+              <Hint name="ValidValues" value="IARL;IART;ICMS;ICMT;ICOP;ICRP;IDIM;IDPI;IENG;IGNR;IKEY;ILGT;IMED;INAM;IPLT;IPRD;ISBJ;ISFT;ISHP;ISRC;ISRF;ITCH"/>
+            </String>
+            <Number name="item_size" size="32" endian="little" mutable="false">
+              <Relation type="size" of="item_text"/>
+            </Number>
+            <Block name="item_text">
+              <String name="text" value=""/>
+              <Number name="nul" size="8" value="0" mutable="false"/>
+            </Block>
+            <Padding name="item_pad" alignment="16"/>
+          </Block>
+        </Block>
+      </Block>
+
+      <Block name="cue_chunk" minOccurs="0" maxOccurs="1">
+        <String name="cue_id" value="cue " mutable="false"/>
+        <Number name="cue_size" size="32" endian="little" mutable="false">
+          <Relation type="size" of="cue_body"/>
+        </Number>
+        <Block name="cue_body">
+          <Number name="cue_count" size="32" endian="little" mutable="false">
+            <Relation type="count" of="cue_point"/>
+          </Number>
+          <Block name="cue_point" minOccurs="1" maxOccurs="4">
+            <Number name="point_id" size="32" endian="little" value="0"/>
+            <Number name="position" size="32" endian="little" mutable="false">
+              <Fixup class="ScriptFixup">
+                <Param name="class" value="fixups.CopyNumber"/>
+                <Param name="ref" value="cue_offset"/>
+              </Fixup>
+            </Number>
+            <String name="cue_chunk_id" value="data" mutable="false"/>
+            <Number name="chunk_start" size="32" endian="little" value="0" mutable="false"/>
+            <Number name="block_start" size="32" endian="little" value="0" mutable="false"/>
+            <Number name="cue_offset" size="32" endian="little" value="0"/>
+          </Block>
+        </Block>
+      </Block>
+
+      <Block name="data_chunk">
+        <String name="data_id" value="data" mutable="false"/>
+        <Number name="data_size" size="32" endian="little" mutable="false">
+          <Relation type="size" of="frames"/>
+        </Number>
+        <Block name="frames">
+          <Blob name="samples" valueType="hex" value="00"/>
+          <Blob name="frame_fill" mutable="false">
+            <Fixup class="ScriptFixup">
+              <Param name="class" value="fixups.WaveFrameFill"/>
+              <Param name="ref" value="Wave"/>
+            </Fixup>
+          </Blob>
+        </Block>
+        <Padding name="data_pad" alignment="16"/>
+      </Block>
+    </Block>
+  </DataModel>
+
+  <StateModel name="Write" initialState="Write">
+    <State name="Write">
+      <Action type="output">
+        <DataModel ref="Wave"/>
+      </Action>
+    </State>
+  </StateModel>
+
+  <Test name="Default">
+    <StateModel ref="Write"/>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.wav"/>
+    </Publisher>
+  </Test>
+
+  <!-- Peach restricted to the choices the specification leaves free: without the mutators
+       that remove, duplicate or swap elements, which break the structure the specification
+       fixes (optional parts still come and go through the array mutators). -->
+  <Test name="Free">
+    <StateModel ref="Write"/>
+    <Mutators mode="exclude">
+      <Mutator class="DataElementRemoveMutator"/>
+      <Mutator class="DataElementDuplicateMutator"/>
+      <Mutator class="DataElementSwapNearNodesMutator"/>
+    </Mutators>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.wav"/>
+    </Publisher>
+  </Test>
+</Peach>

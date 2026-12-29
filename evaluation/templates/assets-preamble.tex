@@ -1,0 +1,27 @@
+\usepackage[T1]{fontenc}
+% IEEEtran's text font, so that the widths are the paper's
+\renewcommand{\rmdefault}{ptm}
+\usepackage{inconsolata}
+\pdfmapfile{+zi4.map}
+\usepackage[table]{xcolor}
+\usepackage{amsmath,xspace,graphicx,caption,adjustbox,listings,booktabs,tabularx,siunitx,lineno,tikz,pgfplots}
+\usetikzlibrary{arrows.meta,positioning,shapes.multipart,shapes.geometric,calc,backgrounds,fit,patterns,decorations.pathreplacing}
+\pgfplotsset{compat=1.18}
+\sisetup{group-separator={,},group-minimum-digits=4}
+\newcommand{\toolname}[1]{\textup{\textsc{#1}}\xspace}
+\newcommand{\tablao}{\toolname{Tablao}}
+\newcommand{\fandango}{\toolname{Fandango}}
+\newcommand{\peach}{\toolname{Peach}}
+\newcommand{\noturns}{\toolname{TablaoNoTurns}}
+\newcommand{\nopart}{\toolname{TablaoNoPart}}
+\newcommand{\Sbpt}{Language-based partition testing\xspace}
+\newcommand{\cref}[1]{Figure~1}
+\definecolor{accent}{RGB}{166,220,234}         % box and highlight tint
+\colorlet{tableheader}{accent!25}
+\definecolor{grammarnonterm}{RGB}{30,110,140}  % nonterminals, borders
+\definecolor{grammarlogic}{RGB}{110,120,130}   % keywords
+\definecolor{grammarterm}{RGB}{75,75,75}       % terminals
+\definecolor{classfill}{RGB}{113,194,107}      % a class of the input domain
+\definecolor{classdark}{RGB}{46,125,50}        % class outline, class-coded tokens
+\definecolor{tablaocolor}{RGB}{28,132,180}     % Tablao in result plots
+\definecolor{basecolor}{RGB}{238,123,69}       % baselines in result plots

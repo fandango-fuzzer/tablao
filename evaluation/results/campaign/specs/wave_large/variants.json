@@ -1,0 +1,92 @@
+{
+ "subject": "wave_large",
+ "split_symbols": [
+  "<fmt_body>",
+  "<encoding>",
+  "<cb_size>",
+  "<bits>"
+ ],
+ "fields": [
+  [
+   "<fmt_body>",
+   false
+  ],
+  [
+   "<encoding>",
+   true
+  ],
+  [
+   "<cb_size>",
+   true
+  ],
+  [
+   "<bits>",
+   true
+  ]
+ ],
+ "k": 60,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "variants": {
+  "original": {
+   "kind": "original",
+   "sha256": "14131a42792b37c64fe89a79dfabccd4a8bc7496ad71cf3a1cf24752afc761ca"
+  },
+  "reorder": {
+   "kind": "rewrite",
+   "sha256": "3df69832733b960f7b5e26c2bc35727c5cb604902f8801feb3136b74a4cf552b"
+  },
+  "membership": {
+   "kind": "rewrite",
+   "sha256": "1e71a772a4dd99dd399e455780b612fed08ba94ea9468407a998133ee7e12460"
+  },
+  "disjunction": {
+   "kind": "rewrite",
+   "sha256": "93c95fbc6c97f0ab78a3cdd0ab6fac20aee1d9d695736c44c1af412c4d6dc83b"
+  },
+  "inline": {
+   "kind": "rewrite",
+   "sha256": "e343facc8da2cd9cab91e669ee40e56692dd62a65c53fe404d0465203619ff85"
+  },
+  "combined": {
+   "kind": "rewrite",
+   "sha256": "97595d06d56f2ebb8a09ec364cfbacc9069f0469719ffa750d0d8d5f2ab2ac25"
+  }
+ },
+ "not_widened": [
+  "<fmt_body>",
+  "<encoding>",
+  "<cb_size>",
+  "<bits>"
+ ]
+}

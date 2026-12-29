@@ -1,0 +1,2868 @@
+{
+ "format": "wave",
+ "corpus": "build/differential/corpus/handmade/wave",
+ "implementations": [
+  {
+   "name": "dr_wav",
+   "version": "0.14.5",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "libsndfile",
+   "version": "1.2.2",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "python-wave",
+   "version": "Python 3.14.7",
+   "language": "Python"
+  },
+  {
+   "name": "scipy",
+   "version": "scipy 1.18.1",
+   "language": "Python"
+  },
+  {
+   "name": "go-audio/wav",
+   "version": "1.1.0",
+   "language": "Go"
+  },
+  {
+   "name": "rust-hound",
+   "version": "3.5.1",
+   "language": "Rust"
+  },
+  {
+   "name": "rust-symphonia",
+   "version": "0.6.1",
+   "language": "Rust"
+  },
+  {
+   "name": "java-sound",
+   "version": "OpenJDK 27 (Homebrew)",
+   "language": "Java"
+  },
+  {
+   "name": "ffmpeg",
+   "version": "9.0.2 (Homebrew)",
+   "language": "C (system build)"
+  }
+ ],
+ "missing": [],
+ "distinct_files": 114,
+ "kinds": {
+  "unanimous": 103,
+  "split acceptance": 8,
+  "split values": 3
+ },
+ "files": [
+  {
+   "files": [
+    "extensible-16bit-1ch-1blocks-extremes.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-1ch-1blocks-ramp.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-1ch-4blocks-extremes.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-1ch-4blocks-ramp.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-1ch-mask0.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-1ch-mask1.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-1ch-mask2.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-1ch-mask3.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-1ch-mask3f.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-1ch-mask4.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-1ch-mask80000000.wav"
+   ],
+   "bytes": 116,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "rust-symphonia": "unsupported feature: wav: too many channels in mask for fmt_ext"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-1ch-maskffffffff.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-1blocks-extremes.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-1blocks-ramp.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-4blocks-extremes.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-4blocks-ramp.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-mask0.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-mask1.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-mask2.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-mask3.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-mask3f.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-mask4.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-mask80000000.wav"
+   ],
+   "bytes": 116,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "rust-symphonia": "unsupported feature: wav: too many channels in mask for fmt_ext"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-2ch-maskffffffff.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-16bit-zeros.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-1ch-1blocks-extremes.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-1ch-1blocks-ramp.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-1ch-4blocks-extremes.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-1ch-4blocks-ramp.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-2ch-1blocks-extremes.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-2ch-1blocks-ramp.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-2ch-4blocks-extremes.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-2ch-4blocks-ramp.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-rate11025.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-rate16000.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-rate22050.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-rate44100.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-rate48000.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-rate8000.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-24bit-zeros.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-32bit-1ch-1blocks-extremes.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-32bit-1ch-1blocks-ramp.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-32bit-1ch-4blocks-extremes.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-32bit-1ch-4blocks-ramp.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-32bit-1ch-mask-ffffffff.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-32bit-2ch-1blocks-extremes.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-32bit-2ch-1blocks-ramp.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-32bit-2ch-4blocks-extremes.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-32bit-2ch-4blocks-ramp.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-32bit-zeros.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-8bit-1ch-1blocks-extremes.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-8bit-1ch-1blocks-ramp.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-8bit-1ch-4blocks-extremes.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-8bit-1ch-4blocks-ramp.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-8bit-2ch-1blocks-extremes.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-8bit-2ch-1blocks-ramp.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-8bit-2ch-4blocks-extremes.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-8bit-2ch-4blocks-ramp.wav"
+   ],
+   "bytes": 164,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-8bit-2ch-mask0.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "extensible-8bit-zeros.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-12bit-pcm.wav"
+   ],
+   "bytes": 60,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "could not get sample decode func unhandled byte depth:12",
+    "rust-hound": "Ill-formed WAVE file: bits per sample is not a multiple of 8",
+    "rust-symphonia": "malformed stream: wav: bits per sample for fmt_pcm must be 8, 16, 24 or 32 bits"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-20bit-in-24bit-valid20.wav"
+   ],
+   "bytes": 92,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "rust-hound"
+   ],
+   "reject_messages": {
+    "rust-hound": "The wave format of the file is not supported."
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-24bit-in-32bit-valid24.wav"
+   ],
+   "bytes": 100,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-symphonia",
+     "scipy"
+    ],
+    [
+     "ffmpeg"
+    ],
+    [
+     "rust-hound"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "ffmpeg"
+     ],
+     "differs from the largest group in": "format"
+    },
+    {
+     "group": [
+      "rust-hound"
+     ],
+     "differs from the largest group in": "samples"
+    }
+   ],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-3ch-24bit.wav"
+   ],
+   "bytes": 116,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-data-size-beyond-file.wav"
+   ],
+   "bytes": 68,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "rust-hound": "Failed to read enough bytes.",
+    "rust-symphonia": "malformed stream: riff: chunk length exceeds parent (list) chunk length"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-float32-extensible.wav"
+   ],
+   "bytes": 100,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ],
+    [
+     "go-audio/wav"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "go-audio/wav"
+     ],
+     "differs from the largest group in": "format"
+    }
+   ],
+   "rejected": [
+    "python-wave"
+   ],
+   "reject_messages": {
+    "python-wave": "Error: unknown extended format: 00000003-0000-0010-8000-00aa00389b71"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-float32.wav"
+   ],
+   "bytes": 76,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x3: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 3"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-float64.wav"
+   ],
+   "bytes": 76,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-hound"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "format tag 0x3: go-audio/wav decodes integer PCM only",
+    "python-wave": "Error: unknown format: 3",
+    "rust-hound": "Ill-formed WAVE file: bits per sample is not 32"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-junk-after-data.wav"
+   ],
+   "bytes": 80,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-list-chunk-before-data.wav"
+   ],
+   "bytes": 80,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-odd-data-8bit.wav"
+   ],
+   "bytes": 48,
+   "kind": "split values",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ],
+    [
+     "go-audio/wav"
+    ]
+   ],
+   "differences": [
+    {
+     "group": [
+      "go-audio/wav"
+     ],
+     "differs from the largest group in": "frames"
+    }
+   ],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-pcm-fmt18-cbsize0.wav"
+   ],
+   "bytes": 70,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "outside-riff-size-zero.wav"
+   ],
+   "bytes": 68,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "java-sound",
+     "libsndfile",
+     "rust-hound"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "go-audio/wav",
+    "python-wave",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "go-audio/wav": "not a valid WAVE file",
+    "python-wave": "Error: not a WAVE file",
+    "rust-symphonia": "malformed stream: wav: invalid riff length"
+   },
+   "failed": {
+    "scipy": "crash: python UnboundLocalError: cannot access local variable 'fs' where it is not associated with a value"
+   }
+  },
+  {
+   "files": [
+    "pcm-16bit-1ch-1blocks-extremes.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-1ch-1blocks-ramp.wav",
+    "pcm-16bit-rate44100.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-1ch-4blocks-extremes.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-1ch-4blocks-ramp.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-2ch-1blocks-extremes.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-2ch-1blocks-ramp.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-2ch-4blocks-extremes.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-2ch-4blocks-ramp.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-rate11025.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-rate16000.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-rate22050.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-rate48000.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-rate8000.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-16bit-zeros.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-24bit-1ch-1blocks-extremes.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-24bit-1ch-1blocks-ramp.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-24bit-1ch-4blocks-extremes.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-24bit-1ch-4blocks-ramp.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-24bit-2ch-1blocks-extremes.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-24bit-2ch-1blocks-ramp.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-24bit-2ch-4blocks-extremes.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-24bit-2ch-4blocks-ramp.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-24bit-zeros.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-32bit-1ch-1blocks-extremes.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-32bit-1ch-1blocks-ramp.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-32bit-1ch-4blocks-extremes.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-32bit-1ch-4blocks-ramp.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-32bit-2ch-1blocks-extremes.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-32bit-2ch-1blocks-ramp.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-32bit-2ch-4blocks-extremes.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-32bit-2ch-4blocks-ramp.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-32bit-zeros.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-8bit-1ch-1blocks-extremes.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-8bit-1ch-1blocks-ramp.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-8bit-1ch-4blocks-extremes.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-8bit-1ch-4blocks-ramp.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-8bit-2ch-1blocks-extremes.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-8bit-2ch-1blocks-ramp.wav"
+   ],
+   "bytes": 68,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-8bit-2ch-4blocks-extremes.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-8bit-2ch-4blocks-ramp.wav"
+   ],
+   "bytes": 140,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  },
+  {
+   "files": [
+    "pcm-8bit-zeros.wav"
+   ],
+   "bytes": 92,
+   "kind": "unanimous",
+   "groups": [
+    [
+     "dr_wav",
+     "ffmpeg",
+     "go-audio/wav",
+     "java-sound",
+     "libsndfile",
+     "python-wave",
+     "rust-hound",
+     "rust-symphonia",
+     "scipy"
+    ]
+   ],
+   "differences": [],
+   "rejected": [],
+   "reject_messages": {},
+   "failed": {}
+  }
+ ]
+}

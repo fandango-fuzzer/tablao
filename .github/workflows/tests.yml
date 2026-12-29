@@ -1,0 +1,50 @@
+# Quick tests on every pull request and every push to main: the engine's tests and the
+# harness's, without the components evaluation/build.sh builds (the tests that need one are skipped)
+# and without the three slowest files of language checks. evaluation/test.sh runs
+# the whole suite with every component built.
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  quick:
+    name: ${{ matrix.part }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - part: engine
+            tests: evaluation/tests/tablao
+          - part: harness
+            tests: >-
+              evaluation/tests --ignore=evaluation/tests/tablao --ignore=evaluation/tests/test_format_superset.py
+              --ignore=evaluation/tests/test_format_large_data.py --ignore=evaluation/tests/test_format_large.py
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: |
+            evaluation/requirements.txt
+            evaluation/requirements-lock.txt
+      - name: Install the engine and the harness
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -c evaluation/requirements-lock.txt -e ./fandango -r evaluation/requirements.txt
+      - name: Run the tests
+        env:
+          PYTHONPATH: ${{ github.workspace }}/fandango/src:${{ github.workspace }}/evaluation
+        run: python -m pytest -q --timeout=900 ${{ matrix.tests }}

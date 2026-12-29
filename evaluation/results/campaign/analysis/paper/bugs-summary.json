@@ -1,0 +1,628 @@
+{
+  "source": "../BUGS.md",
+  "bugs": 93,
+  "vulnerabilities": 14,
+  "total": 107,
+  "all_four": 85,
+  "partition_only": 6,
+  "arms": {
+    "tablao": {
+      "bugs": 93,
+      "vulnerabilities": 14,
+      "unique": 6,
+      "missed": 0
+    },
+    "noturns": {
+      "bugs": 90,
+      "vulnerabilities": 14,
+      "unique": 4,
+      "missed": 3
+    },
+    "nopartition": {
+      "bugs": 81,
+      "vulnerabilities": 13,
+      "unique": 0,
+      "missed": 13
+    },
+    "fandango": {
+      "bugs": 75,
+      "vulnerabilities": 11,
+      "unique": 0,
+      "missed": 21
+    },
+    "peach": {
+      "bugs": 31,
+      "vulnerabilities": 2,
+      "unique": 0,
+      "missed": 74
+    }
+  },
+  "partition": {
+    "bugs": 11,
+    "vulnerabilities": 1,
+    "total": 12,
+    "peach_also": 6,
+    "exclusive": {
+      "bugs": 5,
+      "vulnerabilities": 1
+    },
+    "formats": {
+      "BMP": 9,
+      "TGA": 1,
+      "TAR": 1,
+      "XML": 1
+    },
+    "nopartition_missed_fandango_exposed": 1
+  },
+  "status": {
+    "bugs": {
+      "No fix yet": 68,
+      "Fixed in": 20,
+      "Fixed, not released": 4,
+      "Declined": 1
+    },
+    "vulnerabilities": {
+      "No fix yet": 7,
+      "Fixed in": 6,
+      "Fixed, not released": 1
+    }
+  },
+  "found_by": {
+    "B1": [
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B2": [
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B3": [
+      "Peach",
+      "Tablao",
+      "no turns"
+    ],
+    "B4": [
+      "Tablao",
+      "no turns"
+    ],
+    "B5": [
+      "Peach",
+      "Tablao",
+      "no turns"
+    ],
+    "B6": [
+      "Peach",
+      "Tablao",
+      "no turns"
+    ],
+    "B7": [
+      "Peach",
+      "Tablao",
+      "no turns"
+    ],
+    "B8": [
+      "Peach",
+      "Tablao",
+      "no turns"
+    ],
+    "B9": [
+      "Tablao",
+      "no turns"
+    ],
+    "B10": [
+      "Tablao",
+      "no turns"
+    ],
+    "B11": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B12": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B13": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B14": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B15": [
+      "Peach",
+      "Tablao",
+      "no turns"
+    ],
+    "B16": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B17": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B18": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B19": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B20": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B21": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B22": [
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B23": [
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B24": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B25": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B26": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B27": [
+      "Fandango",
+      "Tablao"
+    ],
+    "B28": [
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B29": [
+      "Tablao"
+    ],
+    "B30": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B31": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B32": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B33": [
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B34": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B35": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B36": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B37": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B38": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B39": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B40": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B41": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B42": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B43": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B44": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B45": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B46": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B47": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B48": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B49": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B50": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B51": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B52": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B53": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B54": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B55": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B56": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B57": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B58": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B59": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B60": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B61": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B62": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B63": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B64": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B65": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B66": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B67": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B68": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B69": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B70": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B71": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B72": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B73": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B74": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B75": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B76": [
+      "Tablao"
+    ],
+    "B77": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B78": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B79": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B80": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B81": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B82": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B83": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B84": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B85": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B86": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B87": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B88": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B89": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B90": [
+      "Fandango",
+      "Peach",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B91": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B92": [
+      "Tablao",
+      "no partition",
+      "no turns"
+    ],
+    "B93": [
+      "Fandango",
+      "Tablao",
+      "no partition",
+      "no turns"
+    ]
+  }
+}

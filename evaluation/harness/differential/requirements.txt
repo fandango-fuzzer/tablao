@@ -1,0 +1,9 @@
+# Python implementations of the differential testing, installed into their own environment
+# (build/differential/venv) by setup.sh, so the project's .venv is unchanged. Wheels only.
+pillow==12.2.0
+pypng==0.20220715.0
+opencv-python-headless==5.0.0.93
+numpy==2.5.4
+cbor2==6.1.5
+ujson==6.0.0
+scipy==1.18.1

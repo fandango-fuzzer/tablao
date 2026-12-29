@@ -1,0 +1,3401 @@
+
+[[ Peach v3.1.124.0
+[[ Copyright (c) Michael Eddington
+
+[*] Test 'Free' starting with random seed 1000000070.
+
+[R1,-,-] Performing iteration
+
+[1,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[2,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[3,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[4,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[5,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[6,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[7,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[8,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[9,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[10,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[11,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[12,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[13,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[14,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[15,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+
+[16,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[17,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[18,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[19,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[20,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[21,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[22,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[23,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[24,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+
+[25,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[26,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[27,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[28,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[29,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[30,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[31,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[32,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[33,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[34,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[35,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[36,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[37,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[38,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[39,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[40,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[41,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[42,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[43,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[44,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[45,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[46,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[47,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[48,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[49,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+
+[50,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+
+[51,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[52,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[53,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+
+[54,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[55,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+
+[56,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[57,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[58,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+
+[59,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[60,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[61,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[62,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[63,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+
+[64,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[65,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+
+[66,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[67,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[68,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[69,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[70,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[71,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[72,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[73,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[74,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[75,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[76,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+
+[77,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[78,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[79,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[80,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[81,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[82,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[83,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+
+[84,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[85,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+
+[86,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[87,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[88,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[89,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[90,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[91,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[92,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[93,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[94,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[95,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[96,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[97,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[98,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+
+[99,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[100,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[101,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[102,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[103,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[104,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[105,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[106,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[107,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[108,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[109,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[110,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[111,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[112,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[113,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[114,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[115,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[116,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[117,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[118,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[119,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[120,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[121,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[122,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+
+[123,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[124,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[125,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[126,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+
+[127,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[128,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+
+[129,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[130,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[131,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[132,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[133,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[134,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[135,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[136,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[137,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[138,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+
+[139,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[140,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[141,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[142,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[143,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[144,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[145,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+
+[146,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[147,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[148,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[149,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[150,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+
+[151,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[152,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[153,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[154,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[155,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[156,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[157,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[158,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[159,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[160,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[161,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[162,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[163,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[164,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[165,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[166,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[167,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[168,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[169,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+
+[170,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[171,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+
+[172,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[173,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[174,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+
+[175,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[176,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[177,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[178,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[179,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[180,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[181,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[182,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[183,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[184,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[185,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[186,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[187,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[188,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[189,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+
+[190,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[191,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[192,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[193,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[194,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+
+[195,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[196,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[197,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[198,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[199,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[200,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[201,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[202,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[203,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+
+[204,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[205,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[206,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[207,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+
+[208,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[209,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+
+[210,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[211,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[212,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[213,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[214,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[215,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[216,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[217,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[218,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[219,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[220,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[221,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+
+[222,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[223,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[224,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[225,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+
+[226,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[227,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[228,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[229,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[230,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[231,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[232,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[233,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[234,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[235,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[236,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+
+[237,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[238,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[239,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[240,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[241,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[242,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[243,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[244,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[245,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+
+[246,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[247,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[248,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[249,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[250,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[251,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+
+[252,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+
+[253,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[254,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[255,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[256,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[257,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[258,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+
+[259,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[260,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[261,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[262,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[263,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[264,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[265,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[266,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+
+[267,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+
+[268,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+
+[269,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[270,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[271,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+
+[272,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+
+[273,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+
+[274,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[275,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[276,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[277,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[278,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[279,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[280,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[281,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[282,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[283,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[284,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[285,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[286,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[287,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[288,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+
+[289,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[290,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[291,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[292,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[293,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[294,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[295,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[296,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[297,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[298,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[299,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[300,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[301,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[302,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[303,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[304,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[305,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[306,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+
+[307,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+
+[308,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[309,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+
+[310,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[311,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+
+[312,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[313,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[314,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[315,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[316,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[317,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[318,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[319,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[320,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[321,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[322,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[323,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[324,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+
+[325,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[326,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[327,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[328,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[329,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+
+[330,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[331,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[332,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[333,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+
+[334,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[335,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[336,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[337,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[338,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[339,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[340,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[341,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+
+[342,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[343,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[344,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[345,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+
+[346,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+
+[347,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[348,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[349,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+
+[350,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[351,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+
+[352,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[353,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+
+[354,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[355,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[356,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+
+[357,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[358,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[359,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+
+[360,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+
+[361,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[362,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+
+[363,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+
+[364,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[365,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[366,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[367,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[368,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[369,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+
+[370,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[371,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[372,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayVarianceMutator
+
+[373,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[374,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+
+[375,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[376,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayReverseOrderMutator
+
+[377,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.text
+[*] Mutator: ArrayReverseOrderMutator
+
+[378,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+
+[379,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.nint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.array
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.uint.uint.uint
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayReverseOrderMutator
+
+[380,-,-] Performing iteration
+[*] Fuzzing: Cbor.top.map
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.bytes
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.tag
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Cbor.top.simple
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Cbor.top.float
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Cbor.top.uint
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[381,-,-] Performing iteration

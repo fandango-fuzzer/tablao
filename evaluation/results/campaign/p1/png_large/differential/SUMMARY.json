@@ -1,0 +1,199 @@
+{
+  "format": "png_large",
+  "harness_sha256": "362c41c6620ca08c0c1033425014b37341e5672661e9f69f9dc976dfa2d0dcb5",
+  "units": 30,
+  "failed_units": [],
+  "distinct_inputs": 18121,
+  "implementations": [
+    {
+      "name": "libspng",
+      "version": "0.7.4",
+      "language": "C (ASan+UBSan)",
+      "seconds": 20.7
+    },
+    {
+      "name": "stb_image",
+      "version": "2.30",
+      "language": "C (ASan+UBSan)",
+      "seconds": 22.3
+    },
+    {
+      "name": "lodepng",
+      "version": "e584a84",
+      "language": "C (ASan+UBSan)",
+      "seconds": 22.4
+    },
+    {
+      "name": "wuffs",
+      "version": "0.4.0-alpha.12",
+      "language": "C (ASan+UBSan)",
+      "seconds": 20.8
+    },
+    {
+      "name": "libpng",
+      "version": "1.6.58",
+      "language": "C (ASan+UBSan)",
+      "seconds": 20.9
+    },
+    {
+      "name": "pillow",
+      "version": "12.2.0",
+      "language": "Python",
+      "seconds": 21.4
+    },
+    {
+      "name": "pypng",
+      "version": "0.20220715.0",
+      "language": "Python",
+      "seconds": 24.3
+    },
+    {
+      "name": "go-image/png",
+      "version": "Go 1.27.1",
+      "language": "Go",
+      "seconds": 22.1
+    },
+    {
+      "name": "rust-image",
+      "version": "image 0.25.10 (png 0.18)",
+      "language": "Rust",
+      "seconds": 21.1
+    },
+    {
+      "name": "java-imageio",
+      "version": "system package",
+      "language": "Java",
+      "seconds": 40.8
+    },
+    {
+      "name": "ffmpeg",
+      "version": "system package",
+      "language": "C (system build)",
+      "seconds": 979.8
+    }
+  ],
+  "missing": [],
+  "missing_allowed": false,
+  "agreeing_inputs": 15856,
+  "classes": [
+    {
+      "signature": "ffmpeg: alpha; java-imageio: alpha; pillow: alpha",
+      "inputs": 902,
+      "dissent": [
+        [
+          "ffmpeg",
+          "alpha"
+        ],
+        [
+          "java-imageio",
+          "alpha"
+        ],
+        [
+          "pillow",
+          "alpha"
+        ]
+      ],
+      "classes": {
+        "0/2/1": 219,
+        "0/4/0": 230,
+        "0/4/1": 221,
+        "0/2/0": 232
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.13333333333333333,
+        "tablao-nopartition": 0.03305785123966942,
+        "tablao-noturns": 0.13233333333333333
+      },
+      "example_hex": "89504e470d0a1a0a0000000d494844520000000d000000050200000000f163216c0000000274524e530003ef9a9c820000002149444154785e633033ac99c7a8f473512e730c8ff63ae6d013817e2c09e72bd20068e808c143dc718c0000000049454e44ae426082"
+    },
+    {
+      "signature": "pypng: crash [python TypeError: can only assign array (not \"list\") to arra]",
+      "inputs": 753,
+      "dissent": [
+        [
+          "pypng",
+          "crash [python TypeError: can only assign array (not \"list\") to arra]"
+        ]
+      ],
+      "classes": {
+        "2/16/0": 87,
+        "2/16/1": 77,
+        "4/16/1": 165,
+        "0/16/0": 121,
+        "0/16/1": 154,
+        "4/16/0": 149
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 5
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.2,
+        "tablao-nopartition": 0.08264462809917356,
+        "tablao-noturns": 0.1968888888888889
+      },
+      "example_hex": "89504e470d0a1a0a0000000d4948445200000001000000011002000000c0e78f9d000000037342495410101058a3bd2700000003504c544513ab96ed8573a00000000774494d459fa50203001b3a5e6dfc000000000f49444154789c63f9b2b2dff55b27000ea803f549f6adcd0000000049454e44ae426082"
+    },
+    {
+      "signature": "ffmpeg: alpha; java-imageio: alpha",
+      "inputs": 313,
+      "dissent": [
+        [
+          "ffmpeg",
+          "alpha"
+        ],
+        [
+          "java-imageio",
+          "alpha"
+        ]
+      ],
+      "classes": {
+        "0/1/0": 155,
+        "0/1/1": 158
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.06666666666666667,
+        "tablao-nopartition": 0.05785123966942149,
+        "tablao-noturns": 0.06377777777777778
+      },
+      "example_hex": "89504e470d0a1a0a0000000d494844520000000e000000010100000001b162923f0000000274524e5300010194fdae000000096f464673bb796303e5740ed600465b7614000000104944415478da63ae64286154609e000006ad01a53afbbbc90000000049454e44ae426082"
+    },
+    {
+      "signature": "ffmpeg: alpha",
+      "inputs": 297,
+      "dissent": [
+        [
+          "ffmpeg",
+          "alpha"
+        ]
+      ],
+      "classes": {
+        "0/1/0": 135,
+        "0/1/1": 162
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.06666666666666667,
+        "tablao-nopartition": 0.05785123966942149,
+        "tablao-noturns": 0.06377777777777778
+      },
+      "example_hex": "89504e470d0a1a0a0000000d4948445200000002000000010100000001ab5e72b10000000467414d41450ef3eb25386cc60000000274524e5300007693cd3800000009704859736f1594074eee5d9a0165cf0a590000000c4944415478da63b8c2ac0c0002a900fbd5e3c0170000000049454e44ae426082"
+    }
+  ]
+}

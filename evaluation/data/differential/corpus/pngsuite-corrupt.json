@@ -1,0 +1,820 @@
+{
+ "format": "png",
+ "source": "build/differential/corpus/pngsuite-corrupt",
+ "inputs": 14,
+ "input_sources": {
+  "corpus": {
+   "files": 14,
+   "distinct": 14
+  }
+ },
+ "implementations": [
+  {
+   "name": "libspng",
+   "version": "0.7.4",
+   "language": "C (ASan+UBSan)",
+   "seconds": 0.18
+  },
+  {
+   "name": "stb_image",
+   "version": "2.30",
+   "language": "C (ASan+UBSan)",
+   "seconds": 0.11
+  },
+  {
+   "name": "lodepng",
+   "version": "e584a84",
+   "language": "C (ASan+UBSan)",
+   "seconds": 0.09
+  },
+  {
+   "name": "wuffs",
+   "version": "0.4.0-alpha.12",
+   "language": "C (ASan+UBSan)",
+   "seconds": 0.1
+  },
+  {
+   "name": "libpng",
+   "version": "1.6.58",
+   "language": "C (ASan+UBSan)",
+   "seconds": 0.11
+  },
+  {
+   "name": "pillow",
+   "version": "12.2.0",
+   "language": "Python",
+   "seconds": 0.14
+  },
+  {
+   "name": "pypng",
+   "version": "0.20220715.0",
+   "language": "Python",
+   "seconds": 0.07
+  },
+  {
+   "name": "go-image/png",
+   "version": "Go 1.27.1",
+   "language": "Go",
+   "seconds": 0.03
+  },
+  {
+   "name": "rust-image",
+   "version": "image 0.25.10 (png 0.18)",
+   "language": "Rust",
+   "seconds": 0.02
+  },
+  {
+   "name": "java-imageio",
+   "version": "OpenJDK 27 (Homebrew)",
+   "language": "Java",
+   "seconds": 0.27
+  },
+  {
+   "name": "ffmpeg",
+   "version": "9.0.2 (Homebrew)",
+   "language": "C (system build)",
+   "seconds": 0.86
+  }
+ ],
+ "missing": [],
+ "outcomes": {
+  "libspng": {
+   "reject": 14
+  },
+  "stb_image": {
+   "reject": 12,
+   "ok": 2
+  },
+  "lodepng": {
+   "reject": 14
+  },
+  "wuffs": {
+   "reject": 14
+  },
+  "libpng": {
+   "reject": 14
+  },
+  "pillow": {
+   "reject": 13,
+   "ok": 1
+  },
+  "pypng": {
+   "reject": 14
+  },
+  "go-image/png": {
+   "reject": 14
+  },
+  "rust-image": {
+   "reject": 14
+  },
+  "java-imageio": {
+   "reject": 12,
+   "ok": 2
+  },
+  "ffmpeg": {
+   "reject": 12,
+   "ok": 2
+  }
+ },
+ "agreeing_inputs": 12,
+ "seconds": 2.0,
+ "classes": [
+  {
+   "signature": "ffmpeg: accepts; java-imageio: accepts; pillow: accepts; stb_image: accepts",
+   "dissent": [
+    [
+     "ffmpeg",
+     "accepts"
+    ],
+    [
+     "java-imageio",
+     "accepts"
+    ],
+    [
+     "pillow",
+     "accepts"
+    ],
+    [
+     "stb_image",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "go-image/png",
+    "libpng",
+    "libspng",
+    "lodepng",
+    "pypng",
+    "rust-image",
+    "wuffs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "islands": {
+    "0": 1
+   },
+   "arms": {
+    "corpus:xcsn0g01.png": 1
+   },
+   "example_hex": "89504e470d0a1a0a0000000d49484452000000200000002001000000005b0147590000000467414d41000186a031e8965f0000005b49444154789c2dccb10903300c05d1ebd204b24a200b7a346f90153c82c18d0a61450751f1e08a2faaead2a4846ccea9255306e753345712e211b221bf4b263d1b427325255e8bdab29e6f6aca30692e9d29616ee96f3065f0bf1f1087492f4353554d0000000049454e44ae426082",
+   "example_island": "0",
+   "example_outcomes": {
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "w": 32,
+      "h": 32,
+      "bits": 8,
+      "rgba": [
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255
+      ]
+     }
+    },
+    "go-image/png": {
+     "kind": "reject",
+     "detail": "png: invalid format: invalid checksum"
+    },
+    "java-imageio": {
+     "kind": "ok",
+     "value": {
+      "w": 32,
+      "h": 32,
+      "bits": 8,
+      "rgba": [
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255
+      ]
+     }
+    },
+    "libpng": {
+     "kind": "reject",
+     "detail": "IDAT: CRC error"
+    },
+    "libspng": {
+     "kind": "reject",
+     "detail": "invalid chunk checksum"
+    },
+    "lodepng": {
+     "kind": "reject",
+     "detail": "invalid CRC encountered (checking CRC can be disabled)"
+    },
+    "pillow": {
+     "kind": "ok",
+     "value": {
+      "w": 32,
+      "h": 32,
+      "bits": 8,
+      "rgba": [
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255
+      ]
+     }
+    },
+    "pypng": {
+     "kind": "reject",
+     "detail": "ChunkError: ChunkError: Checksum error in IDAT chunk: 0x4353554D != 0xD02F14C9."
+    },
+    "rust-image": {
+     "kind": "reject",
+     "detail": "Format error decoding Png: CRC error: expected 0x4353554d have 0xd02f14c9 while decoding ChunkType { type: IDAT, critical: true, private: false, reserved: false, safecopy: false } chunk."
+    },
+    "stb_image": {
+     "kind": "ok",
+     "value": {
+      "w": 32,
+      "h": 32,
+      "bits": 8,
+      "rgba": [
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255,
+       255
+      ]
+     }
+    },
+    "wuffs": {
+     "kind": "reject",
+     "detail": "png: bad checksum"
+    }
+   }
+  },
+  {
+   "signature": "ffmpeg: accepts; java-imageio: accepts; stb_image: accepts",
+   "dissent": [
+    [
+     "ffmpeg",
+     "accepts"
+    ],
+    [
+     "java-imageio",
+     "accepts"
+    ],
+    [
+     "stb_image",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "go-image/png",
+    "libpng",
+    "libspng",
+    "lodepng",
+    "pillow",
+    "pypng",
+    "rust-image",
+    "wuffs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "islands": {
+    "0": 1
+   },
+   "arms": {
+    "corpus:xhdn0g08.png": 1
+   },
+   "example_hex": "89504e470d0a1a0a0000000d49484452000000200000002008000000004353554d0000000467414d41000186a031e8965f0000004149444154789c63646024001408c8b30c05058c0f0829f8f71f3f6079301c1430ca11906764a2795c0c06058c8ff0cafeffcff887e67131181430cae0956564040050e5fe7135e2d8590000000049454e44ae426082",
+   "example_island": "0",
+   "example_outcomes": {
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "w": 32,
+      "h": 32,
+      "bits": 8,
+      "rgba": [
+       0,
+       0,
+       0,
+       255,
+       1,
+       1,
+       1,
+       255,
+       2,
+       2,
+       2,
+       255,
+       3,
+       3,
+       3,
+       255,
+       4,
+       4,
+       4,
+       255,
+       5,
+       5,
+       5,
+       255,
+       6,
+       6,
+       6,
+       255,
+       7,
+       7,
+       7,
+       255,
+       8,
+       8,
+       8,
+       255,
+       9,
+       9,
+       9,
+       255,
+       10,
+       10,
+       10,
+       255,
+       11,
+       11,
+       11,
+       255,
+       12,
+       12,
+       12,
+       255,
+       13,
+       13,
+       13,
+       255,
+       14,
+       14,
+       14,
+       255,
+       15,
+       15,
+       15,
+       255
+      ]
+     }
+    },
+    "go-image/png": {
+     "kind": "reject",
+     "detail": "png: invalid format: invalid checksum"
+    },
+    "java-imageio": {
+     "kind": "ok",
+     "value": {
+      "w": 32,
+      "h": 32,
+      "bits": 8,
+      "rgba": [
+       0,
+       0,
+       0,
+       255,
+       1,
+       1,
+       1,
+       255,
+       2,
+       2,
+       2,
+       255,
+       3,
+       3,
+       3,
+       255,
+       4,
+       4,
+       4,
+       255,
+       5,
+       5,
+       5,
+       255,
+       6,
+       6,
+       6,
+       255,
+       7,
+       7,
+       7,
+       255,
+       8,
+       8,
+       8,
+       255,
+       9,
+       9,
+       9,
+       255,
+       10,
+       10,
+       10,
+       255,
+       11,
+       11,
+       11,
+       255,
+       12,
+       12,
+       12,
+       255,
+       13,
+       13,
+       13,
+       255,
+       14,
+       14,
+       14,
+       255,
+       15,
+       15,
+       15,
+       255
+      ]
+     }
+    },
+    "libpng": {
+     "kind": "reject",
+     "detail": "IHDR: CRC error"
+    },
+    "libspng": {
+     "kind": "reject",
+     "detail": "invalid chunk checksum"
+    },
+    "lodepng": {
+     "kind": "reject",
+     "detail": "invalid CRC encountered (checking CRC can be disabled)"
+    },
+    "pillow": {
+     "kind": "reject",
+     "detail": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x109ae5670>"
+    },
+    "pypng": {
+     "kind": "reject",
+     "detail": "ChunkError: ChunkError: Checksum error in IHDR chunk: 0x4353554D != 0x56112528."
+    },
+    "rust-image": {
+     "kind": "reject",
+     "detail": "Format error decoding Png: CRC error: expected 0x4353554d have 0x56112528 while decoding ChunkType { type: IHDR, critical: true, private: false, reserved: false, safecopy: false } chunk."
+    },
+    "stb_image": {
+     "kind": "ok",
+     "value": {
+      "w": 32,
+      "h": 32,
+      "bits": 8,
+      "rgba": [
+       0,
+       0,
+       0,
+       255,
+       1,
+       1,
+       1,
+       255,
+       2,
+       2,
+       2,
+       255,
+       3,
+       3,
+       3,
+       255,
+       4,
+       4,
+       4,
+       255,
+       5,
+       5,
+       5,
+       255,
+       6,
+       6,
+       6,
+       255,
+       7,
+       7,
+       7,
+       255,
+       8,
+       8,
+       8,
+       255,
+       9,
+       9,
+       9,
+       255,
+       10,
+       10,
+       10,
+       255,
+       11,
+       11,
+       11,
+       255,
+       12,
+       12,
+       12,
+       255,
+       13,
+       13,
+       13,
+       255,
+       14,
+       14,
+       14,
+       255,
+       15,
+       15,
+       15,
+       255
+      ]
+     }
+    },
+    "wuffs": {
+     "kind": "reject",
+     "detail": "png: bad checksum"
+    }
+   }
+  }
+ ],
+ "inputs_per_arm": {
+  "corpus:xc1n0g08.png": 1,
+  "corpus:xc9n2c08.png": 1,
+  "corpus:xcrn0g04.png": 1,
+  "corpus:xcsn0g01.png": 1,
+  "corpus:xd0n2c08.png": 1,
+  "corpus:xd3n2c08.png": 1,
+  "corpus:xd9n2c08.png": 1,
+  "corpus:xdtn0g01.png": 1,
+  "corpus:xhdn0g08.png": 1,
+  "corpus:xlfn0g04.png": 1,
+  "corpus:xs1n0g01.png": 1,
+  "corpus:xs2n0g01.png": 1,
+  "corpus:xs4n0g01.png": 1,
+  "corpus:xs7n0g01.png": 1
+ },
+ "disagreeing_per_arm": {
+  "corpus:xcsn0g01.png": 1,
+  "corpus:xhdn0g08.png": 1
+ },
+ "islands": {
+  "0": {
+   "inputs": 9,
+   "disagreeing": 2
+  },
+  "1": {
+   "inputs": 1,
+   "disagreeing": 0
+  },
+  "2": {
+   "inputs": 3,
+   "disagreeing": 0
+  },
+  "9": {
+   "inputs": 1,
+   "disagreeing": 0
+  }
+ }
+}

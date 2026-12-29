@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+JSON as specs/json_large.fan describes it, as a Peach 3 pit written by peach/make_pits.py.
+
+A value at depth d (Value1 to Value4, then Scalar) is an object, an array, a string, a number
+or a literal, each an optional block: the specification's first alternative, an empty object
+(a string among scalars), is present, the others absent. A container at depth 1 holds up to 4
+members or elements, at depths 2 and 3 up to 3, at depth 4 up to 2: a first one and further
+ones after a comma, all optional. A string is a free run of characters after an optional escape
+or non-ASCII character (a hinted field with one value of each form: the short escapes, a \u
+escape, a surrogate pair and raw UTF-8). A number is a free integer part with an optional
+fraction and exponent; a literal is a hinted field. Insignificant whitespace, which decides no
+class, is left out.
+-->
+<Peach xmlns="http://peachfuzzer.com/2012/Peach">
+
+  <DataModel name="Str">
+    <String value='"' mutable="false"/>
+    <Block name="escape" minOccurs="0" maxOccurs="1"><String name="escape_char" value='\\"' type="utf8"><Hint name="ValidValues" value='\";\\;\/;\b;\f;\n;\r;\t;\u00e9;\ud83d\ude00;é;€'/></String></Block>
+    <String name="chars" value="" type="utf8"/>
+    <String value='"' mutable="false"/>
+  </DataModel>
+
+  <DataModel name="Num">
+    <String name="int_part" value="0"><Hint name="NumericalString" value="true"/></String>
+    <Block name="frac" minOccurs="0" maxOccurs="1"><String value="." mutable="false"/><String name="frac_digits" value="0"><Hint name="NumericalString" value="true"/></String></Block>
+    <Block name="exp" minOccurs="0" maxOccurs="1"><String name="exp_mark" value="e"><Hint name="ValidValues" value="e;E"/></String><Block name="exp_sign" minOccurs="0" maxOccurs="1"><String name="sign" value="+"><Hint name="ValidValues" value="+;-"/></String></Block><String name="exp_digits" value="1"><Hint name="NumericalString" value="true"/></String></Block>
+  </DataModel>
+
+  <DataModel name="Lit">
+    <String name="literal" value="true"><Hint name="ValidValues" value="true;false;null"/></String>
+  </DataModel>
+
+  <DataModel name="Scalar">
+    <Block name="string" minOccurs="0" maxOccurs="1" occurs="1"><Block name="s" ref="Str"/></Block>
+    <Block name="number" minOccurs="0" maxOccurs="1"><Block name="n" ref="Num"/></Block>
+    <Block name="literal" minOccurs="0" maxOccurs="1"><Block name="l" ref="Lit"/></Block>
+  </DataModel>
+
+  <DataModel name="Value4">
+    <Block name="object" minOccurs="0" maxOccurs="1" occurs="1"><String value="{" mutable="false"/><Block name="first_member" minOccurs="0" maxOccurs="1"><Block name="key" ref="Str"/><String value=":" mutable="false"/><Block name="member_value" ref="Scalar"/></Block><Block name="more_members" minOccurs="0" maxOccurs="1"><String value="," mutable="false"/><Block name="key" ref="Str"/><String value=":" mutable="false"/><Block name="member_value" ref="Scalar"/></Block><String value="}" mutable="false"/></Block>
+    <Block name="array" minOccurs="0" maxOccurs="1"><String value="[" mutable="false"/><Block name="first_element" minOccurs="0" maxOccurs="1"><Block name="element" ref="Scalar"/></Block><Block name="more_elements" minOccurs="0" maxOccurs="1"><String value="," mutable="false"/><Block name="element" ref="Scalar"/></Block><String value="]" mutable="false"/></Block>
+    <Block name="string" minOccurs="0" maxOccurs="1"><Block name="s" ref="Str"/></Block>
+    <Block name="number" minOccurs="0" maxOccurs="1"><Block name="n" ref="Num"/></Block>
+    <Block name="literal" minOccurs="0" maxOccurs="1"><Block name="l" ref="Lit"/></Block>
+  </DataModel>
+
+  <DataModel name="Value3">
+    <Block name="object" minOccurs="0" maxOccurs="1" occurs="1"><String value="{" mutable="false"/><Block name="first_member" minOccurs="0" maxOccurs="1"><Block name="key" ref="Str"/><String value=":" mutable="false"/><Block name="member_value" ref="Value4"/></Block><Block name="more_members" minOccurs="0" maxOccurs="2"><String value="," mutable="false"/><Block name="key" ref="Str"/><String value=":" mutable="false"/><Block name="member_value" ref="Value4"/></Block><String value="}" mutable="false"/></Block>
+    <Block name="array" minOccurs="0" maxOccurs="1"><String value="[" mutable="false"/><Block name="first_element" minOccurs="0" maxOccurs="1"><Block name="element" ref="Value4"/></Block><Block name="more_elements" minOccurs="0" maxOccurs="2"><String value="," mutable="false"/><Block name="element" ref="Value4"/></Block><String value="]" mutable="false"/></Block>
+    <Block name="string" minOccurs="0" maxOccurs="1"><Block name="s" ref="Str"/></Block>
+    <Block name="number" minOccurs="0" maxOccurs="1"><Block name="n" ref="Num"/></Block>
+    <Block name="literal" minOccurs="0" maxOccurs="1"><Block name="l" ref="Lit"/></Block>
+  </DataModel>
+
+  <DataModel name="Value2">
+    <Block name="object" minOccurs="0" maxOccurs="1" occurs="1"><String value="{" mutable="false"/><Block name="first_member" minOccurs="0" maxOccurs="1"><Block name="key" ref="Str"/><String value=":" mutable="false"/><Block name="member_value" ref="Value3"/></Block><Block name="more_members" minOccurs="0" maxOccurs="2"><String value="," mutable="false"/><Block name="key" ref="Str"/><String value=":" mutable="false"/><Block name="member_value" ref="Value3"/></Block><String value="}" mutable="false"/></Block>
+    <Block name="array" minOccurs="0" maxOccurs="1"><String value="[" mutable="false"/><Block name="first_element" minOccurs="0" maxOccurs="1"><Block name="element" ref="Value3"/></Block><Block name="more_elements" minOccurs="0" maxOccurs="2"><String value="," mutable="false"/><Block name="element" ref="Value3"/></Block><String value="]" mutable="false"/></Block>
+    <Block name="string" minOccurs="0" maxOccurs="1"><Block name="s" ref="Str"/></Block>
+    <Block name="number" minOccurs="0" maxOccurs="1"><Block name="n" ref="Num"/></Block>
+    <Block name="literal" minOccurs="0" maxOccurs="1"><Block name="l" ref="Lit"/></Block>
+  </DataModel>
+
+  <DataModel name="Value1">
+    <Block name="object" minOccurs="0" maxOccurs="1" occurs="1"><String value="{" mutable="false"/><Block name="first_member" minOccurs="0" maxOccurs="1"><Block name="key" ref="Str"/><String value=":" mutable="false"/><Block name="member_value" ref="Value2"/></Block><Block name="more_members" minOccurs="0" maxOccurs="3"><String value="," mutable="false"/><Block name="key" ref="Str"/><String value=":" mutable="false"/><Block name="member_value" ref="Value2"/></Block><String value="}" mutable="false"/></Block>
+    <Block name="array" minOccurs="0" maxOccurs="1"><String value="[" mutable="false"/><Block name="first_element" minOccurs="0" maxOccurs="1"><Block name="element" ref="Value2"/></Block><Block name="more_elements" minOccurs="0" maxOccurs="3"><String value="," mutable="false"/><Block name="element" ref="Value2"/></Block><String value="]" mutable="false"/></Block>
+    <Block name="string" minOccurs="0" maxOccurs="1"><Block name="s" ref="Str"/></Block>
+    <Block name="number" minOccurs="0" maxOccurs="1"><Block name="n" ref="Num"/></Block>
+    <Block name="literal" minOccurs="0" maxOccurs="1"><Block name="l" ref="Lit"/></Block>
+  </DataModel>
+
+  <DataModel name="Json">
+    <Block name="top" ref="Value1"/>
+  </DataModel>
+
+  <StateModel name="Write" initialState="Write">
+    <State name="Write">
+      <Action type="output">
+        <DataModel ref="Json"/>
+      </Action>
+    </State>
+  </StateModel>
+
+  <Test name="Default">
+    <StateModel ref="Write"/>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.json"/>
+    </Publisher>
+  </Test>
+
+  <!-- Peach restricted to the choices the specification leaves free: without the mutators
+       that remove, duplicate or swap elements, which break the structure the specification
+       fixes (optional parts still come and go through the array mutators). -->
+  <Test name="Free">
+    <StateModel ref="Write"/>
+    <Mutators mode="exclude">
+      <Mutator class="DataElementRemoveMutator"/>
+      <Mutator class="DataElementDuplicateMutator"/>
+      <Mutator class="DataElementSwapNearNodesMutator"/>
+    </Mutators>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.json"/>
+    </Publisher>
+  </Test>
+</Peach>

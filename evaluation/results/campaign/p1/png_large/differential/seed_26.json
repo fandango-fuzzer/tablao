@@ -1,0 +1,95 @@
+{
+ "format": "png_large",
+ "seed": 26,
+ "implementations": [
+  "libspng",
+  "stb_image",
+  "lodepng",
+  "wuffs",
+  "libpng",
+  "pillow",
+  "pypng",
+  "go-image/png",
+  "rust-image",
+  "java-imageio",
+  "ffmpeg"
+ ],
+ "arms": {
+  "tablao": [
+   "ffmpeg: alpha",
+   "ffmpeg: alpha; java-imageio: alpha",
+   "ffmpeg: alpha; java-imageio: alpha; pillow: alpha",
+   "pypng: crash [python TypeError: can only assign array (not \"list\") to arra]"
+  ],
+  "tablao-noturns": [
+   "ffmpeg: alpha",
+   "ffmpeg: alpha; java-imageio: alpha",
+   "ffmpeg: alpha; java-imageio: alpha; pillow: alpha",
+   "pypng: crash [python TypeError: can only assign array (not \"list\") to arra]"
+  ],
+  "tablao-nopartition": [],
+  "fandango": []
+ },
+ "within": {
+  "tablao": {
+   "30": [
+    "ffmpeg: alpha; java-imageio: alpha; pillow: alpha",
+    "pypng: crash [python TypeError: can only assign array (not \"list\") to arra]"
+   ],
+   "120": [
+    "ffmpeg: alpha; java-imageio: alpha",
+    "ffmpeg: alpha; java-imageio: alpha; pillow: alpha",
+    "pypng: crash [python TypeError: can only assign array (not \"list\") to arra]"
+   ],
+   "300": [
+    "ffmpeg: alpha",
+    "ffmpeg: alpha; java-imageio: alpha",
+    "ffmpeg: alpha; java-imageio: alpha; pillow: alpha",
+    "pypng: crash [python TypeError: can only assign array (not \"list\") to arra]"
+   ]
+  },
+  "tablao-noturns": {
+   "30": [
+    "ffmpeg: alpha; java-imageio: alpha; pillow: alpha",
+    "pypng: crash [python TypeError: can only assign array (not \"list\") to arra]"
+   ],
+   "120": [
+    "ffmpeg: alpha; java-imageio: alpha",
+    "ffmpeg: alpha; java-imageio: alpha; pillow: alpha",
+    "pypng: crash [python TypeError: can only assign array (not \"list\") to arra]"
+   ],
+   "300": [
+    "ffmpeg: alpha",
+    "ffmpeg: alpha; java-imageio: alpha",
+    "ffmpeg: alpha; java-imageio: alpha; pillow: alpha",
+    "pypng: crash [python TypeError: can only assign array (not \"list\") to arra]"
+   ]
+  },
+  "tablao-nopartition": {
+   "30": [],
+   "120": [],
+   "300": []
+  },
+  "fandango": {
+   "30": [],
+   "120": [],
+   "300": []
+  }
+ },
+ "first_exposure": {
+  "tablao": {
+   "pypng: crash [python TypeError: can only assign array (not \"list\") to arra]": 12,
+   "ffmpeg: alpha; java-imageio: alpha; pillow: alpha": 16,
+   "ffmpeg: alpha; java-imageio: alpha": 91,
+   "ffmpeg: alpha": 211
+  },
+  "tablao-noturns": {
+   "ffmpeg: alpha; java-imageio: alpha; pillow: alpha": 2,
+   "pypng: crash [python TypeError: can only assign array (not \"list\") to arra]": 3,
+   "ffmpeg: alpha; java-imageio: alpha": 39,
+   "ffmpeg: alpha": 186
+  },
+  "tablao-nopartition": {},
+  "fandango": {}
+ }
+}

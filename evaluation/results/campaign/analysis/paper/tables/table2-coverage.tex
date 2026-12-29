@@ -1,0 +1,26 @@
+% Generated from recorded measurements and the adjudicated catalog.
+\begin{table}[t]
+\centering
+\rowcolors{2}{gray!15}{white}
+\caption{Distinct equivalence classes and covered parser branches in the first $k$ valid inputs (per-format medians over runs). Totals sum those medians.}
+\label{tab:parser-code}
+\small
+\setlength{\tabcolsep}{2pt}\setlength{\aboverulesep}{1pt}\setlength{\belowrulesep}{1pt}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}Xrrrrrr}
+\rowcolor{tableheader}
+\textbf{Format ($k$)} & \multicolumn{2}{c}{\tablao} & \multicolumn{2}{c}{\fandango} & \multicolumn{2}{c}{\peach}\\
+\rowcolor{tableheader}
+ & Classes & Branches & Classes & Branches & Classes & Branches\\
+\hline
+PNG (30) & 30 & \num{832.5} & 0 & \num{0} & 7 & \num{345}\\
+BMP (64) & 46 & \num{210} & 0 & \num{0} & 6 & \num{157}\\
+TGA (56) & 37 & \num{162} & 0 & \num{0} & 5 & \num{120}\\
+WAVE (60) & 60 & \num{449} & 2 & \num{235} & 3 & \num{222}\\
+TAR (39) & 23 & \num{1183.5} & 19 & \num{458.5} & 3 & \num{382}\\
+CBOR (32) & 20 & \num{142} & 15 & \num{139} & 3 & \num{34}\\
+JSON (28) & 19 & \num{243} & 15 & \num{237} & 1 & \num{66}\\
+XML (73) & 28 & \num{2550.5} & 12 & \num{2224} & 2 & \num{702.5}\\
+\hline
+\textbf{Total} & \num{263} & \num{5772.5} & \num{63} & \num{3293.5} & \num{30} & \num{2028.5}\\
+\end{tabularx}
+\end{table}

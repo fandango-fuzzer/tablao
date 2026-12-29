@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\rowcolors{2}{gray!15}{white}
+\caption{Distinct equivalence classes and covered parser branches in the first $k$ valid inputs (per-format medians over runs). Totals sum those medians.}
+\label{tab:parser-code}
+\small
+\setlength{\tabcolsep}{2pt}\setlength{\aboverulesep}{1pt}\setlength{\belowrulesep}{1pt}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}Xrrrrrr}
+\rowcolor{tableheader}
+\textbf{Format ($k$)} & \multicolumn{2}{c}{\tablao} & \multicolumn{2}{c}{\fandango} & \multicolumn{2}{c}{\peach}\\
+\rowcolor{tableheader}
+ & Classes & Branches & Classes & Branches & Classes & Branches\\
+\hline
+PNG (\tn{subjects/png_large/k}) & \tn{rq3/classes@k/png_large/tablao} & \tnsep{rq4/coverage/branches@k/fandango/png_large/tablao_median} & \tn{rq3/classes@k/png_large/fandango} & \tnsep{rq4/coverage/branches@k/fandango/png_large/other_median} & \tn{rq2/peach/free/classes@k/png_large/median} & \tnsep{rq2/peach/free/branches@k/png_large/median}\\
+BMP (\tn{subjects/bmp_large/k}) & \tn{rq3/classes@k/bmp_large/tablao} & \tnsep{rq4/coverage/branches@k/fandango/bmp_large/tablao_median} & \tn{rq3/classes@k/bmp_large/fandango} & \tnsep{rq4/coverage/branches@k/fandango/bmp_large/other_median} & \tn{rq2/peach/free/classes@k/bmp_large/median} & \tnsep{rq2/peach/free/branches@k/bmp_large/median}\\
+TGA (\tn{subjects/tga_large/k}) & \tn{rq3/classes@k/tga_large/tablao} & \tnsep{rq4/coverage/branches@k/fandango/tga_large/tablao_median} & \tn{rq3/classes@k/tga_large/fandango} & \tnsep{rq4/coverage/branches@k/fandango/tga_large/other_median} & \tn{rq2/peach/free/classes@k/tga_large/median} & \tnsep{rq2/peach/free/branches@k/tga_large/median}\\
+WAVE (\tn{subjects/wave_large/k}) & \tn{rq3/classes@k/wave_large/tablao} & \tnsep{rq4/coverage/branches@k/fandango/wave_large/tablao_median} & \tn{rq3/classes@k/wave_large/fandango} & \tnsep{rq4/coverage/branches@k/fandango/wave_large/other_median} & \tn{rq2/peach/free/classes@k/wave_large/median} & \tnsep{rq2/peach/free/branches@k/wave_large/median}\\
+TAR (\tn{subjects/tar_large/k}) & \tn{rq3/classes@k/tar_large/tablao} & \tnsep{rq4/coverage/branches@k/fandango/tar_large/tablao_median} & \tn{rq3/classes@k/tar_large/fandango} & \tnsep{rq4/coverage/branches@k/fandango/tar_large/other_median} & \tn{rq2/peach/free/classes@k/tar_large/median} & \tnsep{rq2/peach/free/branches@k/tar_large/median}\\
+CBOR (\tn{subjects/cbor_large/k}) & \tn{rq3/classes@k/cbor_large/tablao} & \tnsep{rq4/coverage/branches@k/fandango/cbor_large/tablao_median} & \tn{rq3/classes@k/cbor_large/fandango} & \tnsep{rq4/coverage/branches@k/fandango/cbor_large/other_median} & \tn{rq2/peach/free/classes@k/cbor_large/median} & \tnsep{rq2/peach/free/branches@k/cbor_large/median}\\
+JSON (\tn{subjects/json_large/k}) & \tn{rq3/classes@k/json_large/tablao} & \tnsep{rq4/coverage/branches@k/fandango/json_large/tablao_median} & \tn{rq3/classes@k/json_large/fandango} & \tnsep{rq4/coverage/branches@k/fandango/json_large/other_median} & \tn{rq2/peach/free/classes@k/json_large/median} & \tnsep{rq2/peach/free/branches@k/json_large/median}\\
+XML (\tn{subjects/xml_large/k}) & \tn{rq3/classes@k/xml_large/tablao} & \tnsep{rq4/coverage/branches@k/fandango/xml_large/tablao_median} & \tn{rq3/classes@k/xml_large/fandango} & \tnsep{rq4/coverage/branches@k/fandango/xml_large/other_median} & \tn{rq2/peach/free/classes@k/xml_large/median} & \tnsep{rq2/peach/free/branches@k/xml_large/median}\\
+\hline
+\textbf{Total} & \sumformatmedians{rq3/classes@k}{tablao} & \sumformatmedians{rq4/coverage/branches@k/fandango}{tablao_median} & \sumformatmedians{rq3/classes@k}{fandango} & \sumformatmedians{rq4/coverage/branches@k/fandango}{other_median} & \sumformatmedians{rq2/peach/free/classes@k}{median} & \sumformatmedians{rq2/peach/free/branches@k}{median}\\
+\end{tabularx}
+\end{table}

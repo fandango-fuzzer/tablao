@@ -1,0 +1,1021 @@
+{
+ "format": "json",
+ "source": "build/differential/corpus/json-n",
+ "inputs": 187,
+ "files": 188,
+ "implementations": [
+  {
+   "name": "cjson",
+   "version": "1.7.18",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "yyjson",
+   "version": "0.13.0",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "json-c",
+   "version": "0.19 (Homebrew)",
+   "language": "C",
+   "note": "library not instrumented; driver built with sanitizers"
+  },
+  {
+   "name": "simdjson",
+   "version": "4.6.11 (Homebrew)",
+   "language": "C",
+   "note": "library not instrumented; driver built with sanitizers"
+  },
+  {
+   "name": "jansson",
+   "version": "2.15.1",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "nlohmann-json",
+   "version": "3.12.0",
+   "language": "C++ (ASan+UBSan)"
+  },
+  {
+   "name": "rapidjson",
+   "version": "commit 24b5e7a",
+   "language": "C++ (ASan+UBSan)"
+  },
+  {
+   "name": "python-json",
+   "version": "Python 3.14.7",
+   "language": "Python"
+  },
+  {
+   "name": "ujson",
+   "version": "6.0.0",
+   "language": "C (Python extension)"
+  },
+  {
+   "name": "go-encoding/json",
+   "version": "Go 1.27.1",
+   "language": "Go"
+  },
+  {
+   "name": "go-goccy/go-json",
+   "version": "0.11.2",
+   "language": "Go"
+  },
+  {
+   "name": "rust-serde_json",
+   "version": "1.0.154",
+   "language": "Rust"
+  },
+  {
+   "name": "rust-sonic-rs",
+   "version": "0.5.10",
+   "language": "Rust"
+  },
+  {
+   "name": "js-JSON.parse",
+   "version": "Node 26.10.0, V8 14.6 (Homebrew)",
+   "language": "JavaScript"
+  }
+ ],
+ "missing": [],
+ "outcomes": {
+  "cjson": {
+   "reject": 171,
+   "ok": 16
+  },
+  "yyjson": {
+   "reject": 187
+  },
+  "json-c": {
+   "reject": 152,
+   "ok": 35
+  },
+  "simdjson": {
+   "reject": 187
+  },
+  "jansson": {
+   "reject": 186,
+   "ok": 1
+  },
+  "nlohmann-json": {
+   "reject": 186,
+   "ok": 1
+  },
+  "rapidjson": {
+   "reject": 183,
+   "ok": 2,
+   "sanitizer": 2
+  },
+  "python-json": {
+   "reject": 184,
+   "ok": 3
+  },
+  "ujson": {
+   "reject": 171,
+   "ok": 16
+  },
+  "go-encoding/json": {
+   "reject": 187
+  },
+  "go-goccy/go-json": {
+   "reject": 187
+  },
+  "rust-serde_json": {
+   "reject": 187
+  },
+  "rust-sonic-rs": {
+   "reject": 185,
+   "crash": 2
+  },
+  "js-JSON.parse": {
+   "reject": 187
+  }
+ },
+ "agreeing_inputs": 143,
+ "classes": [
+  {
+   "signature": "json-c: accepts",
+   "majority": [
+    "cjson",
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "nlohmann-json",
+    "python-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 20,
+   "features": {
+    "not JSON (Python json)": 19,
+    "not UTF-8": 1
+   },
+   "files": [
+    "n_array_extra_comma.json",
+    "n_array_number_and_comma.json",
+    "n_number_0.3e+.json",
+    "n_number_0.3e.json",
+    "n_number_0_capital_E+.json",
+    "n_number_0_capital_E.json",
+    "n_number_0e+.json",
+    "n_number_0e.json",
+    "n_number_1.0e+.json",
+    "n_number_1.0e-.json",
+    "n_number_1.0e.json",
+    "n_number_9.e+.json",
+    "n_object_lone_continuation_byte_in_key_and_trailing_comma.json",
+    "n_object_single_quote.json",
+    "n_object_trailing_comma.json",
+    "n_object_trailing_comment.json",
+    "n_object_trailing_comment_slash_open.json",
+    "n_string_single_quote.json",
+    "n_structure_capitalized_True.json",
+    "n_structure_object_with_comment.json"
+   ],
+   "islands": {
+    "None": 20
+   },
+   "example_hex": "5b30455d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "reject",
+     "detail": "cJSON_Parse failed"
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "invalid character ']' in numeric literal"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "invalid character ']' in numeric literal"
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "invalid token near '0E'"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "Exponent part is missing a number in JSON at position 3 (line 1 column 4)"
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "int": "0"
+       }
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 4: syntax error while parsing value - invalid number; expected '+', '-', or digit after exponent; last read: '0E]'"
+    },
+    "python-json": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Expecting ',' delimiter: line 1 column 3 (char 2)"
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "Miss exponent in number."
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "invalid number at line 1 column 4"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid number at line 1 column 3   [0E]  ..^. "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "NUMBER_ERROR: Problem while parsing a number"
+    },
+    "ujson": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Unexpected character found when decoding array value (2)"
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "unexpected end of data"
+    }
+   }
+  },
+  {
+   "signature": "cjson: accepts; json-c: accepts; ujson: accepts",
+   "majority": [
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "nlohmann-json",
+    "python-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 12,
+   "features": {
+    "negative zero": 2,
+    "not JSON (Python json)": 12
+   },
+   "files": [
+    "n_number_-01.json",
+    "n_number_-2..json",
+    "n_number_0.e1.json",
+    "n_number_2.e+3.json",
+    "n_number_2.e-3.json",
+    "n_number_2.e3.json",
+    "n_number_neg_int_starting_with_zero.json",
+    "n_number_neg_real_without_int_part.json",
+    "n_number_real_without_fractional_part.json",
+    "n_number_with_leading_zero.json",
+    "n_string_unescaped_newline.json",
+    "n_string_unescaped_tab.json"
+   ],
+   "islands": {
+    "None": 12
+   },
+   "example_hex": "5b312e5d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "int": "1"
+       }
+      ]
+     }
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "invalid character ']' in numeric literal"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "invalid character ']' in numeric literal"
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "invalid token near '1.'"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "Unterminated fractional number in JSON at position 3 (line 1 column 4)"
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "int": "1"
+       }
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 4: syntax error while parsing value - invalid number; expected digit after '.'; last read: '1.]'"
+    },
+    "python-json": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Expecting ',' delimiter: line 1 column 3 (char 2)"
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "Miss fraction part in number."
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "invalid number at line 1 column 4"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid number at line 1 column 3   [1.]  ..^. "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "NUMBER_ERROR: Problem while parsing a number"
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "int": "1"
+       }
+      ]
+     }
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "no digit after decimal point"
+    }
+   }
+  },
+  {
+   "signature": "cjson: accepts",
+   "majority": [
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "json-c",
+    "nlohmann-json",
+    "python-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 4,
+   "features": {
+    "not JSON (Python json)": 4
+   },
+   "files": [
+    "n_string_invalid_unicode_escape.json",
+    "n_string_unescaped_ctrl_char.json",
+    "n_structure_null-byte-outside-string.json",
+    "n_structure_whitespace_formfeed.json"
+   ],
+   "islands": {
+    "None": 4
+   },
+   "example_hex": "5b005d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "ok",
+     "value": {
+      "array": []
+     }
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "invalid character '\\x00' looking for beginning of value"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "invalid character '\\x00' looking for beginning of value"
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "invalid token near end of file"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "Unexpected token '\u0000', \"[\u0000]\" is not valid JSON"
+    },
+    "json-c": {
+     "kind": "reject",
+     "detail": "unexpected end of data"
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 2: syntax error while parsing value - unexpected end of input; expected '[', '{', or a literal"
+    },
+    "python-json": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Expecting value: line 1 column 2 (char 1)"
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "Invalid value."
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "expected value at line 1 column 2"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid JSON value at line 1 column 2   [\u0000]  .^. "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "NUMBER_ERROR: Problem while parsing a number"
+    },
+    "ujson": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Expected object or value"
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "unexpected character, expected a JSON value"
+    }
+   }
+  },
+  {
+   "signature": "json-c: accepts; python-json: accepts; ujson: accepts",
+   "majority": [
+    "cjson",
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "nlohmann-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 3,
+   "features": {
+    "NaN or Infinity literal": 3
+   },
+   "files": [
+    "n_number_NaN.json",
+    "n_number_infinity.json",
+    "n_number_minus_infinity.json"
+   ],
+   "islands": {
+    "None": 3
+   },
+   "example_hex": "5b4e614e5d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "reject",
+     "detail": "cJSON_Parse failed"
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "invalid character 'N' looking for beginning of value"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "invalid character 'N' looking for beginning of value"
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "invalid token near 'NaN'"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "Unexpected token 'N', \"[NaN]\" is not valid JSON"
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "nan"
+       }
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 2: syntax error while parsing value - invalid literal; last read: '[N'"
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "nan"
+       }
+      ]
+     }
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "Invalid value."
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "expected value at line 1 column 2"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid JSON value at line 1 column 2   [NaN]  .^... "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "TAPE_ERROR: The JSON document has an improper structure: missing or superfluous commas, braces, missing keys, etc.  This is a fatal and unrecoverable error."
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "nan"
+       }
+      ]
+     }
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "unexpected character, expected a JSON value"
+    }
+   }
+  },
+  {
+   "signature": "jansson: accepts; nlohmann-json: accepts; rapidjson: accepts",
+   "majority": [
+    "cjson",
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "js-JSON.parse",
+    "json-c",
+    "python-json",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "features": {
+    "not JSON (Python json)": 1
+   },
+   "files": [
+    "n_multidigit_number_then_00.json"
+   ],
+   "islands": {
+    "None": 1
+   },
+   "example_hex": "31323300",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "reject",
+     "detail": "bytes after the value"
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "bytes after the value"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "bytes after the value"
+    },
+    "jansson": {
+     "kind": "ok",
+     "value": {
+      "int": "123"
+     }
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "Unexpected non-whitespace character after JSON at position 3 (line 1 column 4)"
+    },
+    "json-c": {
+     "kind": "reject",
+     "detail": "bytes after the value"
+    },
+    "nlohmann-json": {
+     "kind": "ok",
+     "value": {
+      "int": "123"
+     }
+    },
+    "python-json": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Extra data: line 1 column 4 (char 3)"
+    },
+    "rapidjson": {
+     "kind": "ok",
+     "value": {
+      "int": "123"
+     }
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "trailing characters at line 1 column 4"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "JSON has non-whitespace trailing characters after the value at line 1 column 4   123\u0000  ...^ "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "NUMBER_ERROR: Problem while parsing a number"
+    },
+    "ujson": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Trailing data"
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "unexpected content after document"
+    }
+   }
+  },
+  {
+   "signature": "rapidjson: accepts",
+   "majority": [
+    "cjson",
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "json-c",
+    "nlohmann-json",
+    "python-json",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "features": {
+    "not UTF-8": 1
+   },
+   "files": [
+    "n_structure_incomplete_UTF8_BOM.json"
+   ],
+   "islands": {
+    "None": 1
+   },
+   "example_hex": "efbb7b7d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "reject",
+     "detail": "cJSON_Parse failed"
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "invalid character '\\xef' looking for beginning of value"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "invalid character '\\xef' looking for beginning of value"
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "unable to decode byte 0xef"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "not UTF-8"
+    },
+    "json-c": {
+     "kind": "reject",
+     "detail": "unexpected character"
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 3: syntax error while parsing value - invalid BOM; must be 0xEF 0xBB 0xBF if given; last read: '\ufffd{'"
+    },
+    "python-json": {
+     "kind": "reject",
+     "detail": "UnicodeDecodeError: 'utf-8' codec can't decode bytes in position 0-1: invalid continuation byte"
+    },
+    "rapidjson": {
+     "kind": "ok",
+     "value": {
+      "object": []
+     }
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "expected value at line 1 column 1"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid JSON value at line 1 column 1   \ufffd{}  ^... "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "UTF8_ERROR: The input is not valid UTF-8"
+    },
+    "ujson": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Expected object or value"
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "unexpected character, expected a JSON value"
+    }
+   }
+  },
+  {
+   "signature": "rapidjson: sanitizer [SUMMARY: AddressSanitizer: stack-overflow document.h:2837 in rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>::String(char const*, unsigned int, bool)]; rust-sonic-rs: crash [signal 11]",
+   "majority": [
+    "cjson",
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "json-c",
+    "nlohmann-json",
+    "python-json",
+    "rust-serde_json",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "features": {
+    "not JSON (Python json)": 1
+   },
+   "files": [
+    "n_structure_open_array_object.json"
+   ],
+   "islands": {
+    "None": 1
+   },
+   "example_sha256": "48b232fcd18ce2f714a16651ea9f27c04498dcd31ea1329a288c7aa981e1b531",
+   "example_bytes": 250001,
+   "example_hex_prefix": "5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b7b22223a5b",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "reject",
+     "detail": "cJSON_Parse failed"
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "exceeded max depth"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "invalid character \"[\" exceeded max depth"
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "maximum parsing depth reached near '['"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "Unexpected end of JSON input"
+    },
+    "json-c": {
+     "kind": "reject",
+     "detail": "nesting too deep"
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 2, column 1: syntax error while parsing value - unexpected end of input; expected '[', '{', or a literal"
+    },
+    "python-json": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Expecting value: line 2 column 1 (char 250001)"
+    },
+    "rapidjson": {
+     "kind": "sanitizer",
+     "detail": "SUMMARY: AddressSanitizer: stack-overflow document.h:2837 in rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>::String(char const*, unsigned int, bool)"
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "recursion limit exceeded at line 1 column 317"
+    },
+    "rust-sonic-rs": {
+     "kind": "crash",
+     "detail": "signal 11"
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "TAPE_ERROR: The JSON document has an improper structure: missing or superfluous commas, braces, missing keys, etc.  This is a fatal and unrecoverable error."
+    },
+    "ujson": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Reached object decoding depth limit"
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "unexpected end of data"
+    }
+   }
+  },
+  {
+   "signature": "rapidjson: sanitizer [SUMMARY: AddressSanitizer: stack-overflow reader.h:825 in void rapidjson::GenericReader<rapidjson::UTF8<char>, rapidjson::UTF8<char>, rapidjson::CrtAllocator>::ParseArray<18u, rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>, rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>>(rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>&, rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>&)]; rust-sonic-rs: crash [signal 11]",
+   "majority": [
+    "cjson",
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "json-c",
+    "nlohmann-json",
+    "python-json",
+    "rust-serde_json",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "features": {
+    "not JSON (Python json)": 1
+   },
+   "files": [
+    "n_structure_100000_opening_arrays.json"
+   ],
+   "islands": {
+    "None": 1
+   },
+   "example_sha256": "13f86ea1e7edd116d18d4ba6c6fa114cd3c927516182d24259623874955d21d1",
+   "example_bytes": 100000,
+   "example_hex_prefix": "5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "reject",
+     "detail": "cJSON_Parse failed"
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "exceeded max depth"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "invalid character \"[\" exceeded max depth"
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "maximum parsing depth reached near '['"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "Unexpected end of JSON input"
+    },
+    "json-c": {
+     "kind": "reject",
+     "detail": "nesting too deep"
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 100001: syntax error while parsing value - unexpected end of input; expected '[', '{', or a literal"
+    },
+    "python-json": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Expecting value: line 1 column 100001 (char 100000)"
+    },
+    "rapidjson": {
+     "kind": "sanitizer",
+     "detail": "SUMMARY: AddressSanitizer: stack-overflow reader.h:825 in void rapidjson::GenericReader<rapidjson::UTF8<char>, rapidjson::UTF8<char>, rapidjson::CrtAllocator>::ParseArray<18u, rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>, rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>>(rapidjson::EncodedInputStream<rapidjson::UTF8<char>, rapidjson::MemoryStream>&, rapidjson::GenericDocument<rapidjson::UTF8<char>, rapidjson::MemoryPoolAllocator<rapidjson::CrtAllocator>, rapidjson::CrtAllocator>&)"
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "recursion limit exceeded at line 1 column 128"
+    },
+    "rust-sonic-rs": {
+     "kind": "crash",
+     "detail": "signal 11"
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "TAPE_ERROR: The JSON document has an improper structure: missing or superfluous commas, braces, missing keys, etc.  This is a fatal and unrecoverable error."
+    },
+    "ujson": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Reached object decoding depth limit"
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "unexpected end of data"
+    }
+   }
+  },
+  {
+   "signature": "ujson: accepts",
+   "majority": [
+    "cjson",
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "json-c",
+    "nlohmann-json",
+    "python-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "features": {
+    "not JSON (Python json)": 1
+   },
+   "files": [
+    "n_array_just_minus.json"
+   ],
+   "islands": {
+    "None": 1
+   },
+   "example_hex": "5b2d5d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "reject",
+     "detail": "cJSON_Parse failed"
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "invalid character ']' in numeric literal"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "invalid character ']' in numeric literal"
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "invalid token near '-'"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "No number after minus sign in JSON at position 2 (line 1 column 3)"
+    },
+    "json-c": {
+     "kind": "reject",
+     "detail": "number expected"
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 3: syntax error while parsing value - invalid number; expected digit after '-'; last read: '-]'"
+    },
+    "python-json": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Expecting value: line 1 column 2 (char 1)"
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "Invalid value."
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "invalid number at line 1 column 3"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid number at line 1 column 2   [-]  .^. "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "NUMBER_ERROR: Problem while parsing a number"
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "int": "0"
+       }
+      ]
+     }
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "no digit after sign"
+    }
+   }
+  }
+ ],
+ "seconds": 2.1
+}

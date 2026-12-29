@@ -1,0 +1,123 @@
+\begin{figure*}[t]
+\centering
+\lstdefinelanguage{PNGExcerpt}{morekeywords={where},morestring=[b]',morecomment=[l]{\#},sensitive=true}
+\lstdefinestyle{pngspec}{
+  language=PNGExcerpt,
+  basicstyle=\ttfamily\footnotesize,
+  keywordstyle=\color{basecolor!75!black}\bfseries,
+  stringstyle=\color{classdark},
+  commentstyle=\color{grammarlogic!75!black},
+  moredelim=**[s][\color{grammarnonterm}]{<}{>},
+  literate={|}{{\textcolor{classdark}{\bfseries|}}}1,
+  backgroundcolor=\color{accent!7},
+  rulecolor=\color{grammarnonterm!70},
+  frame=single,framerule=.5pt,framesep=3pt,
+  xleftmargin=2pt,xrightmargin=2pt,
+  columns=fullflexible,keepspaces=true,showstringspaces=false,
+  breaklines=true,breakatwhitespace=true,breakindent=1.5em,
+  aboveskip=0pt,belowskip=0pt
+}
+\noindent\begin{minipage}[t]{0.69\textwidth}
+\vspace{0pt}
+\begin{nolinenumbers}
+\begin{lstlisting}[style=pngspec]
+<ihdr>        ::= <ihdr_len> b'IHDR' <ihdr_data> <ihdr_crc>
+<ihdr_data>   ::= <width> <height> <bit_depth> <colour_type> <compression> <filter_method> <interlace>
+<bit_depth>   ::= b'\x01' | b'\x02' | b'\x04' | b'\x08' | b'\x10'
+<colour_type> ::= b'\x00' | b'\x02' | b'\x03' | b'\x04' | b'\x06'
+<interlace>   ::= b'\x00' | b'\x01'
+# The header length and CRC must match its data.
+where <ihdr_len> == len(bytes(<ihdr_data>)).to_bytes(4, 'big')
+where <ihdr_crc> == zlib.crc32(b'IHDR' + bytes(<ihdr_data>)).to_bytes(4, 'big')
+where bytes(<bit_depth>)[0] in {
+    0: (1, 2, 4, 8, 16),  # gray
+    2: (8, 16),           # RGB
+    3: (1, 2, 4, 8),      # indexed
+    4: (8, 16),           # gray with alpha
+    6: (8, 16)            # RGBA
+}[bytes(<colour_type>)[0]]
+# Indexed images need a palette; gray images have none.
+<palette>   ::= <plte>? | <one_entry_plte>
+<plte>      ::= <plte_len> b'PLTE' <plte_data> <plte_crc>
+<plte_data> ::= <rgb>{1,256}
+# In "A if B else C", use A when B holds and C otherwise.
+where ((len(bytes(<palette>)) > 0) if bytes(<colour_type>) == b'\x03'
+       else ((len(bytes(<palette>)) == 0) if bytes(<colour_type>) in (b'\x00', b'\x04')
+             else True))
+where ((len(bytes(<plte_data>)) == 3 * 2 ** bytes(<bit_depth>)[0]) if bytes(<colour_type>) == b'\x03'
+       else True)
+\end{lstlisting}
+\end{nolinenumbers}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.29\textwidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}[x=1cm, y=1cm, font=\tiny,
+  cell/.style={draw=classdark, line width=0.3pt},
+  column/.style={draw=classdark, line width=0.8pt},
+  none/.style={inner sep=0pt, text=basecolor, font=\tiny\bfseries},
+  ctype/.style={anchor=south, inner sep=1.5pt, text=grammarnonterm},
+  title/.style={anchor=south, font=\scriptsize, inner sep=1pt}]
+\def\pw{0.92}\def\ph{0.46}\def\psep{3.0}
+\def\phalf#1#2#3#4{%
+  \ifnum#4=0
+    \filldraw[cell, fill=white] (#2,#3) rectangle ++(\pw/2,-\ph);
+    \node[none] at ({#2+\pw/4},{#3-\ph/2}) {0};
+  \else
+    \filldraw[cell, fill=classfill!30] (#2,#3) rectangle ++(\pw/2,-\ph);
+    \foreach \pk in {1,...,#4} {
+      \pgfmathsetmacro{\pdx}{0.07+0.16*mod(\pk-1,3)}
+      \pgfmathsetmacro{\pdy}{0.07+0.12*floor((\pk-1)/3)}
+      \fill[#1] ({#2+\pdx},{#3-\pdy}) circle (0.8pt);}
+  \fi}
+\def\popcells{0/0/5/2, 0/1/6/3, 0/2/6/1, 0/3/3/0, 0/4/1/1, 1/0/4/2, 1/1/7/5,
+  2/1/4/1, 2/2/2/0, 2/3/2/0, 2/4/1/0, 3/0/7/3, 3/1/5/6, 4/0/2/1, 4/1/7/3}
+\def\popcolumns{0/0/5, 1/0/2, 2/1/5, 3/0/2, 4/0/2}
+\foreach \pc/\pr/\pa/\pb in \popcells {
+  \phalf{basecolor}{\pc*\pw}{-\pr*\ph}{\pa}
+  \phalf{basecolor}{\pc*\pw+\pw/2}{-\pr*\ph}{\pb}
+  \phalf{tablaocolor}{\pc*\pw}{-\psep-\pr*\ph}{3}
+  \phalf{tablaocolor}{\pc*\pw+\pw/2}{-\psep-\pr*\ph}{3}
+}
+\foreach \pc/\pa/\pb in \popcolumns {
+  \draw[column] (\pc*\pw,-\pa*\ph) rectangle ++(\pw,{-(\pb-\pa)*\ph});
+  \draw[column] (\pc*\pw,{-\psep-\pa*\ph}) rectangle ++(\pw,{-(\pb-\pa)*\ph});
+}
+\foreach \poff in {0,\psep} {
+  \foreach \pc/\pname in {0/gray, 1/RGB, 2/indexed, 3/gray$+\alpha$, 4/RGBA} {
+    \node[ctype] at ({\pc*\pw+\pw/2},{-\poff}) {\pname};
+  }
+  \foreach \pr/\pdepth in {0/16, 1/8, 2/4, 3/2, 4/1} {
+    \node[text=classdark] at ({5*\pw+0.16},{-\poff-(\pr+0.5)*\ph}) {\pdepth};
+  }
+  \node[ctype, text=classdark] at ({5*\pw+0.16},{-\poff}) {bits};
+}
+\node[title] at ({2.5*\pw},0.27) {\textbf{(a)} 90 inputs at random};
+\node[title] at ({2.5*\pw},{-\psep+0.27}) {\textbf{(b)} 90 inputs in turns};
+\end{tikzpicture}
+\par\vspace{1pt}
+\begin{tikzpicture}
+\begin{axis}[scale only axis, width=\linewidth-0.6cm, height=2.03cm,
+  xmin=0, xmax=90, ymin=0, ymax=30, xtick={0,30,90}, ytick={0,15,30},
+  tick label style={font=\tiny, inner sep=1pt}, major tick length=1.5pt,
+  axis line style={grammarlogic, line width=0.3pt}, tick style={grammarlogic, line width=0.3pt},
+  xlabel={inputs}, xlabel style={font=\tiny, inner sep=1pt, yshift=3pt}, clip=false]
+\draw[grammarlogic, densely dotted, line width=0.3pt] (axis cs:30,0) -- (axis cs:30,30);
+\addplot[tablaocolor, thick] coordinates {(0,0) (30,30) (90,30)};
+\addplot[basecolor, thick, const plot] coordinates {(0,0) (1,1) (2,2) (3,3) (4,4) (6,5) (7,6)
+  (8,7) (9,8) (10,9) (12,10) (13,11) (16,12) (17,13) (19,14) (21,15) (25,16) (26,17) (28,18)
+  (31,19) (32,20) (44,21) (46,22) (50,23) (62,24) (63,25) (69,26) (90,26)};
+\fill[basecolor] (axis cs:30,18) circle (1.2pt);
+\node[font=\tiny, text=basecolor, anchor=north west, inner sep=1pt] at (axis cs:30,18) {18};
+\node[font=\tiny, text=tablaocolor, anchor=south east, inner sep=1pt] at (axis cs:90,30) {turns: 30};
+\node[font=\tiny, text=basecolor, anchor=north east, inner sep=1pt] at (axis cs:90,26) {random: 26};
+\node[rotate=90, font=\tiny, anchor=south, inner sep=1pt] at (rel axis cs:0,0.5)
+  [xshift=-0.35cm] {classes};
+\node[anchor=south, font=\scriptsize, inner sep=1pt] at (rel axis cs:0.5,1) [yshift=2pt]
+  {\textbf{(c)} classes covered};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+\caption{From a PNG specification to equivalence-class coverage. The grammar alternatives and depth constraint in the excerpt leave 30 valid combinations of color type, bit depth and interlacing. Each half-cell in the grids represents one equivalence class and each dot one input: (a) 90 inputs drawn without targeting classes; (b) 90 inputs taken in turns; (c) the class reach as inputs accumulate.}
+\label{fig:png-spec}\label{fig:population}
+\end{figure*}

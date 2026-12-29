@@ -1,0 +1,19 @@
+[package]
+name = "rsxml"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# XML drivers, kept apart from drivers/rust so that their dependencies do not change that
+# crate's lock file.
+[dependencies]
+quick-xml = { version = "=0.42.0", features = ["encoding"] }
+roxmltree = "=0.21.1"
+xml = "=1.4.0"
+serde_json = "=1.0.154"
+hex = "0.4"
+libc = "0.2"
+
+[profile.release]
+debug = 1
+panic = "unwind"

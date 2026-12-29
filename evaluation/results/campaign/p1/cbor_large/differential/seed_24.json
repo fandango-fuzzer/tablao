@@ -1,0 +1,195 @@
+{
+ "format": "cbor_large",
+ "seed": 24,
+ "implementations": [
+  "tinycbor",
+  "libcbor",
+  "qcbor",
+  "cbor2",
+  "go-fxamacker/cbor",
+  "rust-ciborium"
+ ],
+ "arms": {
+  "tablao": [
+   "go-fxamacker/cbor: array.kind; libcbor: reject; rust-ciborium: reject",
+   "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind",
+   "go-fxamacker/cbor: item.kind; rust-ciborium: item.kind",
+   "go-fxamacker/cbor: kind; rust-ciborium: kind",
+   "go-fxamacker/cbor: map.kind; qcbor: reject; rust-ciborium: map.kind",
+   "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind",
+   "go-fxamacker/cbor: reject; qcbor: reject",
+   "go-fxamacker/cbor: reject; qcbor: reject; rust-ciborium: map.kind",
+   "libcbor: reject; qcbor: reject; rust-ciborium: reject (tie)",
+   "libcbor: reject; rust-ciborium: reject",
+   "qcbor: reject"
+  ],
+  "tablao-noturns": [
+   "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind",
+   "go-fxamacker/cbor: kind; rust-ciborium: kind",
+   "go-fxamacker/cbor: reject; qcbor: reject",
+   "libcbor: reject; rust-ciborium: reject",
+   "qcbor: reject"
+  ],
+  "tablao-nopartition": [
+   "cbor2: accepts; tinycbor: accepts",
+   "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind",
+   "go-fxamacker/cbor: kind; rust-ciborium: kind",
+   "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind",
+   "go-fxamacker/cbor: reject; qcbor: reject",
+   "libcbor: reject; qcbor: reject; rust-ciborium: reject (tie)",
+   "libcbor: reject; rust-ciborium: reject",
+   "qcbor: reject"
+  ],
+  "fandango": [
+   "go-fxamacker/cbor: array.kind; libcbor: reject; rust-ciborium: reject",
+   "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind",
+   "go-fxamacker/cbor: kind; rust-ciborium: kind",
+   "go-fxamacker/cbor: map.kind; libcbor: reject; rust-ciborium: reject",
+   "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind",
+   "go-fxamacker/cbor: reject; qcbor: reject; rust-ciborium: array.kind",
+   "libcbor: reject; rust-ciborium: reject",
+   "qcbor: reject"
+  ]
+ },
+ "within": {
+  "tablao": {
+   "30": [
+    "go-fxamacker/cbor: item.kind; rust-ciborium: item.kind",
+    "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind",
+    "go-fxamacker/cbor: reject; qcbor: reject",
+    "libcbor: reject; rust-ciborium: reject",
+    "qcbor: reject"
+   ],
+   "120": [
+    "go-fxamacker/cbor: array.kind; libcbor: reject; rust-ciborium: reject",
+    "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind",
+    "go-fxamacker/cbor: item.kind; rust-ciborium: item.kind",
+    "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind",
+    "go-fxamacker/cbor: reject; qcbor: reject",
+    "libcbor: reject; rust-ciborium: reject",
+    "qcbor: reject"
+   ],
+   "300": [
+    "go-fxamacker/cbor: array.kind; libcbor: reject; rust-ciborium: reject",
+    "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind",
+    "go-fxamacker/cbor: item.kind; rust-ciborium: item.kind",
+    "go-fxamacker/cbor: kind; rust-ciborium: kind",
+    "go-fxamacker/cbor: map.kind; qcbor: reject; rust-ciborium: map.kind",
+    "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind",
+    "go-fxamacker/cbor: reject; qcbor: reject",
+    "go-fxamacker/cbor: reject; qcbor: reject; rust-ciborium: map.kind",
+    "libcbor: reject; qcbor: reject; rust-ciborium: reject (tie)",
+    "libcbor: reject; rust-ciborium: reject",
+    "qcbor: reject"
+   ]
+  },
+  "tablao-noturns": {
+   "30": [
+    "go-fxamacker/cbor: kind; rust-ciborium: kind",
+    "libcbor: reject; rust-ciborium: reject"
+   ],
+   "120": [
+    "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind",
+    "go-fxamacker/cbor: kind; rust-ciborium: kind",
+    "libcbor: reject; rust-ciborium: reject",
+    "qcbor: reject"
+   ],
+   "300": [
+    "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind",
+    "go-fxamacker/cbor: kind; rust-ciborium: kind",
+    "go-fxamacker/cbor: reject; qcbor: reject",
+    "libcbor: reject; rust-ciborium: reject",
+    "qcbor: reject"
+   ]
+  },
+  "tablao-nopartition": {
+   "30": [
+    "cbor2: accepts; tinycbor: accepts",
+    "libcbor: reject; rust-ciborium: reject",
+    "qcbor: reject"
+   ],
+   "120": [
+    "cbor2: accepts; tinycbor: accepts",
+    "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind",
+    "go-fxamacker/cbor: reject; qcbor: reject",
+    "libcbor: reject; qcbor: reject; rust-ciborium: reject (tie)",
+    "libcbor: reject; rust-ciborium: reject",
+    "qcbor: reject"
+   ],
+   "300": [
+    "cbor2: accepts; tinycbor: accepts",
+    "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind",
+    "go-fxamacker/cbor: kind; rust-ciborium: kind",
+    "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind",
+    "go-fxamacker/cbor: reject; qcbor: reject",
+    "libcbor: reject; qcbor: reject; rust-ciborium: reject (tie)",
+    "libcbor: reject; rust-ciborium: reject",
+    "qcbor: reject"
+   ]
+  },
+  "fandango": {
+   "30": [
+    "libcbor: reject; rust-ciborium: reject",
+    "qcbor: reject"
+   ],
+   "120": [
+    "go-fxamacker/cbor: kind; rust-ciborium: kind",
+    "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind",
+    "libcbor: reject; rust-ciborium: reject",
+    "qcbor: reject"
+   ],
+   "300": [
+    "go-fxamacker/cbor: array.kind; libcbor: reject; rust-ciborium: reject",
+    "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind",
+    "go-fxamacker/cbor: kind; rust-ciborium: kind",
+    "go-fxamacker/cbor: map.kind; libcbor: reject; rust-ciborium: reject",
+    "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind",
+    "go-fxamacker/cbor: reject; qcbor: reject; rust-ciborium: array.kind",
+    "libcbor: reject; rust-ciborium: reject",
+    "qcbor: reject"
+   ]
+  }
+ },
+ "first_exposure": {
+  "tablao": {
+   "libcbor: reject; rust-ciborium: reject": 2,
+   "go-fxamacker/cbor: item.kind; rust-ciborium: item.kind": 4,
+   "go-fxamacker/cbor: reject; qcbor: reject": 5,
+   "qcbor: reject": 10,
+   "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind": 14,
+   "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind": 82,
+   "go-fxamacker/cbor: array.kind; libcbor: reject; rust-ciborium: reject": 116,
+   "go-fxamacker/cbor: kind; rust-ciborium: kind": 185,
+   "libcbor: reject; qcbor: reject; rust-ciborium: reject (tie)": 258,
+   "go-fxamacker/cbor: reject; qcbor: reject; rust-ciborium: map.kind": 263,
+   "go-fxamacker/cbor: map.kind; qcbor: reject; rust-ciborium: map.kind": 280
+  },
+  "tablao-noturns": {
+   "go-fxamacker/cbor: kind; rust-ciborium: kind": 17,
+   "libcbor: reject; rust-ciborium: reject": 22,
+   "qcbor: reject": 31,
+   "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind": 77,
+   "go-fxamacker/cbor: reject; qcbor: reject": 132
+  },
+  "tablao-nopartition": {
+   "libcbor: reject; rust-ciborium: reject": 3,
+   "qcbor: reject": 5,
+   "cbor2: accepts; tinycbor: accepts": 20,
+   "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind": 60,
+   "go-fxamacker/cbor: reject; qcbor: reject": 76,
+   "libcbor: reject; qcbor: reject; rust-ciborium: reject (tie)": 114,
+   "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind": 182,
+   "go-fxamacker/cbor: kind; rust-ciborium: kind": 260
+  },
+  "fandango": {
+   "qcbor: reject": 11,
+   "libcbor: reject; rust-ciborium: reject": 16,
+   "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind": 54,
+   "go-fxamacker/cbor: kind; rust-ciborium: kind": 68,
+   "go-fxamacker/cbor: array.kind; libcbor: reject; rust-ciborium: reject": 160,
+   "go-fxamacker/cbor: map.kind; libcbor: reject; rust-ciborium: reject": 245,
+   "go-fxamacker/cbor: reject; qcbor: reject; rust-ciborium: array.kind": 248,
+   "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind": 283
+  }
+ }
+}

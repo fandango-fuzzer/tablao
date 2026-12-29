@@ -1,0 +1,118 @@
+{
+ "subject": "json_large",
+ "split_symbols": [
+  "<presence0>",
+  "<top>",
+  "<object1>",
+  "<array1>",
+  "<literal>",
+  "<number>",
+  "<char>",
+  "<value2>",
+  "<object2>"
+ ],
+ "fields": [
+  [
+   "<top>",
+   false
+  ],
+  [
+   "<object1>",
+   false
+  ],
+  [
+   "<array1>",
+   false
+  ],
+  [
+   "<literal>",
+   true
+  ],
+  [
+   "<number>",
+   false
+  ],
+  [
+   "<char>",
+   false
+  ],
+  [
+   "<value2>",
+   false
+  ],
+  [
+   "<object2>",
+   false
+  ]
+ ],
+ "k": 28,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "variants": {
+  "original": {
+   "kind": "original",
+   "sha256": "89d6bebe1e03d5b7de09066178dc918fd5a74bc926e371d54c199df89f84efb5"
+  },
+  "reorder": {
+   "kind": "rewrite",
+   "sha256": "3a272a0c26838292ea68449a7ae167bc9a7e5c5c8fed6f12bf212bba3560b729"
+  },
+  "membership": {
+   "kind": "rewrite",
+   "sha256": "d86425e3288ccdacbfb80b5425b0ec34d5eef92e35319b88691443bf72757814"
+  },
+  "disjunction": {
+   "kind": "rewrite",
+   "sha256": "86db66415ae97b7b3679d799c5463a16eaadbdc4fdce4f6141d5b94ab14b40ef"
+  },
+  "inline": {
+   "kind": "rewrite",
+   "sha256": "3022f86560a381d2df172bb76167d9194c9ea00ff6ea4e95191d29d858267303"
+  },
+  "combined": {
+   "kind": "rewrite",
+   "sha256": "060ec83797d759b1ff31acd023294488f386819aa3cd7410eaf9dba8aa239aae"
+  }
+ },
+ "not_widened": [
+  "<presence0>",
+  "<top>",
+  "<object1>",
+  "<array1>",
+  "<literal>",
+  "<number>",
+  "<char>",
+  "<value2>",
+  "<object2>"
+ ]
+}

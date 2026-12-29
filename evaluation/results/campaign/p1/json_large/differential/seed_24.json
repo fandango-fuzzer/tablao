@@ -1,0 +1,163 @@
+{
+ "format": "json_large",
+ "seed": 24,
+ "implementations": [
+  "cjson",
+  "yyjson",
+  "json-c",
+  "simdjson",
+  "jansson",
+  "nlohmann-json",
+  "rapidjson",
+  "python-json",
+  "ujson",
+  "go-encoding/json",
+  "go-goccy/go-json",
+  "rust-serde_json",
+  "rust-sonic-rs",
+  "js-JSON.parse"
+ ],
+ "arms": {
+  "tablao": [
+   "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+   "json-c: array.object",
+   "json-c: array.string",
+   "json-c: object",
+   "json-c: object.string",
+   "json-c: object.string; rapidjson: reject",
+   "json-c: string",
+   "rapidjson: reject"
+  ],
+  "tablao-noturns": [
+   "jansson: reject; json-c: object; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+   "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+   "json-c: array.string",
+   "rapidjson: reject"
+  ],
+  "tablao-nopartition": [
+   "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+   "json-c: object",
+   "json-c: string",
+   "rapidjson: reject"
+  ],
+  "fandango": [
+   "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+   "json-c: array.string",
+   "json-c: object",
+   "json-c: object.string",
+   "rapidjson: reject"
+  ]
+ },
+ "within": {
+  "tablao": {
+   "30": [
+    "json-c: array.object",
+    "json-c: array.string",
+    "json-c: object.string; rapidjson: reject",
+    "rapidjson: reject"
+   ],
+   "120": [
+    "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+    "json-c: array.object",
+    "json-c: array.string",
+    "json-c: object",
+    "json-c: object.string; rapidjson: reject",
+    "json-c: string",
+    "rapidjson: reject"
+   ],
+   "300": [
+    "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+    "json-c: array.object",
+    "json-c: array.string",
+    "json-c: object",
+    "json-c: object.string",
+    "json-c: object.string; rapidjson: reject",
+    "json-c: string",
+    "rapidjson: reject"
+   ]
+  },
+  "tablao-noturns": {
+   "30": [
+    "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject"
+   ],
+   "120": [
+    "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+    "json-c: array.string"
+   ],
+   "300": [
+    "jansson: reject; json-c: object; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+    "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+    "json-c: array.string",
+    "rapidjson: reject"
+   ]
+  },
+  "tablao-nopartition": {
+   "30": [
+    "rapidjson: reject"
+   ],
+   "120": [
+    "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+    "json-c: object",
+    "json-c: string",
+    "rapidjson: reject"
+   ],
+   "300": [
+    "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+    "json-c: object",
+    "json-c: string",
+    "rapidjson: reject"
+   ]
+  },
+  "fandango": {
+   "30": [
+    "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+    "json-c: object.string"
+   ],
+   "120": [
+    "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+    "json-c: array.string",
+    "json-c: object",
+    "json-c: object.string",
+    "rapidjson: reject"
+   ],
+   "300": [
+    "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+    "json-c: array.string",
+    "json-c: object",
+    "json-c: object.string",
+    "rapidjson: reject"
+   ]
+  }
+ },
+ "first_exposure": {
+  "tablao": {
+   "json-c: object.string; rapidjson: reject": 5,
+   "rapidjson: reject": 15,
+   "json-c: array.string": 17,
+   "json-c: array.object": 20,
+   "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject": 32,
+   "json-c: object": 44,
+   "json-c: string": 58,
+   "json-c: object.string": 133
+  },
+  "tablao-noturns": {
+   "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject": 15,
+   "json-c: array.string": 87,
+   "rapidjson: reject": 144,
+   "jansson: reject; json-c: object; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject": 219
+  },
+  "tablao-nopartition": {
+   "rapidjson: reject": 5,
+   "json-c: object": 33,
+   "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject": 43,
+   "json-c: string": 93
+  },
+  "fandango": {
+   "json-c: object.string": 10,
+   "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject": 19,
+   "rapidjson: reject": 69,
+   "json-c: object": 81,
+   "json-c: array.string": 111
+  }
+ }
+}

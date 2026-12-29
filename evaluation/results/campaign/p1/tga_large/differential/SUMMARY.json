@@ -1,0 +1,396 @@
+{
+  "format": "tga_large",
+  "harness_sha256": "362c41c6620ca08c0c1033425014b37341e5672661e9f69f9dc976dfa2d0dcb5",
+  "units": 30,
+  "failed_units": [],
+  "distinct_inputs": 28003,
+  "implementations": [
+    {
+      "name": "stb_image",
+      "version": "2.30",
+      "language": "C (ASan+UBSan)",
+      "seconds": 28.8
+    },
+    {
+      "name": "wuffs",
+      "version": "0.4.0-alpha.12",
+      "language": "C (ASan+UBSan)",
+      "seconds": 28.4
+    },
+    {
+      "name": "libgd",
+      "version": "system package",
+      "language": "C",
+      "note": "library not instrumented; driver built with sanitizers",
+      "seconds": 27.2
+    },
+    {
+      "name": "gdk-pixbuf",
+      "version": "system package",
+      "language": "C",
+      "note": "loaders not instrumented; driver built with sanitizers",
+      "seconds": 29.6
+    },
+    {
+      "name": "pillow",
+      "version": "12.2.0",
+      "language": "Python",
+      "seconds": 29.0
+    },
+    {
+      "name": "go-tga",
+      "version": "ftrvxmtrx/tga bd8e8d5",
+      "language": "Go",
+      "seconds": 29.6
+    },
+    {
+      "name": "rust-image",
+      "version": "image 0.25.10",
+      "language": "Rust",
+      "seconds": 28.7
+    },
+    {
+      "name": "imagemagick",
+      "version": "system package",
+      "language": "C (system build)",
+      "seconds": 174.4
+    },
+    {
+      "name": "netpbm-tgatoppm",
+      "version": "system package",
+      "language": "C (system build)",
+      "seconds": 180.3
+    },
+    {
+      "name": "ffmpeg",
+      "version": "system package",
+      "language": "C (system build)",
+      "seconds": 1307.6
+    }
+  ],
+  "missing": [],
+  "missing_allowed": false,
+  "agreeing_inputs": 4169,
+  "classes": [
+    {
+      "signature": "libgd: reject",
+      "inputs": 10648,
+      "dissent": [
+        [
+          "libgd",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "3/8/bl/id": 1671,
+        "1/cm24/bl/id": 548,
+        "2/32/bl/id": 656,
+        "3/8/tl/id": 2427,
+        "9/cm24/bl/id": 584,
+        "1/cm24/tl/id": 559,
+        "9/cm24/tl/id": 528,
+        "2/32/tl/noid": 144,
+        "10/32/tl/id": 206,
+        "9/cm24/tl/noid": 131,
+        "9/cm24/bl/noid": 154,
+        "2/32/tl/id": 639,
+        "1/cm24/bl/noid": 150,
+        "9/cm16/bl/noid": 4,
+        "10/24/bl/id": 147,
+        "10/32/bl/id": 240,
+        "2/32/bl/noid": 155,
+        "3/8/tl/noid": 475,
+        "10/32a/bl/id": 130,
+        "10/32a/bl/noid": 18,
+        "1/cm24/tl/noid": 151,
+        "10/32a/tl/id": 149,
+        "10/24/tl/id": 147,
+        "3/8/bl/noid": 360,
+        "10/24/tl/noid": 19,
+        "10/32a/tl/noid": 19,
+        "11/8/bl/id": 22,
+        "10/16/tl/id": 11,
+        "10/32/tl/noid": 25,
+        "9/cm16/bl/id": 8,
+        "2/16/bl/id": 35,
+        "10/24/bl/noid": 11,
+        "10/32/bl/noid": 22,
+        "2/16/tl/id": 50,
+        "10/16/bl/id": 18,
+        "11/8/tl/id": 21,
+        "9/cm16/tl/id": 4,
+        "2/16/tl/noid": 4,
+        "2/16/bl/noid": 5,
+        "1/cm16/bl/id": 1
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 30,
+        "fandango": 2
+      },
+      "class_shares": {
+        "fandango": 1.0,
+        "tablao": 0.7695555555555555,
+        "tablao-nopartition": 0.8566666666666667,
+        "tablao-noturns": 0.7721111111111111
+      },
+      "example_hex": "00000200000000000000000001000200200015fdd6990f466281"
+    },
+    {
+      "signature": "libgd: reject; pillow: alpha",
+      "inputs": 5322,
+      "dissent": [
+        [
+          "libgd",
+          "reject"
+        ],
+        [
+          "pillow",
+          "alpha"
+        ]
+      ],
+      "classes": {
+        "2/16/bl/id": 1885,
+        "2/16/tl/id": 2271,
+        "10/16/tl/id": 101,
+        "2/16/bl/noid": 419,
+        "10/16/bl/id": 99,
+        "9/cm16/tl/noid": 3,
+        "2/16/tl/noid": 509,
+        "10/16/tl/noid": 8,
+        "9/cm16/bl/id": 6,
+        "9/cm16/tl/id": 11,
+        "10/16/bl/noid": 10
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 30,
+        "fandango": 1
+      },
+      "class_shares": {
+        "fandango": 0.29469548133595286,
+        "tablao": 0.2091111111111111,
+        "tablao-nopartition": 0.4202222222222222,
+        "tablao-noturns": 0.2111111111111111
+      },
+      "example_hex": "0000020000000000000000000100040010000bf71e16eb06695d"
+    },
+    {
+      "signature": "go-tga: reject; libgd: reject",
+      "inputs": 3691,
+      "dissent": [
+        [
+          "go-tga",
+          "reject"
+        ],
+        [
+          "libgd",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "11/8/bl/id": 555,
+        "10/16/bl/id": 160,
+        "11/8/tl/id": 591,
+        "10/24/bl/noid": 43,
+        "10/32/bl/id": 149,
+        "10/32a/tl/id": 55,
+        "11/8/bl/noid": 104,
+        "10/32/bl/noid": 68,
+        "10/32/tl/id": 160,
+        "11/8/tl/noid": 114,
+        "10/16/tl/id": 161,
+        "10/32/tl/noid": 83,
+        "10/32a/bl/noid": 36,
+        "10/16/bl/noid": 50,
+        "3/8/tl/id": 479,
+        "10/32a/bl/id": 60,
+        "10/16/tl/noid": 43,
+        "10/24/tl/id": 80,
+        "2/16/bl/id": 32,
+        "3/8/tl/noid": 115,
+        "2/32/tl/id": 11,
+        "3/8/bl/id": 256,
+        "10/32a/tl/noid": 31,
+        "10/24/bl/id": 82,
+        "10/24/tl/noid": 38,
+        "3/8/bl/noid": 69,
+        "2/16/tl/noid": 14,
+        "2/16/tl/id": 29,
+        "2/32/bl/id": 10,
+        "2/16/bl/noid": 9,
+        "2/32/tl/noid": 3,
+        "2/32/bl/noid": 1
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 30,
+        "fandango": 4
+      },
+      "class_shares": {
+        "fandango": 1.0,
+        "tablao": 0.5386666666666666,
+        "tablao-nopartition": 0.8568888888888889,
+        "tablao-noturns": 0.5414444444444444
+      },
+      "example_hex": "00000300000000000000000001000100080000"
+    },
+    {
+      "signature": "gdk-pixbuf: red and blue swapped; libgd: reject; pillow: alpha",
+      "inputs": 2071,
+      "dissent": [
+        [
+          "gdk-pixbuf",
+          "red and blue swapped"
+        ],
+        [
+          "libgd",
+          "reject"
+        ],
+        [
+          "pillow",
+          "alpha"
+        ]
+      ],
+      "classes": {
+        "1/cm16/bl/id": 551,
+        "1/cm16/tl/id": 548,
+        "9/cm16/tl/id": 292,
+        "1/cm16/bl/noid": 132,
+        "1/cm16/tl/noid": 129,
+        "9/cm16/bl/noid": 65,
+        "9/cm16/tl/noid": 76,
+        "9/cm16/bl/id": 278
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": 0.0,
+        "tablao": 0.15611111111111112,
+        "tablao-nopartition": 0.0,
+        "tablao-noturns": 0.15055555555555555
+      },
+      "example_hex": "0001010000000110000000000200010008204f443d5348181ff29ae207210e1712c339b2abf3ed122e08a3d628a814523f55e0d4982a9267a4c4404fea008ac870927605ae34da55dfecc71b2285117c96793a7ca10a336f25e89dc4e7be4e9a779f02398645fa9e4a58ec9d55ca071a08e8627bbf9db9b34222e733e54ca137e6843bd37a82568f130fbd3ec1b10ff18f2845bb6ee3932133c9394e3fa9ac233b6d10df9a4ba66aaad341b4e68724c78abff54a0da81f37f8b4313b9ef54089cb8be65a80762c049de979f10a3a4d76dfa582c759d0b6babb6413a7e7316727dc7e6a6d862d41e80b6b6683e5a4cf6e1895210af2c68a59714543c9a82920146cef19db26e25dbfe293e0f968dd07f3195a9b51b523f57ab4601b92361ce3b59778af1a8093c6a996099d0c2cf31c10062530a017edad88d89119fbc1de8402cded2c04ef80aec48d747cf632ff54993a835835414035a752046de9f345600a3b9f7b10f325d8608b08ded24545040c84d1b043cd22f4641dcf7ac4b4ac7d74567b43cde09ae634dd3981f0d822f89889bf503007235b055e47181bc56bccbd991ea9c4865b1369dac01dc8892711b2a57965026774e79e2f657c54598bd70949124e24000915142fb1f6747530d5f4821ed4135eb5d1080ac211d5901868a79ad1036c0fc9d1644ac781ce21e4a404bfa6d6029954a47c5b2c03e731be3ea07568831e23979b3dbc8125ec937cf423025dfb8e"
+    },
+    {
+      "signature": "go-tga: reject",
+      "inputs": 759,
+      "dissent": [
+        [
+          "go-tga",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "10/24/tl/noid": 44,
+        "10/32a/bl/noid": 37,
+        "10/24/tl/id": 133,
+        "10/24/bl/id": 138,
+        "2/32a/tl/noid": 10,
+        "10/32a/tl/id": 94,
+        "10/24/bl/noid": 45,
+        "10/32a/bl/id": 91,
+        "2/32a/bl/id": 29,
+        "2/24/bl/noid": 4,
+        "2/32a/tl/id": 29,
+        "2/24/bl/id": 23,
+        "2/24/tl/noid": 12,
+        "2/24/tl/id": 25,
+        "10/32a/tl/noid": 35,
+        "2/32a/bl/noid": 10
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 29
+      },
+      "class_shares": {
+        "fandango": 0.0,
+        "tablao": 0.25966666666666666,
+        "tablao-nopartition": 0.14333333333333334,
+        "tablao-noturns": 0.26322222222222225
+      },
+      "example_hex": "000002000000000000000000010001001800fd730e"
+    },
+    {
+      "signature": "go-tga: reject; libgd: reject; pillow: alpha",
+      "inputs": 692,
+      "dissent": [
+        [
+          "go-tga",
+          "reject"
+        ],
+        [
+          "libgd",
+          "reject"
+        ],
+        [
+          "pillow",
+          "alpha"
+        ]
+      ],
+      "classes": {
+        "10/16/tl/id": 166,
+        "10/16/bl/id": 191,
+        "10/16/bl/noid": 65,
+        "2/16/tl/noid": 41,
+        "2/16/tl/id": 84,
+        "2/16/bl/noid": 19,
+        "2/16/bl/id": 61,
+        "10/16/tl/noid": 65
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 30,
+        "fandango": 1
+      },
+      "class_shares": {
+        "fandango": 0.29469548133595286,
+        "tablao": 0.14022222222222222,
+        "tablao-nopartition": 0.4202222222222222,
+        "tablao-noturns": 0.14144444444444446
+      },
+      "example_hex": "00000200000000000000000001000100100003ad"
+    },
+    {
+      "signature": "gdk-pixbuf: red and blue swapped; libgd: reject",
+      "inputs": 651,
+      "dissent": [
+        [
+          "gdk-pixbuf",
+          "red and blue swapped"
+        ],
+        [
+          "libgd",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "9/cm16/bl/id": 264,
+        "9/cm16/tl/id": 245,
+        "9/cm16/bl/noid": 77,
+        "1/cm16/bl/id": 2,
+        "9/cm16/tl/noid": 59,
+        "1/cm16/tl/id": 3,
+        "1/cm16/bl/noid": 1
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": 0.0,
+        "tablao": 0.14833333333333334,
+        "tablao-nopartition": 0.0,
+        "tablao-noturns": 0.144
+      },
+      "example_hex": "000109000000011000000000010001000800014a7cdbae9b9b50b801444314ee737f750b64dedfecfeae3b2712a90fab112b54e2252d68559c90fec817fe9d8d14694b955ee1c681015be4f08c19ceffddde38df4cf79c8da5dee11ee92e8a91384b66c1305af36b88b301a9c4a55ef712709bb31da231a995095bafd00185d0c9d1ea9bd0b7e2ee48e74df2afb5b4246891b2731890676bf3bdffa2a51efa181ec4c6c545744f0dec2a348ddd011e470d83e7aff459102207b1ac61eade3896bc812ffcce5cc9401dde1efe3019a2ef47d774021ee4bd063ebb6be797234f6e38c315abfb1a59d7962f296b537ba95c2a47618acf7352eb27157af56a66f70236cff704e23299bcc7e0b53b18caac0711ccf69021d945e72afd0d59eab7c74ff4a0105ead0eb9b1a24a346020c0897aa5f9419a7c4ee8ef92c6c32e0170464b5b8f0058b55f9415e51b218a28b23b56b9ead074694e2eee8c4f852b7f44b70d564eb8491c9da2aedc710e341f96334c6f8f21813081a2dc4267c890d028bb813a9c949156920fc43aad71150501beb74026577568534a1bbacc9fb70ae30a00c5960ea7075b155c830a4722013f1e329b99db823a0ff2e369ec1204dba21e4fd6742e6b3b5d038342130bd698526888c8a9053da92e0ac588089785315042515eaac5c3d633b32ae531eb77b36aa56c57a69caceeec7810747ec0a753a74c038eedd59cfceb229f5aed42b5b7de4d7d318d80ec"
+    }
+  ]
+}

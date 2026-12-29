@@ -1,0 +1,141 @@
+{
+ "peach": "results/campaign/peach/Free",
+ "implementation_seeds": 30,
+ "reader_seeds": 30,
+ "formats": {
+  "png_large": {
+   "implementation_seeds": 30,
+   "reader_seeds": 30,
+   "implementation_deviations_median": {
+    "30": 0.0,
+    "300": 0.0
+   },
+   "reader_deviations_median": {
+    "30": 1.0,
+    "300": 2.0
+   },
+   "implementation_deviations_reached": 0,
+   "implementation_deviations_new_to_campaign": [],
+   "implementation_signatures_new_to_campaign": []
+  },
+  "bmp_large": {
+   "implementation_seeds": 30,
+   "reader_seeds": 30,
+   "implementation_deviations_median": {
+    "30": 0.0,
+    "300": 1.0
+   },
+   "reader_deviations_median": {
+    "30": 3.0,
+    "300": 4.0
+   },
+   "implementation_deviations_reached": 5,
+   "implementation_deviations_new_to_campaign": [],
+   "implementation_signatures_new_to_campaign": [
+    "gdk-pixbuf: reject; go-x/image/bmp: reject",
+    "go-x/image/bmp: alpha"
+   ]
+  },
+  "tga_large": {
+   "implementation_seeds": 30,
+   "reader_seeds": 30,
+   "implementation_deviations_median": {
+    "30": 2.0,
+    "300": 3.0
+   },
+   "reader_deviations_median": {
+    "30": 2.0,
+    "300": 3.0
+   },
+   "implementation_deviations_reached": 3,
+   "implementation_deviations_new_to_campaign": [],
+   "implementation_signatures_new_to_campaign": []
+  },
+  "wave_large": {
+   "implementation_seeds": 30,
+   "reader_seeds": 30,
+   "implementation_deviations_median": {
+    "30": 1.0,
+    "300": 1.0
+   },
+   "reader_deviations_median": {
+    "30": 5.5,
+    "300": 7.0
+   },
+   "implementation_deviations_reached": 1,
+   "implementation_deviations_new_to_campaign": [],
+   "implementation_signatures_new_to_campaign": []
+  },
+  "tar_large": {
+   "implementation_seeds": 30,
+   "reader_seeds": 30,
+   "implementation_deviations_median": {
+    "30": 0.0,
+    "300": 0.0
+   },
+   "reader_deviations_median": {
+    "30": 9.0,
+    "300": 9.0
+   },
+   "implementation_deviations_reached": 3,
+   "implementation_deviations_new_to_campaign": [],
+   "implementation_signatures_new_to_campaign": []
+  },
+  "cbor_large": {
+   "implementation_seeds": 30,
+   "reader_seeds": 30,
+   "implementation_deviations_median": {
+    "30": 2.0,
+    "300": 2.0
+   },
+   "reader_deviations_median": {
+    "30": 9.0,
+    "300": 9.0
+   },
+   "implementation_deviations_reached": 4,
+   "implementation_deviations_new_to_campaign": [],
+   "implementation_signatures_new_to_campaign": []
+  },
+  "json_large": {
+   "implementation_seeds": 30,
+   "reader_seeds": 30,
+   "implementation_deviations_median": {
+    "30": 0.0,
+    "300": 0.0
+   },
+   "reader_deviations_median": {
+    "30": 0.0,
+    "300": 1.0
+   },
+   "implementation_deviations_reached": 0,
+   "implementation_deviations_new_to_campaign": [],
+   "implementation_signatures_new_to_campaign": []
+  },
+  "xml_large": {
+   "implementation_seeds": 30,
+   "reader_seeds": 30,
+   "implementation_deviations_median": {
+    "30": 0.0,
+    "300": 1.0
+   },
+   "reader_deviations_median": {
+    "30": 0.0,
+    "300": 1.0
+   },
+   "implementation_deviations_reached": 1,
+   "implementation_deviations_new_to_campaign": [
+    "java-sax: reject"
+   ],
+   "implementation_signatures_new_to_campaign": [
+    "java-sax: reject"
+   ]
+  }
+ },
+ "catalog_reference_peach": {
+  "bugs": 31,
+  "vulnerabilities": 2,
+  "unique": 0,
+  "missed": 74
+ },
+ "catalog_reference_partition_only": 6
+}

@@ -1,0 +1,183 @@
+{
+ "format": "wave_large",
+ "seed": 29,
+ "implementations": [
+  "dr_wav",
+  "libsndfile",
+  "python-wave",
+  "scipy",
+  "go-audio/wav",
+  "rust-hound",
+  "rust-symphonia",
+  "java-sound",
+  "ffmpeg"
+ ],
+ "arms": {
+  "tablao": [
+   "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+   "ffmpeg: format; rust-hound: samples",
+   "ffmpeg: frames; rust-hound: reject",
+   "go-audio/wav: frames",
+   "go-audio/wav: frames; rust-hound: reject",
+   "go-audio/wav: reject; python-wave: reject",
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject",
+   "rust-hound: reject"
+  ],
+  "tablao-noturns": [
+   "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+   "ffmpeg: frames; go-audio/wav: frames; rust-hound: reject",
+   "ffmpeg: frames; rust-hound: reject",
+   "go-audio/wav: frames",
+   "go-audio/wav: reject; python-wave: reject",
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject",
+   "rust-hound: reject"
+  ],
+  "tablao-nopartition": [
+   "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+   "ffmpeg: frames; rust-hound: reject",
+   "go-audio/wav: frames",
+   "go-audio/wav: reject; python-wave: reject",
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject"
+  ],
+  "fandango": [
+   "rust-hound: reject"
+  ]
+ },
+ "within": {
+  "tablao": {
+   "30": [
+    "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+    "ffmpeg: frames; rust-hound: reject",
+    "go-audio/wav: frames",
+    "go-audio/wav: reject; python-wave: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject",
+    "rust-hound: reject"
+   ],
+   "120": [
+    "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+    "ffmpeg: format; rust-hound: samples",
+    "ffmpeg: frames; rust-hound: reject",
+    "go-audio/wav: frames",
+    "go-audio/wav: reject; python-wave: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject",
+    "rust-hound: reject"
+   ],
+   "300": [
+    "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+    "ffmpeg: format; rust-hound: samples",
+    "ffmpeg: frames; rust-hound: reject",
+    "go-audio/wav: frames",
+    "go-audio/wav: frames; rust-hound: reject",
+    "go-audio/wav: reject; python-wave: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject",
+    "rust-hound: reject"
+   ]
+  },
+  "tablao-noturns": {
+   "30": [
+    "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+    "ffmpeg: frames; rust-hound: reject",
+    "go-audio/wav: frames",
+    "go-audio/wav: reject; python-wave: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+    "rust-hound: reject"
+   ],
+   "120": [
+    "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+    "ffmpeg: frames; rust-hound: reject",
+    "go-audio/wav: frames",
+    "go-audio/wav: reject; python-wave: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject",
+    "rust-hound: reject"
+   ],
+   "300": [
+    "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+    "ffmpeg: frames; go-audio/wav: frames; rust-hound: reject",
+    "ffmpeg: frames; rust-hound: reject",
+    "go-audio/wav: frames",
+    "go-audio/wav: reject; python-wave: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject",
+    "rust-hound: reject"
+   ]
+  },
+  "tablao-nopartition": {
+   "30": [
+    "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+    "ffmpeg: frames; rust-hound: reject",
+    "go-audio/wav: frames",
+    "go-audio/wav: reject; python-wave: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject"
+   ],
+   "120": [
+    "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+    "ffmpeg: frames; rust-hound: reject",
+    "go-audio/wav: frames",
+    "go-audio/wav: reject; python-wave: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject"
+   ],
+   "300": [
+    "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts",
+    "ffmpeg: frames; rust-hound: reject",
+    "go-audio/wav: frames",
+    "go-audio/wav: reject; python-wave: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+    "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject"
+   ]
+  },
+  "fandango": {
+   "30": [
+    "rust-hound: reject"
+   ],
+   "120": [
+    "rust-hound: reject"
+   ],
+   "300": [
+    "rust-hound: reject"
+   ]
+  }
+ },
+ "first_exposure": {
+  "tablao": {
+   "rust-hound: reject": 2,
+   "go-audio/wav: reject; python-wave: reject": 3,
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject": 5,
+   "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts": 6,
+   "go-audio/wav: frames": 9,
+   "ffmpeg: frames; rust-hound: reject": 10,
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject": 11,
+   "ffmpeg: format; rust-hound: samples": 76,
+   "go-audio/wav: frames; rust-hound: reject": 162
+  },
+  "tablao-noturns": {
+   "rust-hound: reject": 2,
+   "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts": 4,
+   "go-audio/wav: reject; python-wave: reject": 5,
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject": 9,
+   "ffmpeg: frames; rust-hound: reject": 13,
+   "go-audio/wav: frames": 19,
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject": 53,
+   "ffmpeg: frames; go-audio/wav: frames; rust-hound: reject": 266
+  },
+  "tablao-nopartition": {
+   "ffmpeg: frames; rust-hound: reject": 2,
+   "go-audio/wav: reject; python-wave: reject": 5,
+   "go-audio/wav: frames": 13,
+   "dr_wav: accepts; ffmpeg: accepts; libsndfile: accepts": 17,
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject; scipy: reject": 19,
+   "go-audio/wav: reject; python-wave: reject; rust-hound: reject": 30
+  },
+  "fandango": {
+   "rust-hound: reject": 1
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "tablao-differential-node",
+  "private": true,
+  "description": "JavaScript implementations of JSON for the differential harness (drivers/node/driver.mjs)",
+  "type": "module"
+}

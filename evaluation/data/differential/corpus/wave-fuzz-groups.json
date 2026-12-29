@@ -1,0 +1,252 @@
+{
+ "format": "wave",
+ "corpus": "build/differential/corpus/wave/fuzz",
+ "implementations": [
+  {
+   "name": "dr_wav",
+   "version": "0.14.5",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "libsndfile",
+   "version": "1.2.2",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "python-wave",
+   "version": "Python 3.14.7",
+   "language": "Python"
+  },
+  {
+   "name": "scipy",
+   "version": "scipy 1.18.1",
+   "language": "Python"
+  },
+  {
+   "name": "go-audio/wav",
+   "version": "1.1.0",
+   "language": "Go"
+  },
+  {
+   "name": "rust-hound",
+   "version": "3.5.1",
+   "language": "Rust"
+  },
+  {
+   "name": "rust-symphonia",
+   "version": "0.6.1",
+   "language": "Rust"
+  },
+  {
+   "name": "java-sound",
+   "version": "OpenJDK 27 (Homebrew)",
+   "language": "Java"
+  },
+  {
+   "name": "ffmpeg",
+   "version": "9.0.2 (Homebrew)",
+   "language": "C (system build)"
+  }
+ ],
+ "missing": [],
+ "distinct_files": 6,
+ "kinds": {
+  "all reject": 4,
+  "split acceptance": 2
+ },
+ "files": [
+  {
+   "files": [
+    "hound/crash-24728523ef4be15c838293b676f6853e73723bf4.wav"
+   ],
+   "bytes": 37,
+   "kind": "all reject",
+   "groups": [],
+   "differences": [],
+   "rejected": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "dr_wav": "drwav_init_memory failed",
+    "ffmpeg": "/var/folders/0z/2thdxjn91z99pnplfw0z40q40000gn/T/diff_ffmpeg_bz9x5ocd/0.wav: Invalid data found when processing input",
+    "go-audio/wav": "not a valid WAVE file",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "libsndfile": "Error in WAV/W64/RF64 file. Malformed 'fmt ' chunk.",
+    "python-wave": "Error: unknown format: 17920",
+    "rust-hound": "Ill-formed WAVE file: inconsistent fmt chunk",
+    "rust-symphonia": "unsupported feature: wav: unsupported wave format",
+    "scipy": "ValueError: Unknown wave file format: 0x4600. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/crash-b8447179832529c48f9c6bf17feab6337bbc78ea.wav"
+   ],
+   "bytes": 41,
+   "kind": "all reject",
+   "groups": [],
+   "differences": [],
+   "rejected": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "dr_wav": "drwav_init_memory failed",
+    "ffmpeg": "/var/folders/0z/2thdxjn91z99pnplfw0z40q40000gn/T/diff_ffmpeg_bz9x5ocd/1.wav: Invalid data found when processing input",
+    "go-audio/wav": "not a valid WAVE file",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "libsndfile": "Error in WAV/W64/RF64 file. Short 'fmt ' chunk.",
+    "python-wave": "Error: bad sample width",
+    "rust-hound": "Ill-formed WAVE file: sample bits exceeds size of sample",
+    "rust-symphonia": "malformed stream: riff: chunk length exceeds parent (list) chunk length",
+    "scipy": "ValueError: WAV header is invalid: nAvgBytesPerSec must equal product of nSamplesPerSec and nBlockAlign, but file has nSamplesPerSec = 16187648, nBlockAlign = 6"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/crash-cbd757427cea12bd8a21f86cd8cf74d98ce56bee.wav"
+   ],
+   "bytes": 39,
+   "kind": "all reject",
+   "groups": [],
+   "differences": [],
+   "rejected": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "dr_wav": "drwav_init_memory failed",
+    "ffmpeg": "/var/folders/0z/2thdxjn91z99pnplfw0z40q40000gn/T/diff_ffmpeg_bz9x5ocd/2.wav: Invalid data found when processing input",
+    "go-audio/wav": "not a valid WAVE file",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "libsndfile": "Error in WAV/W64/RF64 file. Malformed 'fmt ' chunk.",
+    "python-wave": "Error: unknown format: 0",
+    "rust-hound": "Ill-formed WAVE file: file contains zero channels",
+    "rust-symphonia": "unsupported feature: wav: unsupported wave format",
+    "scipy": "ValueError: Unknown wave file format: UNKNOWN. Supported formats: PCM, IEEE_FLOAT"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/crash-e5471f5b58397287b509db7d026e95f1724454f5.wav"
+   ],
+   "bytes": 236,
+   "kind": "split acceptance",
+   "groups": [
+    [
+     "ffmpeg"
+    ]
+   ],
+   "differences": [],
+   "rejected": [
+    "dr_wav",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "dr_wav": "drwav_init_memory failed",
+    "go-audio/wav": "not a valid WAVE file",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "libsndfile": "Unspecified internal error.",
+    "python-wave": "Error: unknown extended format: 00000003-0000-0010-8000-00aa00389b71",
+    "rust-hound": "Ill-formed WAVE file: bits per sample is 0",
+    "rust-symphonia": "malformed stream: wav: valid bits per sample for fmt_ext IEEE sub-type must equal bits per sample"
+   },
+   "failed": {
+    "scipy": "crash: python ZeroDivisionError: division by zero"
+   }
+  },
+  {
+   "files": [
+    "hound/crash-e879de4eb4d206c59e21f0e01def16457af80fdc.wav"
+   ],
+   "bytes": 45,
+   "kind": "all reject",
+   "groups": [],
+   "differences": [],
+   "rejected": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "reject_messages": {
+    "dr_wav": "drwav_init_memory failed",
+    "ffmpeg": "/var/folders/0z/2thdxjn91z99pnplfw0z40q40000gn/T/diff_ffmpeg_bz9x5ocd/4.wav: Invalid data found when processing input",
+    "go-audio/wav": "not a valid WAVE file",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "libsndfile": "Error in WAV file. No 'data' chunk marker.",
+    "python-wave": "Error: fmt chunk and/or data chunk missing",
+    "rust-hound": "Failed to read enough bytes.",
+    "rust-symphonia": "unexpected end of file",
+    "scipy": "ValueError: Incomplete chunk ID: b'\\x01'"
+   },
+   "failed": {}
+  },
+  {
+   "files": [
+    "hound/oom-48ae4cd061ff8578ad3f23dc87624bd365cf5216.wav"
+   ],
+   "bytes": 22,
+   "kind": "split acceptance",
+   "groups": [],
+   "differences": [],
+   "rejected": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "reject_messages": {
+    "dr_wav": "drwav_init_memory failed",
+    "ffmpeg": "/var/folders/0z/2thdxjn91z99pnplfw0z40q40000gn/T/diff_ffmpeg_bz9x5ocd/5.wav: Invalid data found when processing input",
+    "go-audio/wav": "not a valid WAVE file",
+    "java-sound": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format",
+    "libsndfile": "Error in WAV file. No 'data' chunk marker.",
+    "rust-hound": "Failed to read enough bytes.",
+    "rust-symphonia": "malformed stream: riff: chunk length exceeds parent (list) chunk length"
+   },
+   "failed": {
+    "python-wave": "crash: python RuntimeError: ",
+    "scipy": "crash: python UnboundLocalError: cannot access local variable 'fs' where it is not associated with a value"
+   }
+  }
+ ]
+}

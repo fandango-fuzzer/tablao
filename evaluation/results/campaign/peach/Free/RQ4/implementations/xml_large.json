@@ -1,0 +1,579 @@
+{
+ "format": "xml_large",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "harness_sha256": "362c41c6620ca08c0c1033425014b37341e5672661e9f69f9dc976dfa2d0dcb5",
+ "input_sha256": "9b74f2011b5d0098c4244f7bbb394dea0ba9b381573ec0d1a201dead68fb1218",
+ "implementations": [
+  "expat",
+  "libxml2",
+  "pugixml",
+  "tinyxml2",
+  "go-encoding/xml",
+  "rust-quick-xml",
+  "rust-roxmltree",
+  "rust-xml-rs",
+  "java-sax"
+ ],
+ "distinct_inputs": 1542,
+ "seconds": {
+  "expat": 2.3,
+  "libxml2": 2.8,
+  "pugixml": 2.9,
+  "tinyxml2": 3.3,
+  "go-encoding/xml": 3.3,
+  "rust-quick-xml": 3.5,
+  "rust-roxmltree": 3.5,
+  "rust-xml-rs": 3.8,
+  "java-sax": 4.9
+ },
+ "classes": [
+  {
+   "signature": "java-sax: reject",
+   "dissent": [
+    [
+     "java-sax",
+     "reject"
+    ]
+   ],
+   "inputs": 64
+  }
+ ],
+ "runs": {
+  "0": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 80,
+     "seconds": 71.457
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "1": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 211,
+     "seconds": 200.964
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "2": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 21,
+     "seconds": 26.354
+    }
+   },
+   "within": {
+    "30": [
+     "java-sax: reject"
+    ],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "3": {
+   "inputs": 300,
+   "first": {},
+   "within": {
+    "30": [],
+    "120": [],
+    "300": []
+   }
+  },
+  "4": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 77,
+     "seconds": 76.43
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "5": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 138,
+     "seconds": 134.977
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "6": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 141,
+     "seconds": 101.282
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "7": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 52,
+     "seconds": 53.441
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "8": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 59,
+     "seconds": 49.414
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "9": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 149,
+     "seconds": 151.574
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "10": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 38,
+     "seconds": 37.409
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "11": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 115,
+     "seconds": 113.75
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "12": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 33,
+     "seconds": 31.22
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "13": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 132,
+     "seconds": 125.742
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "14": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 52,
+     "seconds": 36.25
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "15": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 5,
+     "seconds": 3.603
+    }
+   },
+   "within": {
+    "30": [
+     "java-sax: reject"
+    ],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "16": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 136,
+     "seconds": 136.623
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "17": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 38,
+     "seconds": 36.318
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "18": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 201,
+     "seconds": 190.099
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "19": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 142,
+     "seconds": 138.406
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "20": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 49,
+     "seconds": 63.747
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "21": {
+   "inputs": 300,
+   "first": {},
+   "within": {
+    "30": [],
+    "120": [],
+    "300": []
+   }
+  },
+  "22": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 169,
+     "seconds": 182.592
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "23": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 126,
+     "seconds": 119.835
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "24": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 3,
+     "seconds": 6.303
+    }
+   },
+   "within": {
+    "30": [
+     "java-sax: reject"
+    ],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "25": {
+   "inputs": 300,
+   "first": {},
+   "within": {
+    "30": [],
+    "120": [],
+    "300": []
+   }
+  },
+  "26": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 5,
+     "seconds": 4.617
+    }
+   },
+   "within": {
+    "30": [
+     "java-sax: reject"
+    ],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "27": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 12,
+     "seconds": 10.998
+    }
+   },
+   "within": {
+    "30": [
+     "java-sax: reject"
+    ],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "28": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 19,
+     "seconds": 13.971
+    }
+   },
+   "within": {
+    "30": [
+     "java-sax: reject"
+    ],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  },
+  "29": {
+   "inputs": 300,
+   "first": {
+    "java-sax: reject": {
+     "position": 77,
+     "seconds": 65.551
+    }
+   },
+   "within": {
+    "30": [],
+    "120": [
+     "java-sax: reject"
+    ],
+    "300": [
+     "java-sax: reject"
+    ]
+   }
+  }
+ }
+}

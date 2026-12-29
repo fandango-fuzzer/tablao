@@ -1,0 +1,110 @@
+{
+ "subject": "tga_large",
+ "split_symbols": [
+  "<image_type>",
+  "<pixel_depth>",
+  "<cmap_entry_size>",
+  "<colour_mapped>",
+  "<true_colour>",
+  "<grayscale>",
+  "<descriptor>"
+ ],
+ "fields": [
+  [
+   "<image_type>",
+   true
+  ],
+  [
+   "<pixel_depth>",
+   true
+  ],
+  [
+   "<cmap_entry_size>",
+   true
+  ],
+  [
+   "<colour_mapped>",
+   true
+  ],
+  [
+   "<true_colour>",
+   true
+  ],
+  [
+   "<grayscale>",
+   true
+  ],
+  [
+   "<descriptor>",
+   true
+  ]
+ ],
+ "k": 56,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "variants": {
+  "original": {
+   "kind": "original",
+   "sha256": "8d79dbb8bc0871ca18ec9e13e0038877efc6b6f2cb236b785f254ae1327c4a51"
+  },
+  "reorder": {
+   "kind": "rewrite",
+   "sha256": "595024166211a3a91951ca76dd7b7f76f66fd9eed0869f3b26ace4d6862a0d6f"
+  },
+  "membership": {
+   "kind": "rewrite",
+   "sha256": "4cb9a793aae801cddb4e56f447fca9a4f3827e6cd6aea7ef2925822bd519d9fa"
+  },
+  "disjunction": {
+   "kind": "rewrite",
+   "sha256": "0f08eec451dcc8758c2288e63ec27b137fa205ac41745b87d20f2e55821ea640"
+  },
+  "inline": {
+   "kind": "rewrite",
+   "sha256": "5ad653a4774e3bf2e89426488115d6d04094db701ba97d341d36b303f4cebd65"
+  },
+  "combined": {
+   "kind": "rewrite",
+   "sha256": "7c8d8422f1d9a0718ca06bc80d5aa62e45e0968a32cdfc322cd189d3255a5622"
+  }
+ },
+ "not_widened": [
+  "<image_type>",
+  "<pixel_depth>",
+  "<cmap_entry_size>",
+  "<colour_mapped>",
+  "<true_colour>",
+  "<grayscale>",
+  "<descriptor>"
+ ]
+}

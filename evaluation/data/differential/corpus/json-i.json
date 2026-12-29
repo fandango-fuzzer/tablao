@@ -1,0 +1,1338 @@
+{
+ "format": "json",
+ "source": "build/differential/corpus/json-i",
+ "inputs": 35,
+ "files": 35,
+ "implementations": [
+  {
+   "name": "cjson",
+   "version": "1.7.18",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "yyjson",
+   "version": "0.13.0",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "json-c",
+   "version": "0.19 (Homebrew)",
+   "language": "C",
+   "note": "library not instrumented; driver built with sanitizers"
+  },
+  {
+   "name": "simdjson",
+   "version": "4.6.11 (Homebrew)",
+   "language": "C",
+   "note": "library not instrumented; driver built with sanitizers"
+  },
+  {
+   "name": "jansson",
+   "version": "2.15.1",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "nlohmann-json",
+   "version": "3.12.0",
+   "language": "C++ (ASan+UBSan)"
+  },
+  {
+   "name": "rapidjson",
+   "version": "commit 24b5e7a",
+   "language": "C++ (ASan+UBSan)"
+  },
+  {
+   "name": "python-json",
+   "version": "Python 3.14.7",
+   "language": "Python"
+  },
+  {
+   "name": "ujson",
+   "version": "6.0.0",
+   "language": "C (Python extension)"
+  },
+  {
+   "name": "go-encoding/json",
+   "version": "Go 1.27.1",
+   "language": "Go"
+  },
+  {
+   "name": "go-goccy/go-json",
+   "version": "0.11.2",
+   "language": "Go"
+  },
+  {
+   "name": "rust-serde_json",
+   "version": "1.0.154",
+   "language": "Rust"
+  },
+  {
+   "name": "rust-sonic-rs",
+   "version": "0.5.10",
+   "language": "Rust"
+  },
+  {
+   "name": "js-JSON.parse",
+   "version": "Node 26.10.0, V8 14.6 (Homebrew)",
+   "language": "JavaScript"
+  }
+ ],
+ "missing": [],
+ "outcomes": {
+  "cjson": {
+   "ok": 22,
+   "reject": 13
+  },
+  "yyjson": {
+   "ok": 11,
+   "reject": 24
+  },
+  "json-c": {
+   "ok": 30,
+   "reject": 5
+  },
+  "simdjson": {
+   "ok": 4,
+   "reject": 31
+  },
+  "jansson": {
+   "ok": 3,
+   "reject": 32
+  },
+  "nlohmann-json": {
+   "ok": 7,
+   "reject": 28
+  },
+  "rapidjson": {
+   "ok": 7,
+   "reject": 28
+  },
+  "python-json": {
+   "ok": 26,
+   "reject": 9
+  },
+  "ujson": {
+   "ok": 22,
+   "reject": 13
+  },
+  "go-encoding/json": {
+   "ok": 31,
+   "reject": 4
+  },
+  "go-goccy/go-json": {
+   "ok": 31,
+   "reject": 4
+  },
+  "rust-serde_json": {
+   "ok": 10,
+   "reject": 25
+  },
+  "rust-sonic-rs": {
+   "ok": 6,
+   "reject": 29
+  },
+  "js-JSON.parse": {
+   "ok": 21,
+   "reject": 14
+  }
+ },
+ "agreeing_inputs": 2,
+ "classes": [
+  {
+   "signature": "go-encoding/json: accepts; go-goccy/go-json: accepts; js-JSON.parse: accepts; json-c: accepts; python-json: accepts; ujson: accepts",
+   "majority": [
+    "cjson",
+    "jansson",
+    "nlohmann-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 10,
+   "features": {
+    "escaped surrogate pair": 7
+   },
+   "files": [
+    "i_object_key_lone_2nd_surrogate.json",
+    "i_string_1st_surrogate_but_2nd_missing.json",
+    "i_string_1st_valid_surrogate_2nd_invalid.json",
+    "i_string_incomplete_surrogate_and_escape_valid.json",
+    "i_string_incomplete_surrogate_pair.json",
+    "i_string_incomplete_surrogates_escape_valid.json",
+    "i_string_invalid_lonely_surrogate.json",
+    "i_string_invalid_surrogate.json",
+    "i_string_inverted_surrogates_U+1D11E.json",
+    "i_string_lone_second_surrogate.json"
+   ],
+   "islands": {
+    "None": 10
+   },
+   "example_hex": "5b225c7544414441225d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "reject",
+     "detail": "cJSON_Parse failed"
+    },
+    "go-encoding/json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "efbfbd"
+       }
+      ]
+     }
+    },
+    "go-goccy/go-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "efbfbd"
+       }
+      ]
+     }
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "invalid Unicode '\\uDADA' near '\"\\uDADA\"'"
+    },
+    "js-JSON.parse": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "efbfbd"
+       }
+      ]
+     }
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "efbfbd"
+       }
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 9: syntax error while parsing value - invalid string: surrogate U+D800..U+DBFF must be followed by U+DC00..U+DFFF; last read: '\"\\uDADA\"'"
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "edab9a"
+       }
+      ]
+     }
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "The surrogate pair in string is invalid."
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "unexpected end of hex escape at line 1 column 9"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid unicode code point at line 1 column 2   [\"\\uDADA\"  .^....... "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "STRING_ERROR: Problem while parsing a string"
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "edab9a"
+       }
+      ]
+     }
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "no low surrogate in string"
+    }
+   }
+  },
+  {
+   "signature": "cjson: accepts; go-encoding/json: accepts; go-goccy/go-json: accepts; json-c: accepts",
+   "majority": [
+    "jansson",
+    "js-JSON.parse",
+    "nlohmann-json",
+    "python-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 9,
+   "features": {
+    "not UTF-8": 9
+   },
+   "files": [
+    "i_string_UTF-8_invalid_sequence.json",
+    "i_string_invalid_utf-8.json",
+    "i_string_iso_latin_1.json",
+    "i_string_lone_utf8_continuation_byte.json",
+    "i_string_not_in_unicode_range.json",
+    "i_string_overlong_sequence_2_bytes.json",
+    "i_string_overlong_sequence_6_bytes.json",
+    "i_string_overlong_sequence_6_bytes_null.json",
+    "i_string_truncated-utf-8.json"
+   ],
+   "islands": {
+    "None": 9
+   },
+   "example_hex": "5b2281225d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "81"
+       }
+      ]
+     }
+    },
+    "go-encoding/json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "efbfbd"
+       }
+      ]
+     }
+    },
+    "go-goccy/go-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "efbfbd"
+       }
+      ]
+     }
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "unable to decode byte 0x81 near '\"'"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "not UTF-8"
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "81"
+       }
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 3: syntax error while parsing value - invalid string: ill-formed UTF-8 byte; last read: '\"\ufffd'"
+    },
+    "python-json": {
+     "kind": "reject",
+     "detail": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0x81 in position 2: invalid start byte"
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "Invalid encoding in string."
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "invalid unicode code point at line 1 column 3"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid UTF-8 characters in json at line 1 column 3   [\"\ufffd\"]  ..^.. "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "UTF8_ERROR: The input is not valid UTF-8"
+    },
+    "ujson": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Found UTF-8 continuation byte without corresponding start byte when decoding 'string'"
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "invalid UTF-8 encoding in string"
+    }
+   }
+  },
+  {
+   "signature": "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+   "majority": [
+    "cjson",
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "js-JSON.parse",
+    "json-c",
+    "python-json",
+    "rust-serde_json",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "ok",
+   "inputs": 4,
+   "features": {
+    "number beyond double range": 4
+   },
+   "files": [
+    "i_number_neg_int_huge_exp.json",
+    "i_number_pos_double_huge_exp.json",
+    "i_number_real_neg_overflow.json",
+    "i_number_real_pos_overflow.json"
+   ],
+   "islands": {
+    "array": 4
+   },
+   "example_hex": "5b2d31652b393939395d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-inf"
+       }
+      ]
+     }
+    },
+    "go-encoding/json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-inf"
+       }
+      ]
+     }
+    },
+    "go-goccy/go-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-inf"
+       }
+      ]
+     }
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "real number overflow near '-1e+9999'"
+    },
+    "js-JSON.parse": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-inf"
+       }
+      ]
+     }
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-inf"
+       }
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.out_of_range.406] number overflow parsing '-1e+9999'"
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-inf"
+       }
+      ]
+     }
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "Number too big to be stored in double."
+    },
+    "rust-serde_json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-inf"
+       }
+      ]
+     }
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Float number must be finite, not be Infinity or NaN at line 1 column 9   [-1e+9999]  ........^. "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "NUMBER_ERROR: Problem while parsing a number"
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-inf"
+       }
+      ]
+     }
+    },
+    "yyjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-inf"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "jansson: reject; json-c: array.float; simdjson: reject",
+   "majority": [
+    "cjson",
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "js-JSON.parse",
+    "nlohmann-json",
+    "python-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "ok",
+   "inputs": 3,
+   "features": {
+    "integer beyond 64 bits": 3,
+    "more than 17 significant digits": 2
+   },
+   "files": [
+    "i_number_too_big_neg_int.json",
+    "i_number_too_big_pos_int.json",
+    "i_number_very_big_negative_int.json"
+   ],
+   "islands": {
+    "array": 3
+   },
+   "example_hex": "5b3130303030303030303030303030303030303030305d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.5af1d78b58c40p+66"
+       }
+      ]
+     }
+    },
+    "go-encoding/json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.5af1d78b58c40p+66"
+       }
+      ]
+     }
+    },
+    "go-goccy/go-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.5af1d78b58c40p+66"
+       }
+      ]
+     }
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "too big integer"
+    },
+    "js-JSON.parse": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.5af1d78b58c40p+66"
+       }
+      ]
+     }
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.0000000000000p+64"
+       }
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.5af1d78b58c40p+66"
+       }
+      ]
+     }
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.5af1d78b58c40p+66"
+       }
+      ]
+     }
+    },
+    "rapidjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.5af1d78b58c40p+66"
+       }
+      ]
+     }
+    },
+    "rust-serde_json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.5af1d78b58c40p+66"
+       }
+      ]
+     }
+    },
+    "rust-sonic-rs": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.5af1d78b58c40p+66"
+       }
+      ]
+     }
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "BIGINT_ERROR: Big integer value that cannot be represented using 64 bits"
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.5af1d78b58c40p+66"
+       }
+      ]
+     }
+    },
+    "yyjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "0x1.5af1d78b58c40p+66"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "python-json: accepts",
+   "majority": [
+    "cjson",
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "json-c",
+    "nlohmann-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 2,
+   "features": {
+    "not UTF-8": 2
+   },
+   "files": [
+    "i_string_UTF-16LE_with_BOM.json",
+    "i_string_utf16LE_no_BOM.json"
+   ],
+   "islands": {
+    "None": 2
+   },
+   "example_hex": "5b002200e90022005d00",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "reject",
+     "detail": "bytes after the value"
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "invalid character '\\x00' looking for beginning of value"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "invalid character '\\x00' looking for beginning of value"
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "invalid token near end of file"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "not UTF-8"
+    },
+    "json-c": {
+     "kind": "reject",
+     "detail": "unexpected end of data"
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 2: syntax error while parsing value - unexpected end of input; expected '[', '{', or a literal"
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "c3a9"
+       }
+      ]
+     }
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "Invalid value."
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "expected value at line 1 column 2"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid JSON value at line 1 column 2   [\u0000\"\u0000\ufffd\u0000\"\u0000]  .^....... "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "UNESCAPED_CHARS: Within strings, some characters must be escaped, we found unescaped characters"
+    },
+    "ujson": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Expected object or value"
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "unexpected character, expected a JSON value"
+    }
+   }
+  },
+  {
+   "signature": "cjson: accepts; go-encoding/json: accepts; go-goccy/go-json: accepts; json-c: accepts; python-json: accepts; ujson: accepts",
+   "majority": [
+    "jansson",
+    "js-JSON.parse",
+    "nlohmann-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "features": {
+    "not UTF-8": 1
+   },
+   "files": [
+    "i_string_UTF8_surrogate_U+D800.json"
+   ],
+   "islands": {
+    "None": 1
+   },
+   "example_hex": "5b22eda080225d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "eda080"
+       }
+      ]
+     }
+    },
+    "go-encoding/json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "efbfbdefbfbdefbfbd"
+       }
+      ]
+     }
+    },
+    "go-goccy/go-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "efbfbdefbfbdefbfbd"
+       }
+      ]
+     }
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "unable to decode byte 0xed near '\"'"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "not UTF-8"
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "eda080"
+       }
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 4: syntax error while parsing value - invalid string: ill-formed UTF-8 byte; last read: '\"\ufffd\ufffd'"
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "eda080"
+       }
+      ]
+     }
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "Invalid encoding in string."
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "invalid unicode code point at line 1 column 3"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid UTF-8 characters in json at line 1 column 3   [\"\ufffd\ufffd\ufffd\"]  ..^.... "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "UTF8_ERROR: The input is not valid UTF-8"
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "eda080"
+       }
+      ]
+     }
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "invalid UTF-8 encoding in string"
+    }
+   }
+  },
+  {
+   "signature": "cjson: accepts; nlohmann-json: accepts; python-json: accepts; rapidjson: accepts; simdjson: accepts",
+   "majority": [
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "json-c",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "features": {
+    "not JSON (Python json)": 1
+   },
+   "files": [
+    "i_structure_UTF-8_BOM_empty_object.json"
+   ],
+   "islands": {
+    "None": 1
+   },
+   "example_hex": "efbbbf7b7d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "ok",
+     "value": {
+      "object": []
+     }
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "invalid character '\\ufeff' looking for beginning of value"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "invalid character '\\ufeff' looking for beginning of value"
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "invalid token near '\ufeff'"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "Unexpected token '\ufeff', \"\ufeff{}\" is not valid JSON"
+    },
+    "json-c": {
+     "kind": "reject",
+     "detail": "unexpected character"
+    },
+    "nlohmann-json": {
+     "kind": "ok",
+     "value": {
+      "object": []
+     }
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "object": []
+     }
+    },
+    "rapidjson": {
+     "kind": "ok",
+     "value": {
+      "object": []
+     }
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "expected value at line 1 column 1"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid JSON value at line 1 column 1   \ufeff{}  ^.... "
+    },
+    "simdjson": {
+     "kind": "ok",
+     "value": {
+      "object": []
+     }
+    },
+    "ujson": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Expected object or value"
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "UTF-8 byte order mark (BOM) is not supported"
+    }
+   }
+  },
+  {
+   "signature": "cjson: accepts; python-json: accepts",
+   "majority": [
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "json-c",
+    "nlohmann-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "features": {
+    "not UTF-8": 1
+   },
+   "files": [
+    "i_string_utf16BE_no_BOM.json"
+   ],
+   "islands": {
+    "None": 1
+   },
+   "example_hex": "005b002200e90022005d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": ""
+       }
+      ]
+     }
+    },
+    "go-encoding/json": {
+     "kind": "reject",
+     "detail": "invalid character '\\x00' looking for beginning of value"
+    },
+    "go-goccy/go-json": {
+     "kind": "reject",
+     "detail": "invalid character '\\x00' looking for beginning of value"
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "invalid token near end of file"
+    },
+    "js-JSON.parse": {
+     "kind": "reject",
+     "detail": "not UTF-8"
+    },
+    "json-c": {
+     "kind": "reject",
+     "detail": "unexpected end of data"
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.parse_error.101] parse error at line 1, column 1: attempting to parse an empty input; check that your input string or stream contains the expected JSON"
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "c3a9"
+       }
+      ]
+     }
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "The document is empty."
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "expected value at line 1 column 1"
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Invalid JSON value at line 1 column 1   \u0000[\u0000\"\u0000\ufffd\u0000\"  ^....... "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "UNESCAPED_CHARS: Within strings, some characters must be escaped, we found unescaped characters"
+    },
+    "ujson": {
+     "kind": "reject",
+     "detail": "JSONDecodeError: Expected object or value"
+    },
+    "yyjson": {
+     "kind": "reject",
+     "detail": "unexpected character, expected a JSON value"
+    }
+   }
+  },
+  {
+   "signature": "cjson: reject; jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+   "majority": [
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "js-JSON.parse",
+    "json-c",
+    "python-json",
+    "rust-serde_json",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "features": {
+    "number beyond double range": 1,
+    "number lexeme longer than 63 characters": 1
+   },
+   "files": [
+    "i_number_huge_exp.json"
+   ],
+   "islands": {
+    "array": 1
+   },
+   "example_hex": "5b302e346530303636393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393939393936393939393939393030365d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "reject",
+     "detail": "cJSON_Parse failed"
+    },
+    "go-encoding/json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "inf"
+       }
+      ]
+     }
+    },
+    "go-goccy/go-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "inf"
+       }
+      ]
+     }
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "real number overflow"
+    },
+    "js-JSON.parse": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "inf"
+       }
+      ]
+     }
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "inf"
+       }
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "reject",
+     "detail": "[json.exception.out_of_range.406] number overflow parsing '0.4e00669999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999969999999006'"
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "inf"
+       }
+      ]
+     }
+    },
+    "rapidjson": {
+     "kind": "reject",
+     "detail": "Number too big to be stored in double."
+    },
+    "rust-serde_json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "inf"
+       }
+      ]
+     }
+    },
+    "rust-sonic-rs": {
+     "kind": "reject",
+     "detail": "Float number must be finite, not be Infinity or NaN at line 1 column 136   999999006]  ........^. "
+    },
+    "simdjson": {
+     "kind": "reject",
+     "detail": "NUMBER_ERROR: Problem while parsing a number"
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "inf"
+       }
+      ]
+     }
+    },
+    "yyjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "inf"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "json-c: reject; rust-serde_json: reject",
+   "majority": [
+    "cjson",
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "nlohmann-json",
+    "python-json",
+    "rapidjson",
+    "rust-sonic-rs",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "features": {},
+   "files": [
+    "i_structure_500_nested_arrays.json"
+   ],
+   "islands": {
+    "None": 1
+   },
+   "example_hex": "5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    },
+    "go-encoding/json": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    },
+    "go-goccy/go-json": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    },
+    "jansson": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    },
+    "js-JSON.parse": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    },
+    "json-c": {
+     "kind": "reject",
+     "detail": "nesting too deep"
+    },
+    "nlohmann-json": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    },
+    "rapidjson": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    },
+    "rust-serde_json": {
+     "kind": "reject",
+     "detail": "recursion limit exceeded at line 1 column 128"
+    },
+    "rust-sonic-rs": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    },
+    "simdjson": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    },
+    "yyjson": {
+     "kind": "ok",
+     "value": {
+      "truncated": "{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"array\": [{\"ar"
+     }
+    }
+   }
+  }
+ ],
+ "seconds": 0.9
+}

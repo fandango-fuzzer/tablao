@@ -1,0 +1,136 @@
+\begin{figure*}[t]
+\centering
+\begin{adjustbox}{max width=\textwidth}
+\begin{tikzpicture}[x=1cm, y=1cm, >=Stealth,
+  panel/.style={draw=grammarnonterm, rounded corners=3pt, fill=accent!10, line width=0.5pt},
+  title/.style={font=\footnotesize\bfseries, anchor=north},
+  num/.style={circle, draw=grammarnonterm, fill=white, inner sep=0.7pt,
+    font=\scriptsize\bfseries, text=grammarnonterm},
+  lab/.style={font=\scriptsize\itshape, text=black!65, inner sep=0.5pt},
+  chip/.style={draw=classdark, fill=classfill!35, rounded corners=1pt, inner sep=0.8pt,
+    font=\scriptsize, anchor=west},
+  field/.style={draw=grammarlogic, line width=0.3pt, minimum height=2.8mm, inner sep=0pt,
+    font=\scriptsize, anchor=west},
+  fclass/.style={field, fill=classfill!45},
+  fcomp/.style={field, fill=tablaocolor!22},
+  flow/.style={->, thick, grammarnonterm}]
+\def\pw{4.0}\def\ph{3.5}\def\pg{0.52}
+\foreach \i/\t in {0/Categories, 1/Classes, 2/Construction, 3/Turns} {
+  \draw[panel] ({\i*(\pw+\pg)},0) rectangle ++(\pw,-\ph);
+  \node[title] at ({\i*(\pw+\pg)+\pw/2},-0.07) {\t};
+}
+\foreach \i/\n in {0/2, 1/3, 2/4, 3/5}
+  \node[num] at ({\i*(\pw+\pg)+0.2},-0.2) {\n};
+\foreach \i in {1,...,3}
+  \draw[flow] ({\i*(\pw+\pg)-\pg+0.05},{-\ph/2}) -- ({\i*(\pw+\pg)-0.05},{-\ph/2});
+\draw[densely dashed, grammarnonterm, rounded corners=4pt]
+  (-0.12,0.36) rectangle ({4*\pw+3*\pg+0.12},{-\ph-0.12});
+\node[font=\scriptsize\bfseries, anchor=south, fill=white, inner sep=1pt]
+  at ({2*\pw+1.5*\pg},0.24) {\Sbpt};
+\node[font=\scriptsize\bfseries, anchor=west, text=grammarnonterm]
+  at (0.16,0.67) {Input: specification (\cref{fig:png-spec})};
+\node[font=\scriptsize\bfseries, anchor=east, text=grammarnonterm]
+  at ({4*\pw+3*\pg-0.16},0.67) {Output: valid test inputs};
+
+\begin{scope}[shift={(0,0)}]
+\node[lab, anchor=west] at (0.16,-0.55) {color type};
+\node[chip] (c1) at (0.16,-0.82) {gray};
+\node[chip, right=1pt of c1] (c2) {RGB};
+\node[chip, right=1pt of c2] (c3) {indexed};
+\node[chip, right=1pt of c3] (c4) {gray+$\alpha$};
+\node[chip, right=1pt of c4] (c5) {RGBA};
+\node[lab, anchor=west] at (0.16,-1.95) {bit depth};
+\node[chip] (d1) at (0.16,-2.22) {1};
+\node[chip, right=1pt of d1] (d2) {2};
+\node[chip, right=1pt of d2] (d3) {4};
+\node[chip, right=1pt of d3] (d4) {8};
+\node[chip, right=1pt of d4] (d5) {16};
+\node[lab, anchor=west] at (0.16,-1.25) {interlace method};
+\node[chip] (i1) at (0.16,-1.52) {none};
+\node[chip, right=1pt of i1] (i2) {Adam7};
+\node[lab, anchor=west, align=left] at (0.16,-2.68) {three categories, twelve choices};
+\end{scope}
+
+\begin{scope}[shift={({\pw+\pg},0)}]
+\def\cw{0.66}\def\ch{0.32}\def\gx{0.38}\def\gy{-0.82}
+\foreach \c/\lbl in {0/gray, 1/RGB, 2/idx, 3/g+$\alpha$, 4/RGBA}
+  \node[font=\scriptsize, text=grammarnonterm, anchor=south, inner sep=1pt]
+    at ({\gx+(\c+0.5)*\cw},{\gy}) {\lbl};
+\foreach \r/\d in {0/16, 1/8, 2/4, 3/2, 4/1}
+  \node[font=\scriptsize, text=classdark, anchor=east, inner sep=1pt]
+    at ({\gx},{\gy-(\r+0.5)*\ch}) {\d};
+\foreach \layer/\dx/\shade in {1/0.08/18, 0/0/45} {
+  \foreach \c/\r/\ok in {0/0/1, 0/1/1, 0/2/1, 0/3/1, 0/4/1, 1/0/1, 1/1/1, 1/2/0, 1/3/0, 1/4/0,
+      2/0/0, 2/1/1, 2/2/1, 2/3/1, 2/4/1, 3/0/1, 3/1/1, 3/2/0, 3/3/0, 3/4/0,
+      4/0/1, 4/1/1, 4/2/0, 4/3/0, 4/4/0} {
+    \ifnum\ok=1
+      \filldraw[draw=classdark, line width=0.3pt, fill=classfill!\shade]
+        ({\gx+\dx+\c*\cw},{\gy-\dx-\r*\ch}) rectangle ++(\cw,-\ch);
+    \else
+      \filldraw[draw=black!25, line width=0.3pt, fill=white]
+        ({\gx+\dx+\c*\cw},{\gy-\dx-\r*\ch}) rectangle ++(\cw,-\ch);
+      \ifnum\layer=0
+        \draw[black!35, line width=0.3pt] ({\gx+\c*\cw+0.12},{\gy-\r*\ch-0.06})
+          -- ++(0.18,-0.15) ({\gx+\c*\cw+0.30},{\gy-\r*\ch-0.06}) -- ++(-0.18,-0.15);
+      \fi
+    \fi
+  }
+}
+\draw[tablaocolor, line width=0.9pt] ({\gx+2*\cw},{\gy-3*\ch}) rectangle ++(\cw,-\ch);
+\node[lab, anchor=west, align=left] at (0.16,-2.98)
+  {20 of 50 combinations excluded:\\30 disjoint equivalence classes};
+\end{scope}
+
+\begin{scope}[shift={({2*(\pw+\pg)},0)}]
+\def\fw{0.33}
+\node[lab, anchor=west] at (0.16,-0.55) {indexed, depth 2, no interlacing};
+\node[fcomp, minimum width=\fw cm] (h1) at (0.16,-0.85) {13};
+\node[field, minimum width=1.2*\fw cm, right=0pt of h1] (h2) {IHDR};
+\node[field, minimum width=\fw cm, right=0pt of h2] (h3) {w};
+\node[field, minimum width=\fw cm, right=0pt of h3] (h4) {h};
+\node[fclass, minimum width=\fw cm, right=0pt of h4] (h5) {2};
+\node[fclass, minimum width=\fw cm, right=0pt of h5] (h6) {idx};
+\node[fclass, minimum width=1.2*\fw cm, right=0pt of h6] (h7) {none};
+\node[fcomp, minimum width=\fw cm, right=0pt of h7] (h8) {crc};
+\node[fcomp, minimum width=\fw cm] (p1) at (0.16,-1.3) {12};
+\node[field, minimum width=1.2*\fw cm, right=0pt of p1] (p2) {PLTE};
+\node[field, minimum width=4*\fw cm, right=0pt of p2] (p3) {four entries};
+\node[fcomp, minimum width=\fw cm, right=0pt of p3] (p4) {crc};
+\node[fcomp, minimum width=\fw cm] (q1) at (0.16,-1.75) {len};
+\node[field, minimum width=1.2*\fw cm, right=0pt of q1] (q2) {IDAT};
+\node[field, minimum width=4*\fw cm, right=0pt of q2] (q3) {2-bit indices};
+\node[fcomp, minimum width=\fw cm, right=0pt of q3] (q4) {crc};
+\foreach \y/\s/\t in {-2.2/fclass/fixed by the class, -2.48/fcomp/computed from other fields,
+    -2.76/field/drawn} {
+  \node[\s, minimum width=2.5mm] at (0.16,\y) {};
+  \node[lab, anchor=west] at (0.48,\y) {\t};
+}
+\end{scope}
+
+\begin{scope}[shift={({3*(\pw+\pg)},0)}]
+\def\sw{0.27}
+\node[lab, anchor=west] at (0.16,-0.55) {test inputs: one class each};
+\foreach \k/\c/\s in {1/gray/45, 2/RGB/45, 3/idx/45, 4/g+$\alpha$/45, 5/RGBA/45,
+    6/gray/18, 7/RGB/18, 8/idx/18, 9/g+$\alpha$/18, 10/RGBA/18} {
+  \filldraw[draw=classdark, line width=0.3pt, fill=classfill!\s]
+    ({0.16+(\k-1)*\sw},-0.72) rectangle ++(\sw,-0.27);
+  \node[font=\scriptsize] at ({0.16+(\k-0.5)*\sw},-0.855) {\k};
+}
+\node[lab, anchor=west] at (0.16,-1.15) {five color types, then with Adam7};
+\draw[draw=classdark, fill=classfill!12, rounded corners=2pt] (0.16,-1.38) rectangle (3.80,-2.82);
+\foreach \x/\y in {0.55/-1.65, 0.85/-2.25, 1.35/-1.9, 0.5/-2.4} \fill[black!55] (\x,\y) circle (1.2pt);
+\foreach \x/\y in {1.0/-1.6, 1.25/-2.35, 0.75/-1.95} \draw[black!55, line width=0.4pt] (\x,\y) circle (1.4pt);
+\fill[tablaocolor] (3.25,-1.75) circle (1.6pt);
+\draw[tablaocolor, densely dashed, line width=0.4pt] (3.25,-1.75) -- (1.35,-1.9);
+\node[lab, anchor=east] at (3.67,-2.55) {farthest candidate};
+\node[lab, anchor=west] at (0.16,-3.20) {ART inside one class};
+\end{scope}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{\Sbpt on PNG. Step~1 is the specification excerpt in \cref{fig:png-spec}.
+(2)~The inference reads its categories and choices.
+(3)~Their combinations, minus the 20 that the depth rule excludes, are 30 disjoint equivalence classes, drawn as one grid per interlace method.
+(4)~Inside a class, an input is built with the choices fixed and its lengths, checksums and palette size computed.
+(5)~The first ten test inputs come from distinct classes; inside a class, adaptive random testing keeps the draw farthest from the class's earlier inputs.}
+\label{fig:pipeline}
+\end{figure*}

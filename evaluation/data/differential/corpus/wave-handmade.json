@@ -1,0 +1,2475 @@
+{
+ "format": "wave",
+ "source": "build/differential/corpus/handmade/wave",
+ "inputs": 114,
+ "input_sources": {
+  "corpus": {
+   "files": 115,
+   "distinct": 114
+  }
+ },
+ "implementations": [
+  {
+   "name": "dr_wav",
+   "version": "0.14.5",
+   "language": "C (ASan+UBSan)",
+   "seconds": 0.11
+  },
+  {
+   "name": "libsndfile",
+   "version": "1.2.2",
+   "language": "C (ASan+UBSan)",
+   "seconds": 0.1
+  },
+  {
+   "name": "python-wave",
+   "version": "Python 3.14.7",
+   "language": "Python",
+   "seconds": 0.06
+  },
+  {
+   "name": "scipy",
+   "version": "scipy 1.18.1",
+   "language": "Python",
+   "seconds": 0.24
+  },
+  {
+   "name": "go-audio/wav",
+   "version": "1.1.0",
+   "language": "Go",
+   "seconds": 0.03
+  },
+  {
+   "name": "rust-hound",
+   "version": "3.5.1",
+   "language": "Rust",
+   "seconds": 0.03
+  },
+  {
+   "name": "rust-symphonia",
+   "version": "0.6.1",
+   "language": "Rust",
+   "seconds": 0.03
+  },
+  {
+   "name": "java-sound",
+   "version": "OpenJDK 27 (Homebrew)",
+   "language": "Java",
+   "seconds": 0.11
+  },
+  {
+   "name": "ffmpeg",
+   "version": "9.0.2 (Homebrew)",
+   "language": "C (system build)",
+   "seconds": 8.92
+  }
+ ],
+ "missing": [],
+ "outcomes": {
+  "dr_wav": {
+   "ok": 114
+  },
+  "libsndfile": {
+   "ok": 114
+  },
+  "python-wave": {
+   "ok": 110,
+   "reject": 4
+  },
+  "scipy": {
+   "ok": 113,
+   "crash": 1
+  },
+  "go-audio/wav": {
+   "ok": 110,
+   "reject": 4
+  },
+  "rust-hound": {
+   "ok": 110,
+   "reject": 4
+  },
+  "rust-symphonia": {
+   "ok": 109,
+   "reject": 5
+  },
+  "java-sound": {
+   "ok": 114
+  },
+  "ffmpeg": {
+   "ok": 114
+  }
+ },
+ "agreeing_inputs": 103,
+ "seconds": 9.6,
+ "classes": [
+  {
+   "signature": "rust-symphonia: reject",
+   "dissent": [
+    [
+     "rust-symphonia",
+     "reject"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "scipy"
+   ],
+   "majority_kind": "ok",
+   "inputs": 2,
+   "islands": {
+    "extensible/16bit": 2
+   },
+   "arms": {
+    "corpus:extensible-16bit-1ch-mask80000000.wav": 1,
+    "corpus:extensible-16bit-2ch-mask80000000.wav": 1
+   },
+   "suites": {
+    "corpus:extensible-16bit-1ch-mask80000000.wav": 1,
+    "corpus:extensible-16bit-2ch-mask80000000.wav": 1
+   },
+   "example_hex": "524946466c00000057415645666d742028000000feff010080bb0000007701000200100016001000000000800100000000001000800000aa00389b7164617461300000000000aa0a5415fe1fa82a5235fc3fa64a5055fa5fa46a4e75f87fa28a4c95f69fa0aa4ab5f4bf9eca48d5f2df9cea46f5",
+   "example_island": "extensible/16bit",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 24,
+      "samples": "e84d8782eff20b4a59c5256098a88ca3eb99d55b5ffb6411d23763f4f185c78c",
+      "head": [
+       0,
+       178913280,
+       357826560,
+       536739840,
+       715653120,
+       894566400,
+       1073479680,
+       1252392960,
+       1431306240,
+       1610219520,
+       1789132800,
+       1968046080,
+       2146959360,
+       -1969094656,
+       -1790181376,
+       -1611268096,
+       -1432354816,
+       -1253441536,
+       -1074528256,
+       -895614976,
+       -716701696,
+       -537788416,
+       -358875136,
+       -179961856
+      ]
+     }
+    },
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 24,
+      "samples": "e84d8782eff20b4a59c5256098a88ca3eb99d55b5ffb6411d23763f4f185c78c",
+      "head": [
+       0,
+       178913280,
+       357826560,
+       536739840,
+       715653120,
+       894566400,
+       1073479680,
+       1252392960,
+       1431306240,
+       1610219520,
+       1789132800,
+       1968046080,
+       2146959360,
+       -1969094656,
+       -1790181376,
+       -1611268096,
+       -1432354816,
+       -1253441536,
+       -1074528256,
+       -895614976,
+       -716701696,
+       -537788416,
+       -358875136,
+       -179961856
+      ]
+     }
+    },
+    "go-audio/wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 24,
+      "samples": "e84d8782eff20b4a59c5256098a88ca3eb99d55b5ffb6411d23763f4f185c78c",
+      "head": [
+       0,
+       178913280,
+       357826560,
+       536739840,
+       715653120,
+       894566400,
+       1073479680,
+       1252392960,
+       1431306240,
+       1610219520,
+       1789132800,
+       1968046080,
+       2146959360,
+       -1969094656,
+       -1790181376,
+       -1611268096,
+       -1432354816,
+       -1253441536,
+       -1074528256,
+       -895614976,
+       -716701696,
+       -537788416,
+       -358875136,
+       -179961856
+      ]
+     }
+    },
+    "java-sound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 24,
+      "samples": "e84d8782eff20b4a59c5256098a88ca3eb99d55b5ffb6411d23763f4f185c78c",
+      "head": [
+       0,
+       178913280,
+       357826560,
+       536739840,
+       715653120,
+       894566400,
+       1073479680,
+       1252392960,
+       1431306240,
+       1610219520,
+       1789132800,
+       1968046080,
+       2146959360,
+       -1969094656,
+       -1790181376,
+       -1611268096,
+       -1432354816,
+       -1253441536,
+       -1074528256,
+       -895614976,
+       -716701696,
+       -537788416,
+       -358875136,
+       -179961856
+      ]
+     }
+    },
+    "libsndfile": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 24,
+      "samples": "e84d8782eff20b4a59c5256098a88ca3eb99d55b5ffb6411d23763f4f185c78c",
+      "head": [
+       0,
+       178913280,
+       357826560,
+       536739840,
+       715653120,
+       894566400,
+       1073479680,
+       1252392960,
+       1431306240,
+       1610219520,
+       1789132800,
+       1968046080,
+       2146959360,
+       -1969094656,
+       -1790181376,
+       -1611268096,
+       -1432354816,
+       -1253441536,
+       -1074528256,
+       -895614976,
+       -716701696,
+       -537788416,
+       -358875136,
+       -179961856
+      ]
+     }
+    },
+    "python-wave": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 24,
+      "samples": "e84d8782eff20b4a59c5256098a88ca3eb99d55b5ffb6411d23763f4f185c78c",
+      "head": [
+       0,
+       178913280,
+       357826560,
+       536739840,
+       715653120,
+       894566400,
+       1073479680,
+       1252392960,
+       1431306240,
+       1610219520,
+       1789132800,
+       1968046080,
+       2146959360,
+       -1969094656,
+       -1790181376,
+       -1611268096,
+       -1432354816,
+       -1253441536,
+       -1074528256,
+       -895614976,
+       -716701696,
+       -537788416,
+       -358875136,
+       -179961856
+      ]
+     }
+    },
+    "rust-hound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 24,
+      "samples": "e84d8782eff20b4a59c5256098a88ca3eb99d55b5ffb6411d23763f4f185c78c",
+      "head": [
+       0,
+       178913280,
+       357826560,
+       536739840,
+       715653120,
+       894566400,
+       1073479680,
+       1252392960,
+       1431306240,
+       1610219520,
+       1789132800,
+       1968046080,
+       2146959360,
+       -1969094656,
+       -1790181376,
+       -1611268096,
+       -1432354816,
+       -1253441536,
+       -1074528256,
+       -895614976,
+       -716701696,
+       -537788416,
+       -358875136,
+       -179961856
+      ]
+     }
+    },
+    "rust-symphonia": {
+     "kind": "reject",
+     "detail": "unsupported feature: wav: too many channels in mask for fmt_ext"
+    },
+    "scipy": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": null,
+      "format": "pcm",
+      "frames": 24,
+      "samples": "e84d8782eff20b4a59c5256098a88ca3eb99d55b5ffb6411d23763f4f185c78c",
+      "head": [
+       0,
+       178913280,
+       357826560,
+       536739840,
+       715653120,
+       894566400,
+       1073479680,
+       1252392960,
+       1431306240,
+       1610219520,
+       1789132800,
+       1968046080,
+       2146959360,
+       -1969094656,
+       -1790181376,
+       -1611268096,
+       -1432354816,
+       -1253441536,
+       -1074528256,
+       -895614976,
+       -716701696,
+       -537788416,
+       -358875136,
+       -179961856
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "ffmpeg: format; rust-hound: samples",
+   "dissent": [
+    [
+     "ffmpeg",
+     "format"
+    ],
+    [
+     "rust-hound",
+     "samples"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:outside-24bit-in-32bit-valid24.wav": 1
+   },
+   "suites": {
+    "corpus:outside-24bit-in-32bit-valid24.wav": 1
+   },
+   "example_hex": "524946465c00000057415645666d742028000000feff010080bb000000ee02000400200016001800040000000100000000001000800000aa00389b7164617461200000000000000000ffff7f0000008000ffffff0001000000ffff3f000100c000000040",
+   "example_island": "None",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 32,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "7b6f6f0d669d12c77365cc7374b4df1801fc176ecce5ea33c42722e560e981a7",
+      "head": [
+       0,
+       2147483392,
+       -2147483648,
+       -256,
+       256,
+       1073741568,
+       -1073741568,
+       1073741824
+      ]
+     }
+    },
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 32,
+      "format": "float",
+      "frames": 8,
+      "samples": "50d3ee1ee947f2b8cc2e87b547e44479b65bc1ebf86b19d69044b41c10879b81",
+      "head": [
+       "0x0.0p+0",
+       "nan",
+       "-0x0.0p+0",
+       "nan",
+       "0x0.0p+0",
+       "0x1.fffe000000000p-23",
+       "-0x1.0002000000000p-22",
+       "0x1.0000000000000p-22"
+      ]
+     }
+    },
+    "go-audio/wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 32,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "7b6f6f0d669d12c77365cc7374b4df1801fc176ecce5ea33c42722e560e981a7",
+      "head": [
+       0,
+       2147483392,
+       -2147483648,
+       -256,
+       256,
+       1073741568,
+       -1073741568,
+       1073741824
+      ]
+     }
+    },
+    "java-sound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 32,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "7b6f6f0d669d12c77365cc7374b4df1801fc176ecce5ea33c42722e560e981a7",
+      "head": [
+       0,
+       2147483392,
+       -2147483648,
+       -256,
+       256,
+       1073741568,
+       -1073741568,
+       1073741824
+      ]
+     }
+    },
+    "libsndfile": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 32,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "7b6f6f0d669d12c77365cc7374b4df1801fc176ecce5ea33c42722e560e981a7",
+      "head": [
+       0,
+       2147483392,
+       -2147483648,
+       -256,
+       256,
+       1073741568,
+       -1073741568,
+       1073741824
+      ]
+     }
+    },
+    "python-wave": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 32,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "7b6f6f0d669d12c77365cc7374b4df1801fc176ecce5ea33c42722e560e981a7",
+      "head": [
+       0,
+       2147483392,
+       -2147483648,
+       -256,
+       256,
+       1073741568,
+       -1073741568,
+       1073741824
+      ]
+     }
+    },
+    "rust-hound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 24,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "13c65156e074a42a730f7bee0c7ec70f32270044c0ff8b5d376315736c22191b",
+      "head": [
+       0,
+       -65536,
+       0,
+       -65536,
+       65536,
+       -65536,
+       65536,
+       0
+      ]
+     }
+    },
+    "rust-symphonia": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": 24,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "7b6f6f0d669d12c77365cc7374b4df1801fc176ecce5ea33c42722e560e981a7",
+      "head": [
+       0,
+       2147483392,
+       -2147483648,
+       -256,
+       256,
+       1073741568,
+       -1073741568,
+       1073741824
+      ]
+     }
+    },
+    "scipy": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 48000,
+      "bits": null,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "7b6f6f0d669d12c77365cc7374b4df1801fc176ecce5ea33c42722e560e981a7",
+      "head": [
+       0,
+       2147483392,
+       -2147483648,
+       -256,
+       256,
+       1073741568,
+       -1073741568,
+       1073741824
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "go-audio/wav: format; python-wave: reject",
+   "dissent": [
+    [
+     "go-audio/wav",
+     "format"
+    ],
+    [
+     "python-wave",
+     "reject"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "ffmpeg",
+    "java-sound",
+    "libsndfile",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:outside-float32-extensible.wav": 1
+   },
+   "suites": {
+    "corpus:outside-float32-extensible.wav": 1
+   },
+   "example_hex": "524946465c00000057415645666d742028000000feff020044ac0000206205000800200016002000030000000300000000001000800000aa00389b716461746120000000000000000000003f000000bf0000803f000080bf0000803e95bfd633000040bf",
+   "example_island": "None",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 4,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 4,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "go-audio/wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 44100,
+      "bits": 32,
+      "format": "pcm",
+      "frames": 4,
+      "samples": "f856e854da930f00ce15b0bc12000f46257ce5e8438a39e1c0b12c28d8bb2146",
+      "head": [
+       0,
+       1056964608,
+       -1090519040,
+       1065353216,
+       -1082130432,
+       1048576000,
+       869711765,
+       -1086324736
+      ]
+     }
+    },
+    "java-sound": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 4,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "libsndfile": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 4,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "python-wave": {
+     "kind": "reject",
+     "detail": "Error: unknown extended format: 00000003-0000-0010-8000-00aa00389b71"
+    },
+    "rust-hound": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 4,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "rust-symphonia": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 4,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "scipy": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 44100,
+      "bits": null,
+      "format": "float",
+      "frames": 4,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "go-audio/wav: frames",
+   "dissent": [
+    [
+     "go-audio/wav",
+     "frames"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "ffmpeg",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:outside-odd-data-8bit.wav": 1
+   },
+   "suites": {
+    "corpus:outside-odd-data-8bit.wav": 1
+   },
+   "example_hex": "524946462800000057415645666d74201000000001000100401f0000401f000001000800646174610300000081828300",
+   "example_island": "None",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 8,
+      "format": "pcm",
+      "frames": 3,
+      "samples": "b17979f2ba7bef8928432801d9ae59864d0c83e9e76f82e141c5a0e765fcf54f",
+      "head": [
+       16777216,
+       33554432,
+       50331648
+      ]
+     }
+    },
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 8,
+      "format": "pcm",
+      "frames": 3,
+      "samples": "b17979f2ba7bef8928432801d9ae59864d0c83e9e76f82e141c5a0e765fcf54f",
+      "head": [
+       16777216,
+       33554432,
+       50331648
+      ]
+     }
+    },
+    "go-audio/wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 8,
+      "format": "pcm",
+      "frames": 4,
+      "samples": "df4476cb9954a6b07322de56bb66473caaa53c956a2e96683f9f054cf6636a64",
+      "head": [
+       16777216,
+       33554432,
+       50331648,
+       -2147483648
+      ]
+     }
+    },
+    "java-sound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 8,
+      "format": "pcm",
+      "frames": 3,
+      "samples": "b17979f2ba7bef8928432801d9ae59864d0c83e9e76f82e141c5a0e765fcf54f",
+      "head": [
+       16777216,
+       33554432,
+       50331648
+      ]
+     }
+    },
+    "libsndfile": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 8,
+      "format": "pcm",
+      "frames": 3,
+      "samples": "b17979f2ba7bef8928432801d9ae59864d0c83e9e76f82e141c5a0e765fcf54f",
+      "head": [
+       16777216,
+       33554432,
+       50331648
+      ]
+     }
+    },
+    "python-wave": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 8,
+      "format": "pcm",
+      "frames": 3,
+      "samples": "b17979f2ba7bef8928432801d9ae59864d0c83e9e76f82e141c5a0e765fcf54f",
+      "head": [
+       16777216,
+       33554432,
+       50331648
+      ]
+     }
+    },
+    "rust-hound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 8,
+      "format": "pcm",
+      "frames": 3,
+      "samples": "b17979f2ba7bef8928432801d9ae59864d0c83e9e76f82e141c5a0e765fcf54f",
+      "head": [
+       16777216,
+       33554432,
+       50331648
+      ]
+     }
+    },
+    "rust-symphonia": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 8,
+      "format": "pcm",
+      "frames": 3,
+      "samples": "b17979f2ba7bef8928432801d9ae59864d0c83e9e76f82e141c5a0e765fcf54f",
+      "head": [
+       16777216,
+       33554432,
+       50331648
+      ]
+     }
+    },
+    "scipy": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": null,
+      "format": "pcm",
+      "frames": 3,
+      "samples": "b17979f2ba7bef8928432801d9ae59864d0c83e9e76f82e141c5a0e765fcf54f",
+      "head": [
+       16777216,
+       33554432,
+       50331648
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "go-audio/wav: reject; python-wave: reject",
+   "dissent": [
+    [
+     "go-audio/wav",
+     "reject"
+    ],
+    [
+     "python-wave",
+     "reject"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "ffmpeg",
+    "java-sound",
+    "libsndfile",
+    "rust-hound",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:outside-float32.wav": 1
+   },
+   "suites": {
+    "corpus:outside-float32.wav": 1
+   },
+   "example_hex": "524946464400000057415645666d7420100000000300010044ac000010b10200040020006461746120000000000000000000003f000000bf0000803f000080bf0000803e95bfd633000040bf",
+   "example_island": "None",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 8,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 8,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "go-audio/wav": {
+     "kind": "reject",
+     "detail": "format tag 0x3: go-audio/wav decodes integer PCM only"
+    },
+    "java-sound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 8,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "libsndfile": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 8,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "python-wave": {
+     "kind": "reject",
+     "detail": "Error: unknown format: 3"
+    },
+    "rust-hound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 8,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "rust-symphonia": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": null,
+      "format": "float",
+      "frames": 8,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    },
+    "scipy": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": null,
+      "format": "float",
+      "frames": 8,
+      "samples": "42246d515dede7c0f6f3a5b2bbd4c9edbba54823d080d352af0e1922f90fc64e",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-1",
+       "-0x1.0000000000000p-1",
+       "0x1.0000000000000p+0",
+       "-0x1.0000000000000p+0",
+       "0x1.0000000000000p-2",
+       "0x1.ad7f2a0000000p-24",
+       "-0x1.8000000000000p-1"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "go-audio/wav: reject; python-wave: reject; rust-hound: reject",
+   "dissent": [
+    [
+     "go-audio/wav",
+     "reject"
+    ],
+    [
+     "python-wave",
+     "reject"
+    ],
+    [
+     "rust-hound",
+     "reject"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "ffmpeg",
+    "java-sound",
+    "libsndfile",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:outside-float64.wav": 1
+   },
+   "suites": {
+    "corpus:outside-float64.wav": 1
+   },
+   "example_hex": "524946464400000057415645666d7420100000000300010044ac0000206205000800400064617461200000000000000000000000000000000000c03f000000000000f0bf555555555555d53f",
+   "example_island": "None",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": 64,
+      "format": "float",
+      "frames": 4,
+      "samples": "9c9c91d9a877eed3f53cee46597850c6e3aa0573af9b7b5b6d4be6d66e6945ec",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-3",
+       "-0x1.0000000000000p+0",
+       "0x1.5555555555555p-2"
+      ]
+     }
+    },
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": 64,
+      "format": "float",
+      "frames": 4,
+      "samples": "9c9c91d9a877eed3f53cee46597850c6e3aa0573af9b7b5b6d4be6d66e6945ec",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-3",
+       "-0x1.0000000000000p+0",
+       "0x1.5555555555555p-2"
+      ]
+     }
+    },
+    "go-audio/wav": {
+     "kind": "reject",
+     "detail": "format tag 0x3: go-audio/wav decodes integer PCM only"
+    },
+    "java-sound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": 64,
+      "format": "float",
+      "frames": 4,
+      "samples": "9c9c91d9a877eed3f53cee46597850c6e3aa0573af9b7b5b6d4be6d66e6945ec",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-3",
+       "-0x1.0000000000000p+0",
+       "0x1.5555555555555p-2"
+      ]
+     }
+    },
+    "libsndfile": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": 64,
+      "format": "float",
+      "frames": 4,
+      "samples": "9c9c91d9a877eed3f53cee46597850c6e3aa0573af9b7b5b6d4be6d66e6945ec",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-3",
+       "-0x1.0000000000000p+0",
+       "0x1.5555555555555p-2"
+      ]
+     }
+    },
+    "python-wave": {
+     "kind": "reject",
+     "detail": "Error: unknown format: 3"
+    },
+    "rust-hound": {
+     "kind": "reject",
+     "detail": "Ill-formed WAVE file: bits per sample is not 32"
+    },
+    "rust-symphonia": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": null,
+      "format": "float",
+      "frames": 4,
+      "samples": "9c9c91d9a877eed3f53cee46597850c6e3aa0573af9b7b5b6d4be6d66e6945ec",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-3",
+       "-0x1.0000000000000p+0",
+       "0x1.5555555555555p-2"
+      ]
+     }
+    },
+    "scipy": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": null,
+      "format": "float",
+      "frames": 4,
+      "samples": "9c9c91d9a877eed3f53cee46597850c6e3aa0573af9b7b5b6d4be6d66e6945ec",
+      "head": [
+       "0x0.0p+0",
+       "0x1.0000000000000p-3",
+       "-0x1.0000000000000p+0",
+       "0x1.5555555555555p-2"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "go-audio/wav: reject; python-wave: reject; rust-symphonia: reject; scipy: crash [python UnboundLocalError: cannot access local variable 'fs' ]",
+   "dissent": [
+    [
+     "go-audio/wav",
+     "reject"
+    ],
+    [
+     "python-wave",
+     "reject"
+    ],
+    [
+     "rust-symphonia",
+     "reject"
+    ],
+    [
+     "scipy",
+     "crash [python UnboundLocalError: cannot access local variable 'fs' ]"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "ffmpeg",
+    "java-sound",
+    "libsndfile",
+    "rust-hound"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:outside-riff-size-zero.wav": 1
+   },
+   "suites": {
+    "corpus:outside-riff-size-zero.wav": 1
+   },
+   "example_hex": "524946460000000057415645666d74201000000001000100401f0000803e000002001000646174611800000000005515aa2aff3f5455a96afe7f5395a8aafdbf52d5a7ea",
+   "example_island": "None",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    },
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    },
+    "go-audio/wav": {
+     "kind": "reject",
+     "detail": "not a valid WAVE file"
+    },
+    "java-sound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    },
+    "libsndfile": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    },
+    "python-wave": {
+     "kind": "reject",
+     "detail": "Error: not a WAVE file"
+    },
+    "rust-hound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    },
+    "rust-symphonia": {
+     "kind": "reject",
+     "detail": "malformed stream: wav: invalid riff length"
+    },
+    "scipy": {
+     "kind": "crash",
+     "detail": "python UnboundLocalError: cannot access local variable 'fs' where it is not associated with a value"
+    }
+   }
+  },
+  {
+   "signature": "go-audio/wav: reject; rust-hound: reject; rust-symphonia: reject",
+   "dissent": [
+    [
+     "go-audio/wav",
+     "reject"
+    ],
+    [
+     "rust-hound",
+     "reject"
+    ],
+    [
+     "rust-symphonia",
+     "reject"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "ffmpeg",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "scipy"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:outside-12bit-pcm.wav": 1
+   },
+   "suites": {
+    "corpus:outside-12bit-pcm.wav": 1
+   },
+   "example_hex": "524946463400000057415645666d74201000000001000100401f0000803e000002000c0064617461100000000000f07f0080f0ff1000f03f10c00040",
+   "example_island": "None",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 12,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "d8d421b2bd50d6512c441f055ec5d9c5f2a786fcb163d131a2740d4dc14a294f",
+      "head": [
+       0,
+       2146435072,
+       -2147483648,
+       -1048576,
+       1048576,
+       1072693248,
+       -1072693248,
+       1073741824
+      ]
+     }
+    },
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "d8d421b2bd50d6512c441f055ec5d9c5f2a786fcb163d131a2740d4dc14a294f",
+      "head": [
+       0,
+       2146435072,
+       -2147483648,
+       -1048576,
+       1048576,
+       1072693248,
+       -1072693248,
+       1073741824
+      ]
+     }
+    },
+    "go-audio/wav": {
+     "kind": "reject",
+     "detail": "could not get sample decode func unhandled byte depth:12"
+    },
+    "java-sound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 12,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "d8d421b2bd50d6512c441f055ec5d9c5f2a786fcb163d131a2740d4dc14a294f",
+      "head": [
+       0,
+       2146435072,
+       -2147483648,
+       -1048576,
+       1048576,
+       1072693248,
+       -1072693248,
+       1073741824
+      ]
+     }
+    },
+    "libsndfile": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "d8d421b2bd50d6512c441f055ec5d9c5f2a786fcb163d131a2740d4dc14a294f",
+      "head": [
+       0,
+       2146435072,
+       -2147483648,
+       -1048576,
+       1048576,
+       1072693248,
+       -1072693248,
+       1073741824
+      ]
+     }
+    },
+    "python-wave": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "d8d421b2bd50d6512c441f055ec5d9c5f2a786fcb163d131a2740d4dc14a294f",
+      "head": [
+       0,
+       2146435072,
+       -2147483648,
+       -1048576,
+       1048576,
+       1072693248,
+       -1072693248,
+       1073741824
+      ]
+     }
+    },
+    "rust-hound": {
+     "kind": "reject",
+     "detail": "Ill-formed WAVE file: bits per sample is not a multiple of 8"
+    },
+    "rust-symphonia": {
+     "kind": "reject",
+     "detail": "malformed stream: wav: bits per sample for fmt_pcm must be 8, 16, 24 or 32 bits"
+    },
+    "scipy": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": null,
+      "format": "pcm",
+      "frames": 8,
+      "samples": "d8d421b2bd50d6512c441f055ec5d9c5f2a786fcb163d131a2740d4dc14a294f",
+      "head": [
+       0,
+       2146435072,
+       -2147483648,
+       -1048576,
+       1048576,
+       1072693248,
+       -1072693248,
+       1073741824
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "rust-hound: reject",
+   "dissent": [
+    [
+     "rust-hound",
+     "reject"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-symphonia",
+    "scipy"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:outside-20bit-in-24bit-valid20.wav": 1
+   },
+   "suites": {
+    "corpus:outside-20bit-in-24bit-valid20.wav": 1
+   },
+   "example_hex": "524946465400000057415645666d742028000000feff020080bb0000006504000600180016001400030000000100000000001000800000aa00389b716461746118000000000000f0ff7f000080f0ffff100000f0ff3f1000c0000040",
+   "example_island": "None",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 48000,
+      "bits": 24,
+      "format": "pcm",
+      "frames": 4,
+      "samples": "41c2d81895c2357c0b84b139fc187a0b1a1f83bcdc71a40abd21a41a4222662f",
+      "head": [
+       0,
+       2147479552,
+       -2147483648,
+       -4096,
+       4096,
+       1073737728,
+       -1073737728,
+       1073741824
+      ]
+     }
+    },
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 48000,
+      "bits": 24,
+      "format": "pcm",
+      "frames": 4,
+      "samples": "41c2d81895c2357c0b84b139fc187a0b1a1f83bcdc71a40abd21a41a4222662f",
+      "head": [
+       0,
+       2147479552,
+       -2147483648,
+       -4096,
+       4096,
+       1073737728,
+       -1073737728,
+       1073741824
+      ]
+     }
+    },
+    "go-audio/wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 48000,
+      "bits": 24,
+      "format": "pcm",
+      "frames": 4,
+      "samples": "41c2d81895c2357c0b84b139fc187a0b1a1f83bcdc71a40abd21a41a4222662f",
+      "head": [
+       0,
+       2147479552,
+       -2147483648,
+       -4096,
+       4096,
+       1073737728,
+       -1073737728,
+       1073741824
+      ]
+     }
+    },
+    "java-sound": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 48000,
+      "bits": 24,
+      "format": "pcm",
+      "frames": 4,
+      "samples": "41c2d81895c2357c0b84b139fc187a0b1a1f83bcdc71a40abd21a41a4222662f",
+      "head": [
+       0,
+       2147479552,
+       -2147483648,
+       -4096,
+       4096,
+       1073737728,
+       -1073737728,
+       1073741824
+      ]
+     }
+    },
+    "libsndfile": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 48000,
+      "bits": 24,
+      "format": "pcm",
+      "frames": 4,
+      "samples": "41c2d81895c2357c0b84b139fc187a0b1a1f83bcdc71a40abd21a41a4222662f",
+      "head": [
+       0,
+       2147479552,
+       -2147483648,
+       -4096,
+       4096,
+       1073737728,
+       -1073737728,
+       1073741824
+      ]
+     }
+    },
+    "python-wave": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 48000,
+      "bits": 24,
+      "format": "pcm",
+      "frames": 4,
+      "samples": "41c2d81895c2357c0b84b139fc187a0b1a1f83bcdc71a40abd21a41a4222662f",
+      "head": [
+       0,
+       2147479552,
+       -2147483648,
+       -4096,
+       4096,
+       1073737728,
+       -1073737728,
+       1073741824
+      ]
+     }
+    },
+    "rust-hound": {
+     "kind": "reject",
+     "detail": "The wave format of the file is not supported."
+    },
+    "rust-symphonia": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 48000,
+      "bits": 20,
+      "format": "pcm",
+      "frames": 4,
+      "samples": "41c2d81895c2357c0b84b139fc187a0b1a1f83bcdc71a40abd21a41a4222662f",
+      "head": [
+       0,
+       2147479552,
+       -2147483648,
+       -4096,
+       4096,
+       1073737728,
+       -1073737728,
+       1073741824
+      ]
+     }
+    },
+    "scipy": {
+     "kind": "ok",
+     "value": {
+      "channels": 2,
+      "rate": 48000,
+      "bits": null,
+      "format": "pcm",
+      "frames": 4,
+      "samples": "41c2d81895c2357c0b84b139fc187a0b1a1f83bcdc71a40abd21a41a4222662f",
+      "head": [
+       0,
+       2147479552,
+       -2147483648,
+       -4096,
+       4096,
+       1073737728,
+       -1073737728,
+       1073741824
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "rust-hound: reject; rust-symphonia: reject",
+   "dissent": [
+    [
+     "rust-hound",
+     "reject"
+    ],
+    [
+     "rust-symphonia",
+     "reject"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "scipy"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:outside-data-size-beyond-file.wav": 1
+   },
+   "suites": {
+    "corpus:outside-data-size-beyond-file.wav": 1
+   },
+   "example_hex": "524946463c00000057415645666d74201000000001000100401f0000803e000002001000646174613000000000005515aa2aff3f5455a96afe7f5395a8aafdbf52d5a7ea",
+   "example_island": "None",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    },
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    },
+    "go-audio/wav": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    },
+    "java-sound": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    },
+    "libsndfile": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    },
+    "python-wave": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": 16,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    },
+    "rust-hound": {
+     "kind": "reject",
+     "detail": "Failed to read enough bytes."
+    },
+    "rust-symphonia": {
+     "kind": "reject",
+     "detail": "malformed stream: riff: chunk length exceeds parent (list) chunk length"
+    },
+    "scipy": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 8000,
+      "bits": null,
+      "format": "pcm",
+      "frames": 12,
+      "samples": "7a35436a18fbd3eea5c3182243f5c7ab71185d3d45f8f4bce834c62f9b905139",
+      "head": [
+       0,
+       357892096,
+       715784192,
+       1073676288,
+       1431568384,
+       1789460480,
+       2147352576,
+       -1789722624,
+       -1431830528,
+       -1073938432,
+       -716046336,
+       -358154240
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "inputs_per_arm": {
+  "corpus:extensible-16bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-16bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-16bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-16bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-16bit-1ch-mask0.wav": 1,
+  "corpus:extensible-16bit-1ch-mask1.wav": 1,
+  "corpus:extensible-16bit-1ch-mask2.wav": 1,
+  "corpus:extensible-16bit-1ch-mask3.wav": 1,
+  "corpus:extensible-16bit-1ch-mask3f.wav": 1,
+  "corpus:extensible-16bit-1ch-mask4.wav": 1,
+  "corpus:extensible-16bit-1ch-mask80000000.wav": 1,
+  "corpus:extensible-16bit-1ch-maskffffffff.wav": 1,
+  "corpus:extensible-16bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-16bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-16bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-16bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-16bit-2ch-mask0.wav": 1,
+  "corpus:extensible-16bit-2ch-mask1.wav": 1,
+  "corpus:extensible-16bit-2ch-mask2.wav": 1,
+  "corpus:extensible-16bit-2ch-mask3.wav": 1,
+  "corpus:extensible-16bit-2ch-mask3f.wav": 1,
+  "corpus:extensible-16bit-2ch-mask4.wav": 1,
+  "corpus:extensible-16bit-2ch-mask80000000.wav": 1,
+  "corpus:extensible-16bit-2ch-maskffffffff.wav": 1,
+  "corpus:extensible-16bit-zeros.wav": 1,
+  "corpus:extensible-24bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-24bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-24bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-24bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-24bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-24bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-24bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-24bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-24bit-rate11025.wav": 1,
+  "corpus:extensible-24bit-rate16000.wav": 1,
+  "corpus:extensible-24bit-rate22050.wav": 1,
+  "corpus:extensible-24bit-rate44100.wav": 1,
+  "corpus:extensible-24bit-rate48000.wav": 1,
+  "corpus:extensible-24bit-rate8000.wav": 1,
+  "corpus:extensible-24bit-zeros.wav": 1,
+  "corpus:extensible-32bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-32bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-32bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-32bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-32bit-1ch-mask-ffffffff.wav": 1,
+  "corpus:extensible-32bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-32bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-32bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-32bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-32bit-zeros.wav": 1,
+  "corpus:extensible-8bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-8bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-8bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-8bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-8bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-8bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-8bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-8bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-8bit-2ch-mask0.wav": 1,
+  "corpus:extensible-8bit-zeros.wav": 1,
+  "corpus:outside-12bit-pcm.wav": 1,
+  "corpus:outside-20bit-in-24bit-valid20.wav": 1,
+  "corpus:outside-24bit-in-32bit-valid24.wav": 1,
+  "corpus:outside-3ch-24bit.wav": 1,
+  "corpus:outside-data-size-beyond-file.wav": 1,
+  "corpus:outside-float32-extensible.wav": 1,
+  "corpus:outside-float32.wav": 1,
+  "corpus:outside-float64.wav": 1,
+  "corpus:outside-junk-after-data.wav": 1,
+  "corpus:outside-list-chunk-before-data.wav": 1,
+  "corpus:outside-odd-data-8bit.wav": 1,
+  "corpus:outside-pcm-fmt18-cbsize0.wav": 1,
+  "corpus:outside-riff-size-zero.wav": 1,
+  "corpus:pcm-16bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-16bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-16bit-rate44100.wav": 1,
+  "corpus:pcm-16bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-16bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-16bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-16bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-16bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-16bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-16bit-rate11025.wav": 1,
+  "corpus:pcm-16bit-rate16000.wav": 1,
+  "corpus:pcm-16bit-rate22050.wav": 1,
+  "corpus:pcm-16bit-rate48000.wav": 1,
+  "corpus:pcm-16bit-rate8000.wav": 1,
+  "corpus:pcm-16bit-zeros.wav": 1,
+  "corpus:pcm-24bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-24bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-24bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-24bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-24bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-24bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-24bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-24bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-24bit-zeros.wav": 1,
+  "corpus:pcm-32bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-32bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-32bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-32bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-32bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-32bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-32bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-32bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-32bit-zeros.wav": 1,
+  "corpus:pcm-8bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-8bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-8bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-8bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-8bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-8bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-8bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-8bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-8bit-zeros.wav": 1
+ },
+ "inputs_per_suite": {
+  "corpus:extensible-16bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-16bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-16bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-16bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-16bit-1ch-mask0.wav": 1,
+  "corpus:extensible-16bit-1ch-mask1.wav": 1,
+  "corpus:extensible-16bit-1ch-mask2.wav": 1,
+  "corpus:extensible-16bit-1ch-mask3.wav": 1,
+  "corpus:extensible-16bit-1ch-mask3f.wav": 1,
+  "corpus:extensible-16bit-1ch-mask4.wav": 1,
+  "corpus:extensible-16bit-1ch-mask80000000.wav": 1,
+  "corpus:extensible-16bit-1ch-maskffffffff.wav": 1,
+  "corpus:extensible-16bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-16bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-16bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-16bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-16bit-2ch-mask0.wav": 1,
+  "corpus:extensible-16bit-2ch-mask1.wav": 1,
+  "corpus:extensible-16bit-2ch-mask2.wav": 1,
+  "corpus:extensible-16bit-2ch-mask3.wav": 1,
+  "corpus:extensible-16bit-2ch-mask3f.wav": 1,
+  "corpus:extensible-16bit-2ch-mask4.wav": 1,
+  "corpus:extensible-16bit-2ch-mask80000000.wav": 1,
+  "corpus:extensible-16bit-2ch-maskffffffff.wav": 1,
+  "corpus:extensible-16bit-zeros.wav": 1,
+  "corpus:extensible-24bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-24bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-24bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-24bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-24bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-24bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-24bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-24bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-24bit-rate11025.wav": 1,
+  "corpus:extensible-24bit-rate16000.wav": 1,
+  "corpus:extensible-24bit-rate22050.wav": 1,
+  "corpus:extensible-24bit-rate44100.wav": 1,
+  "corpus:extensible-24bit-rate48000.wav": 1,
+  "corpus:extensible-24bit-rate8000.wav": 1,
+  "corpus:extensible-24bit-zeros.wav": 1,
+  "corpus:extensible-32bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-32bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-32bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-32bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-32bit-1ch-mask-ffffffff.wav": 1,
+  "corpus:extensible-32bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-32bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-32bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-32bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-32bit-zeros.wav": 1,
+  "corpus:extensible-8bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-8bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-8bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-8bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-8bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:extensible-8bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:extensible-8bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:extensible-8bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:extensible-8bit-2ch-mask0.wav": 1,
+  "corpus:extensible-8bit-zeros.wav": 1,
+  "corpus:outside-12bit-pcm.wav": 1,
+  "corpus:outside-20bit-in-24bit-valid20.wav": 1,
+  "corpus:outside-24bit-in-32bit-valid24.wav": 1,
+  "corpus:outside-3ch-24bit.wav": 1,
+  "corpus:outside-data-size-beyond-file.wav": 1,
+  "corpus:outside-float32-extensible.wav": 1,
+  "corpus:outside-float32.wav": 1,
+  "corpus:outside-float64.wav": 1,
+  "corpus:outside-junk-after-data.wav": 1,
+  "corpus:outside-list-chunk-before-data.wav": 1,
+  "corpus:outside-odd-data-8bit.wav": 1,
+  "corpus:outside-pcm-fmt18-cbsize0.wav": 1,
+  "corpus:outside-riff-size-zero.wav": 1,
+  "corpus:pcm-16bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-16bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-16bit-rate44100.wav": 1,
+  "corpus:pcm-16bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-16bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-16bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-16bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-16bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-16bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-16bit-rate11025.wav": 1,
+  "corpus:pcm-16bit-rate16000.wav": 1,
+  "corpus:pcm-16bit-rate22050.wav": 1,
+  "corpus:pcm-16bit-rate48000.wav": 1,
+  "corpus:pcm-16bit-rate8000.wav": 1,
+  "corpus:pcm-16bit-zeros.wav": 1,
+  "corpus:pcm-24bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-24bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-24bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-24bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-24bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-24bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-24bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-24bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-24bit-zeros.wav": 1,
+  "corpus:pcm-32bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-32bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-32bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-32bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-32bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-32bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-32bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-32bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-32bit-zeros.wav": 1,
+  "corpus:pcm-8bit-1ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-8bit-1ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-8bit-1ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-8bit-1ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-8bit-2ch-1blocks-extremes.wav": 1,
+  "corpus:pcm-8bit-2ch-1blocks-ramp.wav": 1,
+  "corpus:pcm-8bit-2ch-4blocks-extremes.wav": 1,
+  "corpus:pcm-8bit-2ch-4blocks-ramp.wav": 1,
+  "corpus:pcm-8bit-zeros.wav": 1
+ },
+ "disagreeing_per_arm": {
+  "corpus:outside-20bit-in-24bit-valid20.wav": 1,
+  "corpus:outside-float32.wav": 1,
+  "corpus:outside-odd-data-8bit.wav": 1,
+  "corpus:extensible-16bit-1ch-mask80000000.wav": 1,
+  "corpus:outside-float32-extensible.wav": 1,
+  "corpus:outside-data-size-beyond-file.wav": 1,
+  "corpus:extensible-16bit-2ch-mask80000000.wav": 1,
+  "corpus:outside-12bit-pcm.wav": 1,
+  "corpus:outside-float64.wav": 1,
+  "corpus:outside-24bit-in-32bit-valid24.wav": 1,
+  "corpus:outside-riff-size-zero.wav": 1
+ },
+ "islands": {
+  "None": {
+   "inputs": 13,
+   "disagreeing": 9
+  },
+  "extensible/16bit": {
+   "inputs": 25,
+   "disagreeing": 2
+  },
+  "extensible/24bit": {
+   "inputs": 15,
+   "disagreeing": 0
+  },
+  "extensible/32bit": {
+   "inputs": 10,
+   "disagreeing": 0
+  },
+  "extensible/8bit": {
+   "inputs": 10,
+   "disagreeing": 0
+  },
+  "pcm/16bit": {
+   "inputs": 14,
+   "disagreeing": 0
+  },
+  "pcm/24bit": {
+   "inputs": 9,
+   "disagreeing": 0
+  },
+  "pcm/32bit": {
+   "inputs": 9,
+   "disagreeing": 0
+  },
+  "pcm/8bit": {
+   "inputs": 9,
+   "disagreeing": 0
+  }
+ }
+}

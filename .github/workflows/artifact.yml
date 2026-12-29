@@ -1,0 +1,28 @@
+# The artifact on x86-64, as a reviewer runs it: build the image, check its components and run the
+# smoke test. Started by hand, and for each release tag.
+name: artifact
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - name: Free disk space for the image
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+      - uses: actions/checkout@v4
+      - name: Build the image
+        run: docker build -f evaluation/Dockerfile -t tablao .
+      - name: Check its components
+        run: docker run --rm tablao check
+      - name: Run the smoke test
+        run: docker run --rm -v "$PWD/evaluation/results:/tablao/evaluation/results" tablao smoke

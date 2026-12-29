@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+TGA as specs/tga_large.fan describes it, as a Peach 3 pit, as wave.xml ports WAVE.
+
+Image type, colour-map entry size, pixel depth and image descriptor (alpha bits and origin) are
+hinted fields; width and height are free numbers; the image ID is a free blob of bytes, which
+the ID length counts (a relation). The colour-map type and length, which the image type
+decides, the colour map (256 entries at the entry size) and the pixels (all zero, raw or one
+repeated run per scanline) are fixups. The defaults are the first of the specification's
+alternatives that make a valid image: a 1 x 1 colour-mapped image (type 1) with 16-bit map
+entries, an 8-bit index, bottom-left origin and no image ID.
+
+Left out: the free pixel values and run structure, which the fixup fixes; none decides a class.
+-->
+<Peach xmlns="http://peachfuzzer.com/2012/Peach">
+  <Import import="fixups"/>
+
+  <DataModel name="Tga">
+    <Number name="id_length" size="8" mutable="false">
+      <Relation type="size" of="image_id"/>
+    </Number>
+    <Number name="colourmap_type" size="8" mutable="false">
+      <Fixup class="ScriptFixup">
+        <Param name="class" value="fixups.TgaColourMapType"/>
+        <Param name="ref" value="Tga"/>
+      </Fixup>
+    </Number>
+    <!-- colour-mapped (1, 9), true-colour (2, 10), grayscale (3, 11), raw or run-length -->
+    <Number name="image_type" size="8" value="1">
+      <Hint name="ValidValues" value="1;9;2;10;3;11"/>
+    </Number>
+    <Number name="cmap_first" size="16" endian="little" value="0" mutable="false"/>
+    <Number name="cmap_length" size="16" endian="little" mutable="false">
+      <Fixup class="ScriptFixup">
+        <Param name="class" value="fixups.TgaColourMapLength"/>
+        <Param name="ref" value="Tga"/>
+      </Fixup>
+    </Number>
+    <Number name="cmap_entry_size" size="8" value="16">
+      <Hint name="ValidValues" value="0;16;24"/>
+    </Number>
+    <Number name="x_origin" size="16" endian="little" value="0" mutable="false"/>
+    <Number name="y_origin" size="16" endian="little" value="0" mutable="false"/>
+    <Number name="width" size="16" endian="little" value="1"/>
+    <Number name="height" size="16" endian="little" value="1"/>
+    <Number name="pixel_depth" size="8" value="8">
+      <Hint name="ValidValues" value="8;16;24;32"/>
+    </Number>
+    <!-- alpha-channel depth (0 or 8) and origin (bit 5: 0 bottom-left, 1 top-left) -->
+    <Number name="descriptor" size="8" value="0">
+      <Hint name="ValidValues" value="0;32;8;40"/>
+    </Number>
+    <Blob name="image_id" value=""/>
+    <Blob name="colour_map" mutable="false">
+      <Fixup class="ScriptFixup">
+        <Param name="class" value="fixups.TgaColourMap"/>
+        <Param name="ref" value="Tga"/>
+      </Fixup>
+    </Blob>
+    <Blob name="pixels" mutable="false">
+      <Fixup class="ScriptFixup">
+        <Param name="class" value="fixups.TgaPixels"/>
+        <Param name="ref" value="Tga"/>
+      </Fixup>
+    </Blob>
+  </DataModel>
+
+  <StateModel name="Write" initialState="Write">
+    <State name="Write">
+      <Action type="output">
+        <DataModel ref="Tga"/>
+      </Action>
+    </State>
+  </StateModel>
+
+  <Test name="Default">
+    <StateModel ref="Write"/>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.tga"/>
+    </Publisher>
+  </Test>
+
+  <!-- Peach restricted to the choices the specification leaves free: without the mutators
+       that remove, duplicate or swap elements, which break the structure the specification
+       fixes (optional parts still come and go through the array mutators). -->
+  <Test name="Free">
+    <StateModel ref="Write"/>
+    <Mutators mode="exclude">
+      <Mutator class="DataElementRemoveMutator"/>
+      <Mutator class="DataElementDuplicateMutator"/>
+      <Mutator class="DataElementSwapNearNodesMutator"/>
+    </Mutators>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.tga"/>
+    </Publisher>
+  </Test>
+</Peach>

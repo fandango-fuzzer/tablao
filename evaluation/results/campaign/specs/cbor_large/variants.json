@@ -1,0 +1,112 @@
+{
+ "subject": "cbor_large",
+ "split_symbols": [
+  "<presence0>",
+  "<item1>",
+  "<bytes>",
+  "<text>",
+  "<map1>",
+  "<array1>",
+  "<tag1>",
+  "<th_any>"
+ ],
+ "fields": [
+  [
+   "<item1>",
+   false
+  ],
+  [
+   "<bytes>",
+   false
+  ],
+  [
+   "<text>",
+   false
+  ],
+  [
+   "<map1>",
+   false
+  ],
+  [
+   "<array1>",
+   false
+  ],
+  [
+   "<tag1>",
+   false
+  ],
+  [
+   "<th_any>",
+   true
+  ]
+ ],
+ "k": 32,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "variants": {
+  "original": {
+   "kind": "original",
+   "sha256": "360ca88887846ec846f5a949372d6cf19393919a945270a915867d8e0efd1f55"
+  },
+  "reorder": {
+   "kind": "rewrite",
+   "sha256": "16efc095c2128c1a3c1d29ca6515fd91430d8aad7cd5971f6c17ac419427b813"
+  },
+  "membership": {
+   "kind": "rewrite",
+   "skipped": "no change"
+  },
+  "disjunction": {
+   "kind": "rewrite",
+   "skipped": "no change"
+  },
+  "inline": {
+   "kind": "rewrite",
+   "sha256": "04692807195efdc7cc9130e07113acc53ad703d983b21c744fb49898b3a0d1a6"
+  },
+  "combined": {
+   "kind": "rewrite",
+   "sha256": "0dbba0f5814e61d1710b18705b74823bf3533f1018020eeb828b50966a1ca3e5"
+  }
+ },
+ "not_widened": [
+  "<presence0>",
+  "<item1>",
+  "<bytes>",
+  "<text>",
+  "<map1>",
+  "<array1>",
+  "<tag1>",
+  "<th_any>"
+ ]
+}

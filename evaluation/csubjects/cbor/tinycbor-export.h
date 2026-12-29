@@ -1,0 +1,7 @@
+#ifndef TINYCBOR_EXPORT_H
+#define TINYCBOR_EXPORT_H
+#define CBOR_API
+#define CBOR_PRIVATE_API
+#define TINYCBOR_EXPORT
+#define TINYCBOR_NO_EXPORT
+#endif

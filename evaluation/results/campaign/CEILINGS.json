@@ -1,0 +1,10 @@
+{
+  "bmp_large": 506.7,
+  "cbor_large": 120.0,
+  "json_large": 120.0,
+  "png_large": 182.6,
+  "tar_large": 303.4,
+  "tga_large": 600.0,
+  "wave_large": 145.1,
+  "xml_large": 120.0
+}

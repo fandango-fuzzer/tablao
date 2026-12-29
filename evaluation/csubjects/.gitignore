@@ -1,0 +1,13 @@
+# Build + run artifacts for the C subjects (the parser SOURCE is vendored; these are generated).
+*.profraw
+*.profdata
+_suite/
+_t/
+*_harness
+*.dSYM/
+# downloaded archives — EXCEPT the libarchive source tarball, vendored so tar rebuilds OFFLINE
+*.tar.gz
+!tar/libarchive.tar.gz
+# build trees, regenerated from the tarballs by scripts/build_parsers.sh
+tar/libarchive-*/
+*_asan

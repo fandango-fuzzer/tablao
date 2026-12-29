@@ -1,0 +1,106 @@
+{
+ "subject": "xml_large",
+ "split_symbols": [
+  "<start>",
+  "<presence0>",
+  "<root>",
+  "<root16le>",
+  "<root16be>",
+  "<dtdpart>",
+  "<decl>"
+ ],
+ "fields": [
+  [
+   "<start>",
+   false
+  ],
+  [
+   "<root>",
+   false
+  ],
+  [
+   "<root16le>",
+   false
+  ],
+  [
+   "<root16be>",
+   false
+  ],
+  [
+   "<dtdpart>",
+   false
+  ],
+  [
+   "<decl>",
+   false
+  ]
+ ],
+ "k": 76,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "variants": {
+  "original": {
+   "kind": "original",
+   "sha256": "dd3ccb77bda8fca1f77a57ff7c15f872393d0af0541c23bc56316b2674464849"
+  },
+  "reorder": {
+   "kind": "rewrite",
+   "sha256": "faebc145149d8bed806ca355e866830e04240012a208225b86916a3dd3993a05"
+  },
+  "membership": {
+   "kind": "rewrite",
+   "skipped": "no change"
+  },
+  "disjunction": {
+   "kind": "rewrite",
+   "skipped": "no change"
+  },
+  "inline": {
+   "kind": "rewrite",
+   "skipped": "no change"
+  },
+  "combined": {
+   "kind": "rewrite",
+   "sha256": "faebc145149d8bed806ca355e866830e04240012a208225b86916a3dd3993a05"
+  }
+ },
+ "not_widened": [
+  "<start>",
+  "<presence0>",
+  "<root>",
+  "<root16le>",
+  "<root16be>",
+  "<dtdpart>",
+  "<decl>"
+ ]
+}

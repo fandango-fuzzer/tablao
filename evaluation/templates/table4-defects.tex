@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\rowcolors{2}{gray!15}{white}
+\caption{The \tn{rq4/catalog/bugs} bugs and \tn{rq4/catalog/vulnerabilities} vulnerabilities. Unique and missed count both defect types. Unique defects are exposed by no other row; for \tablao and \noturns, by none of the three rows below them.}
+\label{tab:reader-defects}
+\small
+\setlength{\aboverulesep}{1pt}\setlength{\belowrulesep}{1pt}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{>{\raggedright\arraybackslash}Xrrrr}
+\rowcolor{tableheader}
+\textbf{Generator} & \textbf{Bugs} & \textbf{Vulnerabilities} & \textbf{Unique} & \textbf{Missed}\\
+\hline
+\tablao & \textbf{\tn{rq4/catalog/tablao/bugs}} & \textbf{\tn{rq4/catalog/tablao/vulnerabilities}} & \textbf{\tn{rq4/catalog/tablao/unique}} & \textbf{\tn{rq4/catalog/tablao/missed}}\\
+\noturns & \tn{rq4/catalog/noturns/bugs} & \textbf{\tn{rq4/catalog/noturns/vulnerabilities}} & \tn{rq4/catalog/noturns/unique} & \tn{rq4/catalog/noturns/missed}\\
+\nopart & \tn{rq4/catalog/nopartition/bugs} & \tn{rq4/catalog/nopartition/vulnerabilities} & \tn{rq4/catalog/nopartition/unique} & \tn{rq4/catalog/nopartition/missed}\\
+\fandango & \tn{rq4/catalog/fandango/bugs} & \tn{rq4/catalog/fandango/vulnerabilities} & \tn{rq4/catalog/fandango/unique} & \tn{rq4/catalog/fandango/missed}\\
+\peach & \tn{rq4/catalog/peach/bugs} & \tn{rq4/catalog/peach/vulnerabilities} & \tn{rq4/catalog/peach/unique} & \tn{rq4/catalog/peach/missed}\\
+\end{tabularx}
+\end{table}

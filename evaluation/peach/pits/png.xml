@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+PNG as specs/png_large.fan describes it, as a Peach 3 pit, as wave.xml ports WAVE.
+
+The free choices that decide the class (colour type, bit depth, interlace method), the image's
+width and height, and the presence of a palette are mutable, with ValidValues hints for the
+alternatives; the palette starts absent, as the specification's first alternative for a
+greyscale image. The defaults are the specification's first alternatives: a 1 x 1 greyscale
+image of depth 1, progressive. Constants, lengths and CRCs are immutable (relations and
+Peach's Crc32Fixup); the palette's entries (one per index value) and the IDAT chunks (the
+zlib stream of the scanlines, as the specification's idat_chunks computes them) are fixups
+(fixups.py).
+
+Left out: the ancillary chunks (cHRM, gAMA, sRGB, sBIT, tRNS, bKGD, hIST, pHYs, oFFs, sPLT,
+tIME, eXIf, a private chunk, text chunks), which decide no class and which Peach could only add
+in ways the oracle checks; and the free filter types, pixel values, compression level and IDAT
+split, which the fixup fixes (filter type 0, samples 0, level 0, 256-byte chunks).
+-->
+<Peach xmlns="http://peachfuzzer.com/2012/Peach">
+  <Import import="fixups"/>
+
+  <DataModel name="Png">
+    <Blob name="signature" valueType="hex" value="89 50 4e 47 0d 0a 1a 0a" mutable="false"/>
+
+    <Block name="ihdr">
+      <Number name="ihdr_len" size="32" endian="big" mutable="false">
+        <Relation type="size" of="ihdr_data"/>
+      </Number>
+      <Block name="ihdr_body">
+        <String name="ihdr_type" value="IHDR" mutable="false"/>
+        <Block name="ihdr_data">
+          <Number name="width" size="32" endian="big" value="1"/>
+          <Number name="height" size="32" endian="big" value="1"/>
+          <Number name="bit_depth" size="8" value="1">
+            <Hint name="ValidValues" value="1;2;4;8;16"/>
+          </Number>
+          <Number name="colour_type" size="8" value="0">
+            <Hint name="ValidValues" value="0;2;3;4;6"/>
+          </Number>
+          <Number name="compression" size="8" value="0" mutable="false"/>
+          <Number name="filter_method" size="8" value="0" mutable="false"/>
+          <Number name="interlace" size="8" value="0">
+            <Hint name="ValidValues" value="0;1"/>
+          </Number>
+        </Block>
+      </Block>
+      <Number name="ihdr_crc" size="32" endian="big" mutable="false">
+        <Fixup class="Crc32Fixup">
+          <Param name="ref" value="ihdr_body"/>
+        </Fixup>
+      </Number>
+    </Block>
+
+    <Block name="plte" minOccurs="0" maxOccurs="1">
+      <Number name="plte_len" size="32" endian="big" mutable="false">
+        <Relation type="size" of="plte_data"/>
+      </Number>
+      <Block name="plte_body">
+        <String name="plte_type" value="PLTE" mutable="false"/>
+        <Blob name="plte_data" mutable="false">
+          <Fixup class="ScriptFixup">
+            <Param name="class" value="fixups.PngPalette"/>
+            <Param name="ref" value="Png"/>
+          </Fixup>
+        </Blob>
+      </Block>
+      <Number name="plte_crc" size="32" endian="big" mutable="false">
+        <Fixup class="Crc32Fixup">
+          <Param name="ref" value="plte_body"/>
+        </Fixup>
+      </Number>
+    </Block>
+
+    <Blob name="idat_chunks" mutable="false">
+      <Fixup class="ScriptFixup">
+        <Param name="class" value="fixups.PngImageData"/>
+        <Param name="ref" value="Png"/>
+      </Fixup>
+    </Blob>
+
+    <Blob name="iend" valueType="hex" value="00 00 00 00 49 45 4e 44 ae 42 60 82" mutable="false"/>
+  </DataModel>
+
+  <StateModel name="Write" initialState="Write">
+    <State name="Write">
+      <Action type="output">
+        <DataModel ref="Png"/>
+      </Action>
+    </State>
+  </StateModel>
+
+  <Test name="Default">
+    <StateModel ref="Write"/>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.png"/>
+    </Publisher>
+  </Test>
+
+  <!-- Peach restricted to the choices the specification leaves free: without the mutators
+       that remove, duplicate or swap elements, which break the structure the specification
+       fixes (optional parts still come and go through the array mutators). -->
+  <Test name="Free">
+    <StateModel ref="Write"/>
+    <Mutators mode="exclude">
+      <Mutator class="DataElementRemoveMutator"/>
+      <Mutator class="DataElementDuplicateMutator"/>
+      <Mutator class="DataElementSwapNearNodesMutator"/>
+    </Mutators>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.png"/>
+    </Publisher>
+  </Test>
+</Peach>

@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\rowcolors{2}{gray!15}{white}
+\caption{Labeled equivalence classes reached by $k$ valid inputs (medians over 30 runs). Bottom rows give the share of all observed classes reached by $k$ inputs and by time $T$.}
+\label{tab:ablation}
+\small
+\setlength{\tabcolsep}{3pt}\setlength{\aboverulesep}{1pt}\setlength{\belowrulesep}{1pt}
+\begin{tabularx}{\columnwidth}{lrr>{\raggedleft\arraybackslash}X}
+\rowcolor{tableheader} \textbf{Format} & \nopart & \noturns & \tablao\\
+\hline
+PNG & \tn{rq3/classes@k/png_large/tablao-nopartition} & \tn{rq3/classes@k/png_large/tablao-noturns} & \tn{rq3/classes@k/png_large/tablao}\\
+BMP & \tn{rq3/classes@k/bmp_large/tablao-nopartition} & \tn{rq3/classes@k/bmp_large/tablao-noturns} & \tn{rq3/classes@k/bmp_large/tablao}\\
+TGA & \tn{rq3/classes@k/tga_large/tablao-nopartition} & \tn{rq3/classes@k/tga_large/tablao-noturns} & \tn{rq3/classes@k/tga_large/tablao}\\
+\addlinespace[2pt]
+WAVE & \tn{rq3/classes@k/wave_large/tablao-nopartition} & \tn{rq3/classes@k/wave_large/tablao-noturns} & \tn{rq3/classes@k/wave_large/tablao}\\
+TAR & \tn{rq3/classes@k/tar_large/tablao-nopartition} & \tn{rq3/classes@k/tar_large/tablao-noturns} & \tn{rq3/classes@k/tar_large/tablao}\\
+\addlinespace[2pt]
+CBOR & \tn{rq3/classes@k/cbor_large/tablao-nopartition} & \tn{rq3/classes@k/cbor_large/tablao-noturns} & \tn{rq3/classes@k/cbor_large/tablao}\\
+JSON & \tn{rq3/classes@k/json_large/tablao-nopartition} & \tn{rq3/classes@k/json_large/tablao-noturns} & \tn{rq3/classes@k/json_large/tablao}\\
+XML & \tn{rq3/classes@k/xml_large/tablao-nopartition} & \tn{rq3/classes@k/xml_large/tablao-noturns} & \tn{rq3/classes@k/xml_large/tablao}\\
+\hline
+\textbf{At $k$} & \tn{rq3/classes@k/tablao-nopartition/share_pct}\% & \tn{rq3/classes@k/tablao-noturns/share_pct}\% & \tn{rq3/classes@k/tablao/share_pct}\%\\
+\textbf{At $T$} & \tn{rq3/classes@T/tablao-nopartition/share_pct}\% & \tn{rq3/classes@T/tablao-noturns/share_pct}\% & \tn{rq3/classes@T/tablao/share_pct}\%\\
+\end{tabularx}
+\end{table}

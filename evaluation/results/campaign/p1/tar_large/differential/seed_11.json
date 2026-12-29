@@ -1,0 +1,240 @@
+{
+ "format": "tar_large",
+ "seed": 11,
+ "implementations": [
+  "libarchive",
+  "microtar",
+  "python-tarfile",
+  "go-archive/tar",
+  "rust-tar",
+  "gnu-tar",
+  "7-zip",
+  "unar"
+ ],
+ "arms": {
+  "tablao": [
+   "7-zip: entries.sha256; gnu-tar: entries.sha256",
+   "gnu-tar: reject; microtar: entries.length",
+   "gnu-tar: reject; microtar: entries.length; unar: entries.link",
+   "gnu-tar: reject; microtar: entries.length; unar: entries.name",
+   "microtar: entries.length",
+   "microtar: entries.length; unar: entries.kind",
+   "microtar: entries.length; unar: entries.link",
+   "microtar: entries.length; unar: entries.name",
+   "microtar: entries.name",
+   "unar: entries.kind"
+  ],
+  "tablao-noturns": [
+   "7-zip: reject; gnu-tar: reject; microtar: entries.length; unar: entries.name",
+   "7-zip: reject; microtar: entries.length; unar: reject",
+   "gnu-tar: reject; microtar: entries.length",
+   "gnu-tar: reject; microtar: entries.length; rust-tar: entries.name; unar: entries.name",
+   "gnu-tar: reject; microtar: entries.length; unar: entries.link",
+   "gnu-tar: reject; microtar: entries.length; unar: entries.name",
+   "microtar: entries.length",
+   "microtar: entries.length; unar: entries.kind",
+   "microtar: entries.length; unar: entries.link",
+   "microtar: entries.length; unar: entries.name",
+   "microtar: entries.name",
+   "unar: entries.kind"
+  ],
+  "tablao-nopartition": [
+   "7-zip: entries.sha256; gnu-tar: entries.kind; microtar: entries.name",
+   "7-zip: reject; gnu-tar: reject; microtar: entries.length; unar: reject",
+   "gnu-tar: reject; microtar: entries.length",
+   "gnu-tar: reject; microtar: entries.length; unar: entries.link",
+   "gnu-tar: reject; microtar: entries.length; unar: entries.name",
+   "microtar: entries.length",
+   "microtar: entries.length; rust-tar: entries.name; unar: entries.name",
+   "microtar: entries.length; unar: entries.kind",
+   "microtar: entries.length; unar: entries.link",
+   "microtar: entries.length; unar: entries.name",
+   "microtar: entries.name",
+   "unar: entries.kind"
+  ],
+  "fandango": [
+   "7-zip: entries.sha256; gnu-tar: entries.sha256",
+   "microtar: entries.length",
+   "microtar: entries.length; unar: entries.kind",
+   "microtar: entries.name",
+   "unar: entries.kind"
+  ]
+ },
+ "within": {
+  "tablao": {
+   "30": [
+    "gnu-tar: reject; microtar: entries.length",
+    "microtar: entries.length",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.length; unar: entries.link",
+    "microtar: entries.length; unar: entries.name",
+    "microtar: entries.name",
+    "unar: entries.kind"
+   ],
+   "120": [
+    "7-zip: entries.sha256; gnu-tar: entries.sha256",
+    "gnu-tar: reject; microtar: entries.length",
+    "gnu-tar: reject; microtar: entries.length; unar: entries.link",
+    "gnu-tar: reject; microtar: entries.length; unar: entries.name",
+    "microtar: entries.length",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.length; unar: entries.link",
+    "microtar: entries.length; unar: entries.name",
+    "microtar: entries.name",
+    "unar: entries.kind"
+   ],
+   "300": [
+    "7-zip: entries.sha256; gnu-tar: entries.sha256",
+    "gnu-tar: reject; microtar: entries.length",
+    "gnu-tar: reject; microtar: entries.length; unar: entries.link",
+    "gnu-tar: reject; microtar: entries.length; unar: entries.name",
+    "microtar: entries.length",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.length; unar: entries.link",
+    "microtar: entries.length; unar: entries.name",
+    "microtar: entries.name",
+    "unar: entries.kind"
+   ]
+  },
+  "tablao-noturns": {
+   "30": [
+    "gnu-tar: reject; microtar: entries.length; unar: entries.link",
+    "microtar: entries.length",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.length; unar: entries.link",
+    "microtar: entries.name",
+    "unar: entries.kind"
+   ],
+   "120": [
+    "7-zip: reject; gnu-tar: reject; microtar: entries.length; unar: entries.name",
+    "gnu-tar: reject; microtar: entries.length",
+    "gnu-tar: reject; microtar: entries.length; unar: entries.link",
+    "microtar: entries.length",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.length; unar: entries.link",
+    "microtar: entries.length; unar: entries.name",
+    "microtar: entries.name",
+    "unar: entries.kind"
+   ],
+   "300": [
+    "7-zip: reject; gnu-tar: reject; microtar: entries.length; unar: entries.name",
+    "7-zip: reject; microtar: entries.length; unar: reject",
+    "gnu-tar: reject; microtar: entries.length",
+    "gnu-tar: reject; microtar: entries.length; rust-tar: entries.name; unar: entries.name",
+    "gnu-tar: reject; microtar: entries.length; unar: entries.link",
+    "gnu-tar: reject; microtar: entries.length; unar: entries.name",
+    "microtar: entries.length",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.length; unar: entries.link",
+    "microtar: entries.length; unar: entries.name",
+    "microtar: entries.name",
+    "unar: entries.kind"
+   ]
+  },
+  "tablao-nopartition": {
+   "30": [
+    "gnu-tar: reject; microtar: entries.length",
+    "microtar: entries.length",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.name"
+   ],
+   "120": [
+    "7-zip: reject; gnu-tar: reject; microtar: entries.length; unar: reject",
+    "gnu-tar: reject; microtar: entries.length",
+    "gnu-tar: reject; microtar: entries.length; unar: entries.link",
+    "gnu-tar: reject; microtar: entries.length; unar: entries.name",
+    "microtar: entries.length",
+    "microtar: entries.length; rust-tar: entries.name; unar: entries.name",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.length; unar: entries.link",
+    "microtar: entries.length; unar: entries.name",
+    "microtar: entries.name",
+    "unar: entries.kind"
+   ],
+   "300": [
+    "7-zip: entries.sha256; gnu-tar: entries.kind; microtar: entries.name",
+    "7-zip: reject; gnu-tar: reject; microtar: entries.length; unar: reject",
+    "gnu-tar: reject; microtar: entries.length",
+    "gnu-tar: reject; microtar: entries.length; unar: entries.link",
+    "gnu-tar: reject; microtar: entries.length; unar: entries.name",
+    "microtar: entries.length",
+    "microtar: entries.length; rust-tar: entries.name; unar: entries.name",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.length; unar: entries.link",
+    "microtar: entries.length; unar: entries.name",
+    "microtar: entries.name",
+    "unar: entries.kind"
+   ]
+  },
+  "fandango": {
+   "30": [
+    "microtar: entries.length",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.name",
+    "unar: entries.kind"
+   ],
+   "120": [
+    "microtar: entries.length",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.name",
+    "unar: entries.kind"
+   ],
+   "300": [
+    "7-zip: entries.sha256; gnu-tar: entries.sha256",
+    "microtar: entries.length",
+    "microtar: entries.length; unar: entries.kind",
+    "microtar: entries.name",
+    "unar: entries.kind"
+   ]
+  }
+ },
+ "first_exposure": {
+  "tablao": {
+   "microtar: entries.name": 2,
+   "microtar: entries.length; unar: entries.name": 4,
+   "microtar: entries.length": 7,
+   "microtar: entries.length; unar: entries.link": 8,
+   "microtar: entries.length; unar: entries.kind": 11,
+   "unar: entries.kind": 18,
+   "gnu-tar: reject; microtar: entries.length": 21,
+   "gnu-tar: reject; microtar: entries.length; unar: entries.link": 44,
+   "gnu-tar: reject; microtar: entries.length; unar: entries.name": 78,
+   "7-zip: entries.sha256; gnu-tar: entries.sha256": 95
+  },
+  "tablao-noturns": {
+   "microtar: entries.length; unar: entries.link": 1,
+   "microtar: entries.name": 3,
+   "microtar: entries.length": 8,
+   "unar: entries.kind": 10,
+   "microtar: entries.length; unar: entries.kind": 17,
+   "gnu-tar: reject; microtar: entries.length; unar: entries.link": 30,
+   "gnu-tar: reject; microtar: entries.length": 35,
+   "microtar: entries.length; unar: entries.name": 74,
+   "7-zip: reject; gnu-tar: reject; microtar: entries.length; unar: entries.name": 119,
+   "gnu-tar: reject; microtar: entries.length; unar: entries.name": 121,
+   "7-zip: reject; microtar: entries.length; unar: reject": 146,
+   "gnu-tar: reject; microtar: entries.length; rust-tar: entries.name; unar: entries.name": 285
+  },
+  "tablao-nopartition": {
+   "microtar: entries.name": 1,
+   "microtar: entries.length; unar: entries.kind": 2,
+   "microtar: entries.length": 7,
+   "gnu-tar: reject; microtar: entries.length": 12,
+   "unar: entries.kind": 36,
+   "microtar: entries.length; unar: entries.link": 39,
+   "microtar: entries.length; rust-tar: entries.name; unar: entries.name": 72,
+   "gnu-tar: reject; microtar: entries.length; unar: entries.name": 74,
+   "7-zip: reject; gnu-tar: reject; microtar: entries.length; unar: reject": 79,
+   "gnu-tar: reject; microtar: entries.length; unar: entries.link": 81,
+   "microtar: entries.length; unar: entries.name": 82,
+   "7-zip: entries.sha256; gnu-tar: entries.kind; microtar: entries.name": 133
+  },
+  "fandango": {
+   "microtar: entries.length": 1,
+   "microtar: entries.name": 3,
+   "microtar: entries.length; unar: entries.kind": 4,
+   "unar: entries.kind": 6,
+   "7-zip: entries.sha256; gnu-tar: entries.sha256": 151
+  }
+ }
+}

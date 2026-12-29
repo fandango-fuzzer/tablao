@@ -1,0 +1,775 @@
+{
+  "format": "json_large",
+  "harness_sha256": "362c41c6620ca08c0c1033425014b37341e5672661e9f69f9dc976dfa2d0dcb5",
+  "units": 30,
+  "failed_units": [],
+  "distinct_inputs": 30238,
+  "implementations": [
+    {
+      "name": "cjson",
+      "version": "1.7.18",
+      "language": "C (ASan+UBSan)",
+      "seconds": 29.2
+    },
+    {
+      "name": "yyjson",
+      "version": "0.13.0",
+      "language": "C (ASan+UBSan)",
+      "seconds": 29.8
+    },
+    {
+      "name": "json-c",
+      "version": "system package",
+      "language": "C",
+      "note": "library not instrumented; driver built with sanitizers",
+      "seconds": 30.3
+    },
+    {
+      "name": "simdjson",
+      "version": "system package",
+      "language": "C",
+      "note": "library not instrumented; driver built with sanitizers",
+      "seconds": 30.2
+    },
+    {
+      "name": "jansson",
+      "version": "2.15.1",
+      "language": "C (ASan+UBSan)",
+      "seconds": 30.5
+    },
+    {
+      "name": "nlohmann-json",
+      "version": "3.12.0",
+      "language": "C++ (ASan+UBSan)",
+      "seconds": 31.2
+    },
+    {
+      "name": "rapidjson",
+      "version": "commit 24b5e7a",
+      "language": "C++ (ASan+UBSan)",
+      "seconds": 31.2
+    },
+    {
+      "name": "python-json",
+      "version": "Python 3.14.7",
+      "language": "Python",
+      "seconds": 32.5
+    },
+    {
+      "name": "ujson",
+      "version": "6.0.0",
+      "language": "C (Python extension)",
+      "seconds": 32.4
+    },
+    {
+      "name": "go-encoding/json",
+      "version": "Go 1.27.1",
+      "language": "Go",
+      "seconds": 29.0
+    },
+    {
+      "name": "go-goccy/go-json",
+      "version": "0.11.2",
+      "language": "Go",
+      "seconds": 31.6
+    },
+    {
+      "name": "rust-serde_json",
+      "version": "1.0.154",
+      "language": "Rust",
+      "seconds": 31.7
+    },
+    {
+      "name": "rust-sonic-rs",
+      "version": "0.5.10",
+      "language": "Rust",
+      "seconds": 28.9
+    },
+    {
+      "name": "js-JSON.parse",
+      "version": "system package",
+      "language": "JavaScript",
+      "seconds": 33.9
+    }
+  ],
+  "missing": [],
+  "missing_allowed": false,
+  "agreeing_inputs": 27879,
+  "classes": [
+    {
+      "signature": "jansson: reject; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+      "inputs": 1379,
+      "dissent": [
+        [
+          "jansson",
+          "reject"
+        ],
+        [
+          "nlohmann-json",
+          "reject"
+        ],
+        [
+          "rapidjson",
+          "reject"
+        ],
+        [
+          "rust-sonic-rs",
+          "reject"
+        ],
+        [
+          "simdjson",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "object/3/escaped": 47,
+        "array/4/escaped": 185,
+        "array/3/escaped": 94,
+        "array/1/plain": 80,
+        "number/frac-exp": 341,
+        "array/2/escaped": 73,
+        "object/2/escaped": 152,
+        "object/1/escaped": 79,
+        "object/4/escaped": 50,
+        "number/exp": 163,
+        "array/2/plain": 35,
+        "array/3/plain": 20,
+        "object/3/plain": 4,
+        "object/1/plain": 3,
+        "array/1/escaped": 42,
+        "array/4/plain": 10,
+        "object/2/plain": 1
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 30,
+        "fandango": 23
+      },
+      "class_shares": {
+        "fandango": 0.7301111111111112,
+        "tablao": 0.72,
+        "tablao-nopartition": 0.6022222222222222,
+        "tablao-noturns": 0.3913333333333333
+      },
+      "example_hex": "2d3645343034"
+    },
+    {
+      "signature": "rapidjson: reject",
+      "inputs": 436,
+      "dissent": [
+        [
+          "rapidjson",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "object/2/escaped": 65,
+        "number/exp": 111,
+        "array/4/plain": 3,
+        "array/1/plain": 28,
+        "object/4/escaped": 24,
+        "array/4/escaped": 24,
+        "object/1/escaped": 26,
+        "array/1/escaped": 6,
+        "array/3/escaped": 81,
+        "object/3/escaped": 32,
+        "array/2/plain": 9,
+        "object/2/plain": 1,
+        "number/frac-exp": 2,
+        "array/2/escaped": 16,
+        "array/3/plain": 7,
+        "object/4/plain": 1
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 23,
+        "tablao-nopartition": 29,
+        "fandango": 17
+      },
+      "class_shares": {
+        "fandango": 0.6437777777777778,
+        "tablao": 0.6842222222222222,
+        "tablao-nopartition": 0.5564444444444444,
+        "tablao-noturns": 0.33766666666666667
+      },
+      "example_hex": "3045343135"
+    },
+    {
+      "signature": "json-c: object",
+      "inputs": 143,
+      "dissent": [
+        [
+          "json-c",
+          "object"
+        ]
+      ],
+      "classes": {
+        "object/1/escaped": 39,
+        "object/2/escaped": 56,
+        "object/4/escaped": 33,
+        "object/3/escaped": 15
+      },
+      "units_exposing": {
+        "tablao-noturns": 11,
+        "tablao-nopartition": 22,
+        "tablao": 26,
+        "fandango": 6
+      },
+      "class_shares": {
+        "fandango": 0.2411111111111111,
+        "tablao": 0.2477777777777778,
+        "tablao-nopartition": 0.16977777777777778,
+        "tablao-noturns": 0.08322222222222223
+      },
+      "example_hex": "7b226b577b5c725c75443942375c75644537375c6e223a0d307d20"
+    },
+    {
+      "signature": "json-c: array.string",
+      "inputs": 111,
+      "dissent": [
+        [
+          "json-c",
+          "array.string"
+        ]
+      ],
+      "classes": {
+        "array/1/escaped": 33,
+        "array/3/escaped": 35,
+        "array/2/escaped": 27,
+        "array/4/escaped": 9,
+        "object/3/escaped": 3,
+        "object/4/escaped": 1,
+        "object/2/escaped": 3
+      },
+      "units_exposing": {
+        "tablao": 19,
+        "tablao-nopartition": 14,
+        "tablao-noturns": 10,
+        "fandango": 8
+      },
+      "class_shares": {
+        "fandango": 0.3831111111111111,
+        "tablao": 0.4007777777777778,
+        "tablao-nopartition": 0.24977777777777777,
+        "tablao-noturns": 0.08555555555555555
+      },
+      "example_hex": "0a5b090a22c7b1e98a915c75446146365c7564434266f0a5aca42c220d5d"
+    },
+    {
+      "signature": "json-c: string",
+      "inputs": 90,
+      "dissent": [
+        [
+          "json-c",
+          "string"
+        ]
+      ],
+      "classes": {
+        "string/surrogate-pair": 90
+      },
+      "units_exposing": {
+        "tablao-nopartition": 20,
+        "tablao": 15,
+        "tablao-noturns": 21,
+        "fandango": 4
+      },
+      "class_shares": {
+        "fandango": 0.051222222222222225,
+        "tablao": 0.04055555555555555,
+        "tablao-nopartition": 0.09233333333333334,
+        "tablao-noturns": 0.11655555555555555
+      },
+      "example_hex": "20225c75446133375c754463433022090a"
+    },
+    {
+      "signature": "json-c: array.object",
+      "inputs": 63,
+      "dissent": [
+        [
+          "json-c",
+          "array.object"
+        ]
+      ],
+      "classes": {
+        "array/4/escaped": 20,
+        "array/3/escaped": 17,
+        "array/2/escaped": 22,
+        "object/3/escaped": 2,
+        "object/4/escaped": 2
+      },
+      "units_exposing": {
+        "tablao": 17,
+        "tablao-nopartition": 10,
+        "tablao-noturns": 2,
+        "fandango": 2
+      },
+      "class_shares": {
+        "fandango": 0.269,
+        "tablao": 0.22922222222222222,
+        "tablao-nopartition": 0.15688888888888888,
+        "tablao-noturns": 0.03822222222222222
+      },
+      "example_hex": "095b7b097d0d0a2c09097b225c75446237375c7564463233220d3a205b207b0a0d7d2c0a7b0d0a7d2c7b0d7d095d7d5d090a"
+    },
+    {
+      "signature": "json-c: object.string",
+      "inputs": 56,
+      "dissent": [
+        [
+          "json-c",
+          "object.string"
+        ]
+      ],
+      "classes": {
+        "array/3/escaped": 5,
+        "array/4/escaped": 6,
+        "object/2/escaped": 19,
+        "object/1/escaped": 9,
+        "array/2/escaped": 10,
+        "object/3/escaped": 4,
+        "object/4/escaped": 3
+      },
+      "units_exposing": {
+        "tablao": 12,
+        "tablao-nopartition": 11,
+        "tablao-noturns": 8,
+        "fandango": 4
+      },
+      "class_shares": {
+        "fandango": 0.4013333333333333,
+        "tablao": 0.4126666666666667,
+        "tablao-nopartition": 0.26755555555555555,
+        "tablao-noturns": 0.10755555555555556
+      },
+      "example_hex": "0d5b5b0d5d202c097b22f2bb90a8f48bbba9f3af8ba2ed948b5c6e22093a0a0d747275652c0d0d225c7564374533223a225c75346132655c75446246365c75444536415c7541633236220d7d5d20"
+    },
+    {
+      "signature": "json-c: object.object",
+      "inputs": 47,
+      "dissent": [
+        [
+          "json-c",
+          "object.object"
+        ]
+      ],
+      "classes": {
+        "array/3/escaped": 2,
+        "object/4/escaped": 10,
+        "object/2/escaped": 15,
+        "array/4/escaped": 3,
+        "object/3/escaped": 17
+      },
+      "units_exposing": {
+        "tablao": 12,
+        "tablao-nopartition": 13,
+        "tablao-noturns": 4,
+        "fandango": 1
+      },
+      "class_shares": {
+        "fandango": 0.31055555555555553,
+        "tablao": 0.33111111111111113,
+        "tablao-nopartition": 0.18555555555555556,
+        "tablao-noturns": 0.044444444444444446
+      },
+      "example_hex": "0a0a7b0d0a22223a7b200d225c2f7e5c5c5c75653565345c6e545c75444246365c7544464562220a093a5b0d5d7d0a097d"
+    },
+    {
+      "signature": "jansson: reject; json-c: array.object; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+      "inputs": 6,
+      "dissent": [
+        [
+          "jansson",
+          "reject"
+        ],
+        [
+          "json-c",
+          "array.object"
+        ],
+        [
+          "nlohmann-json",
+          "reject"
+        ],
+        [
+          "rapidjson",
+          "reject"
+        ],
+        [
+          "rust-sonic-rs",
+          "reject"
+        ],
+        [
+          "simdjson",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "object/3/escaped": 3,
+        "object/4/escaped": 1,
+        "array/2/escaped": 1,
+        "array/4/escaped": 1
+      },
+      "units_exposing": {
+        "tablao": 5,
+        "tablao-noturns": 1
+      },
+      "class_shares": {
+        "fandango": 0.20333333333333334,
+        "tablao": 0.15888888888888889,
+        "tablao-nopartition": 0.1218888888888889,
+        "tablao-noturns": 0.032
+      },
+      "example_hex": "0a0d7b0a223c7c5c7536643141223a2022ed9aa75c75643532385c74ed8e992a3a22092c22f285a7955c75386237326f223a5b7b7d092c7b0a225c75443545372b5c7542366346f0a7bf99e0aa915c5c223a302e3635353533653338320a0a2c0a092228f09db49a5c665c72f4838d9bed8da83958220a0d3a0a202d3337453034320a2c0a225c75444137365c754443374222203a0a2d302e363533337d5d7d2009"
+    },
+    {
+      "signature": "jansson: reject; json-c: object; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+      "inputs": 6,
+      "dissent": [
+        [
+          "jansson",
+          "reject"
+        ],
+        [
+          "json-c",
+          "object"
+        ],
+        [
+          "nlohmann-json",
+          "reject"
+        ],
+        [
+          "rapidjson",
+          "reject"
+        ],
+        [
+          "rust-sonic-rs",
+          "reject"
+        ],
+        [
+          "simdjson",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "object/3/escaped": 1,
+        "object/1/escaped": 3,
+        "object/2/escaped": 2
+      },
+      "units_exposing": {
+        "tablao": 2,
+        "tablao-noturns": 2,
+        "tablao-nopartition": 1
+      },
+      "class_shares": {
+        "fandango": 0.20255555555555554,
+        "tablao": 0.21555555555555556,
+        "tablao-nopartition": 0.14477777777777778,
+        "tablao-noturns": 0.07822222222222222
+      },
+      "example_hex": "7b225c75443845385c75646531325c75643639445c75646244445c75644443413a5c75643643635c75446137365c754465656121223a0d0a2d302e38453337347d"
+    },
+    {
+      "signature": "jansson: reject; json-c: array.string; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+      "inputs": 4,
+      "dissent": [
+        [
+          "jansson",
+          "reject"
+        ],
+        [
+          "json-c",
+          "array.string"
+        ],
+        [
+          "nlohmann-json",
+          "reject"
+        ],
+        [
+          "rapidjson",
+          "reject"
+        ],
+        [
+          "rust-sonic-rs",
+          "reject"
+        ],
+        [
+          "simdjson",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "array/1/escaped": 2,
+        "array/2/escaped": 1,
+        "array/3/escaped": 1
+      },
+      "units_exposing": {
+        "tablao-noturns": 2,
+        "fandango": 1,
+        "tablao": 1
+      },
+      "class_shares": {
+        "fandango": 0.13822222222222222,
+        "tablao": 0.14,
+        "tablao-nopartition": 0.09922222222222223,
+        "tablao-noturns": 0.04733333333333333
+      },
+      "example_hex": "0d0d5b090a323033342e3632652b363535202c090a225c664ff380a2a95c7536313435e0a898ed84835c75643933375c754464643022205d0a"
+    },
+    {
+      "signature": "jansson: reject; json-c: object.object; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+      "inputs": 4,
+      "dissent": [
+        [
+          "jansson",
+          "reject"
+        ],
+        [
+          "json-c",
+          "object.object"
+        ],
+        [
+          "nlohmann-json",
+          "reject"
+        ],
+        [
+          "rapidjson",
+          "reject"
+        ],
+        [
+          "rust-sonic-rs",
+          "reject"
+        ],
+        [
+          "simdjson",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "object/2/escaped": 3,
+        "object/3/escaped": 1
+      },
+      "units_exposing": {
+        "tablao": 3,
+        "tablao-nopartition": 1
+      },
+      "class_shares": {
+        "fandango": 0.15933333333333333,
+        "tablao": 0.15455555555555556,
+        "tablao-nopartition": 0.09922222222222223,
+        "tablao-noturns": 0.028666666666666667
+      },
+      "example_hex": "097b0922e0aab72209093a7b22f484b6a5e0bea1e0b48d2a49ed93bb5c75444142375c7564666635e0b5bf223a092d302e373330304536383809092c09092260f09f8a94ed8881215b2c22093a092d39393436343538373638322e313633333635652b337d09097d09"
+    },
+    {
+      "signature": "json-c: object.object; rapidjson: reject",
+      "inputs": 4,
+      "dissent": [
+        [
+          "json-c",
+          "object.object"
+        ],
+        [
+          "rapidjson",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "object/3/escaped": 4
+      },
+      "units_exposing": {
+        "tablao-nopartition": 1,
+        "fandango": 1
+      },
+      "class_shares": {
+        "fandango": 0.07022222222222223,
+        "tablao": 0.03211111111111111,
+        "tablao-nopartition": 0.03411111111111111,
+        "tablao-noturns": 0.008888888888888889
+      },
+      "example_hex": "7b227aed89a26e5c75633338385c7562634138ed92a55c7544313246220d3a0a097b227947295c75646237385c75644466465c75444246365c75646644465be0a8bc223a5b5d0a207d2c200a22f283afb65c62f19d90862140777862223a5b5d20092c225c75443836305c7544456444cba75d68220a0d3a5b200a30653338332c200d2d305d7d"
+    },
+    {
+      "signature": "json-c: object; rapidjson: reject",
+      "inputs": 3,
+      "dissent": [
+        [
+          "json-c",
+          "object"
+        ],
+        [
+          "rapidjson",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "object/2/escaped": 1,
+        "object/1/escaped": 1,
+        "object/4/escaped": 1
+      },
+      "units_exposing": {
+        "tablao-nopartition": 3
+      },
+      "class_shares": {
+        "fandango": 0.1708888888888889,
+        "tablao": 0.21566666666666667,
+        "tablao-nopartition": 0.13566666666666666,
+        "tablao-noturns": 0.07433333333333333
+      },
+      "example_hex": "0d207b22f484a2b8ebb5885c753965434622093a09092d30653833362c225c75443866375c75646634395c75644231385c75646463415c74645c75443764425c6e5c75426244375c2f220a0d3a5b5d0d0a7d09"
+    },
+    {
+      "signature": "jansson: reject; json-c: object.string; nlohmann-json: reject; rapidjson: reject; rust-sonic-rs: reject; simdjson: reject",
+      "inputs": 2,
+      "dissent": [
+        [
+          "jansson",
+          "reject"
+        ],
+        [
+          "json-c",
+          "object.string"
+        ],
+        [
+          "nlohmann-json",
+          "reject"
+        ],
+        [
+          "rapidjson",
+          "reject"
+        ],
+        [
+          "rust-sonic-rs",
+          "reject"
+        ],
+        [
+          "simdjson",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "object/4/escaped": 1,
+        "object/2/escaped": 1
+      },
+      "units_exposing": {
+        "tablao-noturns": 1,
+        "fandango": 1
+      },
+      "class_shares": {
+        "fandango": 0.12766666666666668,
+        "tablao": 0.15466666666666667,
+        "tablao-nopartition": 0.09011111111111111,
+        "tablao-noturns": 0.024777777777777777
+      },
+      "example_hex": "0d7b0d22e0bfa25c75646131635c756466653866223a5b205b7b7d0a2c090d7b0a0a22f1a3b0955c2f223a2d302e32373932453230347d0d205d0d2c095b7b09097d0d202c0d7b7d0a205d2c09205b7b20226c220a0d3a0d22e0baaa5c6e555c75444133365c7564466537f48882b629343f22202c09092259220d3a0a202d3009207d2c0d7b0d0922223a2d3835352e3638303037652b3836327d0a2c097b0d097d200a5d5d7d0909"
+    },
+    {
+      "signature": "json-c: object.string; rapidjson: reject",
+      "inputs": 2,
+      "dissent": [
+        [
+          "json-c",
+          "object.string"
+        ],
+        [
+          "rapidjson",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "array/4/escaped": 1,
+        "object/4/escaped": 1
+      },
+      "units_exposing": {
+        "tablao": 2
+      },
+      "class_shares": {
+        "fandango": 0.08555555555555555,
+        "tablao": 0.10622222222222222,
+        "tablao-nopartition": 0.051333333333333335,
+        "tablao-noturns": 0.009555555555555555
+      },
+      "example_hex": "205b6e756c6c202c7b0d0a22385c75643937455c75446646325c7544373643375c66223a7b09225c75643830395c75646641446d575c7564344331220d093a0a2066616c73652c225c75646134665c7564436443f0bdb0a9223a22ed819bed9db05c2f35666b22200a2c224bcda92220203a0d5b5d0a7d0d0d2c200d22755c75644137335c7544643643f48bbaa7220a203a0a0a225c75644242365c756464393662ed98845c72d4b1e0b2b6222c2022f487af84220d0a3a0d2d30452b3839327d0d2c2d382e323932363439452d3332370a0a2c0a7b200922f2be9a93f0b59180f1a39f8cec8d9b2209093a0d7b22ee9889f481818622203a0a383135383936397d2c223ef48dba93ed8c8a5c753834414422093a202d30652b3338370a207d09205d"
+    },
+    {
+      "signature": "cjson: object.object; jansson: reject; json-c: object.object",
+      "inputs": 1,
+      "dissent": [
+        [
+          "cjson",
+          "object.object"
+        ],
+        [
+          "jansson",
+          "reject"
+        ],
+        [
+          "json-c",
+          "object.object"
+        ]
+      ],
+      "classes": {
+        "object/4/escaped": 1
+      },
+      "units_exposing": {
+        "tablao": 1
+      },
+      "class_shares": {
+        "fandango": 0.03855555555555556,
+        "tablao": 0.03222222222222222,
+        "tablao-nopartition": 0.025,
+        "tablao-noturns": 0.005
+      },
+      "example_hex": "0a7b0922325f5bc7ab50223a202022f093bfae7040220a092c20226478223a0a0a7b225c74ccb55c75643844385c7564436364f0a4a7a95c7564376241c694223a225c7545313236222c0a225c6e686022090a3a747275650a202c22f1ac8fb1f486928e5c7530303030d8b9d2bdf288b7ac4322200d3a5b5b0d20302e3765330d202c2009305d202c09205b3332363435382e394538330a5d0a5d20097d7d"
+    },
+    {
+      "signature": "js-JSON.parse: object",
+      "inputs": 1,
+      "dissent": [
+        [
+          "js-JSON.parse",
+          "object"
+        ]
+      ],
+      "classes": {
+        "object/3/escaped": 1
+      },
+      "units_exposing": {
+        "fandango": 1
+      },
+      "class_shares": {
+        "fandango": 0.07022222222222223,
+        "tablao": 0.03211111111111111,
+        "tablao-nopartition": 0.03411111111111111,
+        "tablao-noturns": 0.008888888888888889
+      },
+      "example_hex": "7b0920222932cb8f22093a0a0d5b200a747275652c5b090d22e69d8ff286afa24f5c75443938455c75644346655f222c0909302c2d31373435363039333038332e393633313939452b32380a5d202c0a20747275650a5d200a2c225c622220093a2039353733373639337d0d09"
+    },
+    {
+      "signature": "json-c: array.object; rapidjson: reject",
+      "inputs": 1,
+      "dissent": [
+        [
+          "json-c",
+          "array.object"
+        ],
+        [
+          "rapidjson",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "array/4/escaped": 1
+      },
+      "units_exposing": {
+        "tablao-nopartition": 1
+      },
+      "class_shares": {
+        "fandango": 0.047,
+        "tablao": 0.074,
+        "tablao-nopartition": 0.026333333333333334,
+        "tablao-noturns": 0.004555555555555556
+      },
+      "example_hex": "095b5b7b22223a0920226c5c6ee0ba8a587822092c090a2251220d0d3a095b0d0d5d0a2c225c75444237375c754464654327425ef0b1b3b366dc8d223a7b227eed93bb76d589f098bf965c75443038385c7564356235223a30653638372c0a225c75443930655c75644539312ff096b3a4d18a5c725c225c75386661375c75643830355c7544636564220a093a200a22ed9eb55051ed8996227d7d202c200a6e756c6c5d0d5d0a"
+    }
+  ]
+}

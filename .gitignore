@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv
+.pytest_cache/
+
+# Builds: differential implementations, decoders (csubjects/ has its own)
+build/
+*.so
+*.profraw
+*.profdata
+
+# What the evaluation writes (evaluate.sh), but the paper's runs
+evaluation/results/*
+!evaluation/results/campaign/
+review-results/
+
+.DS_Store
+
+evaluation/results/campaign/analysis/paper/build-tex/

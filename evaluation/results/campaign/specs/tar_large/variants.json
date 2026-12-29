@@ -1,0 +1,110 @@
+{
+ "subject": "tar_large",
+ "split_symbols": [
+  "<start>",
+  "<pax_member>",
+  "<v7_member>",
+  "<ustar_member>",
+  "<gnu_member>",
+  "<gnu_id>",
+  "<keyword_value>"
+ ],
+ "fields": [
+  [
+   "<start>",
+   false
+  ],
+  [
+   "<pax_member>",
+   false
+  ],
+  [
+   "<v7_member>",
+   false
+  ],
+  [
+   "<ustar_member>",
+   false
+  ],
+  [
+   "<gnu_member>",
+   false
+  ],
+  [
+   "<gnu_id>",
+   false
+  ],
+  [
+   "<keyword_value>",
+   false
+  ]
+ ],
+ "k": 39,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "variants": {
+  "original": {
+   "kind": "original",
+   "sha256": "6b31f495b99e25a7d3063981f71f06fad0b233f2bd4ab63514c705f411bebffe"
+  },
+  "reorder": {
+   "kind": "rewrite",
+   "sha256": "0cb346d881924d67395ebb71c5bc8f33a4ab2127a3c3ef69b2d4299e8a613296"
+  },
+  "membership": {
+   "kind": "rewrite",
+   "skipped": "no change"
+  },
+  "disjunction": {
+   "kind": "rewrite",
+   "skipped": "no change"
+  },
+  "inline": {
+   "kind": "rewrite",
+   "skipped": "no change"
+  },
+  "combined": {
+   "kind": "rewrite",
+   "sha256": "0cb346d881924d67395ebb71c5bc8f33a4ab2127a3c3ef69b2d4299e8a613296"
+  }
+ },
+ "not_widened": [
+  "<start>",
+  "<pax_member>",
+  "<v7_member>",
+  "<ustar_member>",
+  "<gnu_member>",
+  "<gnu_id>",
+  "<keyword_value>"
+ ]
+}

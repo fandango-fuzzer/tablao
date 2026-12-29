@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+TAR as specs/tar_large.fan describes it, as a Peach 3 pit, as wave.xml ports WAVE.
+
+The archive's form is the member header's magic and version (v7: none; ustar: "ustar\0" "00";
+GNU: "ustar " " \0"), a hinted field, and the presence of a pax extended header ('x') before
+the member, an optional block. The member's kind is its typeflag, a hinted field. Its name form
+is long when the name comes from a long-name mechanism: a non-empty ustar prefix (a free
+field), a GNU long-name header ('L', an optional block) or a pax path record (the record's
+keyword is a hinted field, its value a free one). Name, link name and file data are free.
+Everything the form and those fields decide is a fixup: the octal fields with each form's
+terminators (mode 0644, IDs and mtime 0, the size of the data), the owner names and device
+numbers, the header checksums, the extension headers, the record length and the padding of
+fields and blocks. The defaults are the specification's first alternatives: a v7 archive whose
+one member is a regular file (typeflag '0') named "a" with no data, its pax record (when Peach
+adds the extended header) "mtime=0".
+
+Left out: archives of 2 to 4 members (the class is the first member's), the pax global header,
+the GNU long-link header, base-256 numbers, ACL and other pax records, the NUL typeflag of a
+regular file, and the free values of mode, IDs, mtime and owner names, which the fixups fix;
+none decides a class. A hard link (typeflag '1') is never first, so the typeflag's hint leaves
+it out.
+-->
+<Peach xmlns="http://peachfuzzer.com/2012/Peach">
+  <Import import="fixups"/>
+
+  <DataModel name="Tar">
+    <!-- GNU long name: an 'L' header whose data is the member's name -->
+    <Block name="long_name_header" minOccurs="0" maxOccurs="1">
+      <Blob name="ln_header" mutable="false">
+        <Fixup class="ScriptFixup">
+          <Param name="class" value="fixups.TarLongNameHeader"/>
+          <Param name="ref" value="Tar"/>
+        </Fixup>
+      </Blob>
+      <String name="long_name" value="a"/>
+      <Blob name="ln_pad" mutable="false">
+        <Fixup class="ScriptFixup">
+          <Param name="class" value="fixups.TarLongNamePad"/>
+          <Param name="ref" value="Tar"/>
+        </Fixup>
+      </Blob>
+    </Block>
+
+    <!-- pax extended header with one record -->
+    <Block name="pax_extension" minOccurs="0" maxOccurs="1">
+      <Blob name="pax_header" mutable="false">
+        <Fixup class="ScriptFixup">
+          <Param name="class" value="fixups.TarPaxHeader"/>
+          <Param name="ref" value="Tar"/>
+        </Fixup>
+      </Blob>
+      <Blob name="record_length" mutable="false">
+        <Fixup class="ScriptFixup">
+          <Param name="class" value="fixups.TarRecordLength"/>
+          <Param name="ref" value="Tar"/>
+        </Fixup>
+      </Blob>
+      <String name="record_space" value=" " mutable="false"/>
+      <String name="pax_keyword" value="mtime">
+        <Hint name="ValidValues" value="mtime;path;atime;uid;gid;uname;gname;comment"/>
+      </String>
+      <String name="record_equals" value="=" mutable="false"/>
+      <String name="pax_value" value="0"/>
+      <String name="record_end" value="&#10;" mutable="false"/>
+      <Blob name="pax_pad" mutable="false">
+        <Fixup class="ScriptFixup">
+          <Param name="class" value="fixups.TarPaxPad"/>
+          <Param name="ref" value="Tar"/>
+        </Fixup>
+      </Blob>
+    </Block>
+
+    <!-- the member's header: 512 bytes -->
+    <Block name="header">
+      <String name="name" value="a"/>
+      <Blob name="name_pad" mutable="false">
+        <Fixup class="ScriptFixup">
+          <Param name="class" value="fixups.TarNamePad"/>
+          <Param name="ref" value="Tar"/>
+        </Fixup>
+      </Blob>
+      <Blob name="numbers" mutable="false">
+        <Fixup class="ScriptFixup">
+          <Param name="class" value="fixups.TarNumbers"/>
+          <Param name="ref" value="Tar"/>
+        </Fixup>
+      </Blob>
+      <Blob name="checksum" mutable="false">
+        <Fixup class="ScriptFixup">
+          <Param name="class" value="fixups.TarChecksum"/>
+          <Param name="ref" value="Tar"/>
+        </Fixup>
+      </Blob>
+      <!-- regular file (0, 7), symbolic link, character and block device, directory, FIFO -->
+      <String name="typeflag" value="0">
+        <Hint name="ValidValues" value="0;7;2;3;4;5;6"/>
+      </String>
+      <String name="linkname" value=""/>
+      <Blob name="link_pad" mutable="false">
+        <Fixup class="ScriptFixup">
+          <Param name="class" value="fixups.TarLinkPad"/>
+          <Param name="ref" value="Tar"/>
+        </Fixup>
+      </Blob>
+      <!-- v7 (none), ustar, GNU -->
+      <Number name="magic" size="64" endian="big" value="0">
+        <Hint name="ValidValues" value="0;8463236086632558640;8463236086634651648"/>
+      </Number>
+      <Blob name="owner_devices" mutable="false">
+        <Fixup class="ScriptFixup">
+          <Param name="class" value="fixups.TarOwnerDevices"/>
+          <Param name="ref" value="Tar"/>
+        </Fixup>
+      </Blob>
+      <String name="prefix" value=""/>
+      <Blob name="prefix_pad" mutable="false">
+        <Fixup class="ScriptFixup">
+          <Param name="class" value="fixups.TarPrefixPad"/>
+          <Param name="ref" value="Tar"/>
+        </Fixup>
+      </Blob>
+      <Blob name="tail" valueType="hex" value="00 00 00 00 00 00 00 00 00 00 00 00" mutable="false"/>
+    </Block>
+
+    <Blob name="data" value=""/>
+    <Blob name="data_pad" mutable="false">
+      <Fixup class="ScriptFixup">
+        <Param name="class" value="fixups.TarDataPad"/>
+        <Param name="ref" value="Tar"/>
+      </Fixup>
+    </Blob>
+
+    <Blob name="end_blocks" mutable="false">
+      <Fixup class="ScriptFixup">
+        <Param name="class" value="fixups.TarEndBlocks"/>
+        <Param name="ref" value="Tar"/>
+      </Fixup>
+    </Blob>
+  </DataModel>
+
+  <StateModel name="Write" initialState="Write">
+    <State name="Write">
+      <Action type="output">
+        <DataModel ref="Tar"/>
+      </Action>
+    </State>
+  </StateModel>
+
+  <Test name="Default">
+    <StateModel ref="Write"/>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.tar"/>
+    </Publisher>
+  </Test>
+
+  <!-- Peach restricted to the choices the specification leaves free: without the mutators
+       that remove, duplicate or swap elements, which break the structure the specification
+       fixes (optional parts still come and go through the array mutators). -->
+  <Test name="Free">
+    <StateModel ref="Write"/>
+    <Mutators mode="exclude">
+      <Mutator class="DataElementRemoveMutator"/>
+      <Mutator class="DataElementDuplicateMutator"/>
+      <Mutator class="DataElementSwapNearNodesMutator"/>
+    </Mutators>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.tar"/>
+    </Publisher>
+  </Test>
+</Peach>

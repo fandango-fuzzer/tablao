@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+BMP as specs/bmp_large.fan describes it, as a Peach 3 pit, as wave.xml ports WAVE.
+
+The header version is the presence of the header extension (BITMAPINFOHEADER without it) and,
+with it, its colour space: LCS_CALIBRATED_RGB (0) makes a BITMAPV4HEADER, LCS_sRGB a
+BITMAPV5HEADER; the header size is a relation to the header, and the bytes the colour space
+decides (endpoints and gamma, or the version 5 fields) are a fixup. Bit count, compression,
+biClrUsed and the channel masks are hinted fields; the masks after a BITMAPINFOHEADER are an
+optional block; width and height are free numbers (a negative height stores the rows top-down).
+The file size, pixel offset and image size are relations; the colour table (one entry per
+index value, or two) and the pixel array (rows of index 0, or a run-length stream of one run
+per line) are fixups. The defaults are the specification's first alternatives: a 1 x 1
+BITMAPINFOHEADER image of 1 bit per pixel, uncompressed, bottom-up, biClrUsed 0.
+
+Left out: the free pixel values and run structure, which the fixup fixes; none decides a class.
+-->
+<Peach xmlns="http://peachfuzzer.com/2012/Peach">
+  <Import import="fixups"/>
+
+  <DataModel name="Bmp">
+    <Block name="file_header">
+      <String name="magic" value="BM" mutable="false"/>
+      <Number name="file_size" size="32" endian="little" mutable="false">
+        <Relation type="size" of="Bmp"/>
+      </Number>
+      <Number name="reserved" size="32" endian="little" value="0" mutable="false"/>
+      <Number name="pixel_offset" size="32" endian="little" mutable="false">
+        <Relation type="offset" of="pixel_array"/>
+      </Number>
+    </Block>
+
+    <Block name="info_header">
+      <Number name="header_size" size="32" endian="little" mutable="false">
+        <Relation type="size" of="info_header"/>
+      </Number>
+      <Number name="width" size="32" endian="little" signed="true" value="1"/>
+      <Number name="height" size="32" endian="little" signed="true" value="1"/>
+      <Number name="planes" size="16" endian="little" value="1" mutable="false"/>
+      <Number name="bit_count" size="16" endian="little" value="1">
+        <Hint name="ValidValues" value="1;4;8;16;24;32"/>
+      </Number>
+      <!-- BI_RGB, BI_RLE8, BI_RLE4, BI_BITFIELDS -->
+      <Number name="compression" size="32" endian="little" value="0">
+        <Hint name="ValidValues" value="0;1;2;3"/>
+      </Number>
+      <Number name="image_size" size="32" endian="little" mutable="false">
+        <Relation type="size" of="pixel_array"/>
+      </Number>
+      <Number name="x_pels_per_metre" size="32" endian="little" value="0"/>
+      <Number name="y_pels_per_metre" size="32" endian="little" value="0"/>
+      <Number name="colours_used" size="32" endian="little" value="0">
+        <Hint name="ValidValues" value="0;2;16;256"/>
+      </Number>
+      <Number name="colours_important" size="32" endian="little" value="0" mutable="false"/>
+
+      <!-- BITMAPV4HEADER and BITMAPV5HEADER: the channel masks and the colour space -->
+      <Block name="header_extension" minOccurs="0" maxOccurs="1">
+        <Number name="red_mask" size="32" endian="little" value="0">
+          <Hint name="ValidValues" value="0;63488;31744;16711680"/>
+        </Number>
+        <Number name="green_mask" size="32" endian="little" value="0">
+          <Hint name="ValidValues" value="0;2016;992;65280"/>
+        </Number>
+        <Number name="blue_mask" size="32" endian="little" value="0">
+          <Hint name="ValidValues" value="0;31;255"/>
+        </Number>
+        <Number name="alpha_mask" size="32" endian="little" value="0">
+          <Hint name="ValidValues" value="0;4278190080"/>
+        </Number>
+        <!-- LCS_CALIBRATED_RGB (version 4) or LCS_sRGB (version 5) -->
+        <Number name="cs_type" size="32" endian="little" value="0">
+          <Hint name="ValidValues" value="0;1934772034"/>
+        </Number>
+        <Blob name="colour_space" mutable="false">
+          <Fixup class="ScriptFixup">
+            <Param name="class" value="fixups.BmpColourSpace"/>
+            <Param name="ref" value="Bmp"/>
+          </Fixup>
+        </Blob>
+      </Block>
+    </Block>
+
+    <!-- BI_BITFIELDS after a BITMAPINFOHEADER: the three channel masks -->
+    <Block name="bitfields" minOccurs="0" maxOccurs="1">
+      <Number name="bf_red_mask" size="32" endian="little" value="63488">
+        <Hint name="ValidValues" value="63488;31744;16711680"/>
+      </Number>
+      <Number name="bf_green_mask" size="32" endian="little" value="2016">
+        <Hint name="ValidValues" value="2016;992;65280"/>
+      </Number>
+      <Number name="bf_blue_mask" size="32" endian="little" value="31">
+        <Hint name="ValidValues" value="31;255"/>
+      </Number>
+    </Block>
+
+    <Blob name="colour_table" mutable="false">
+      <Fixup class="ScriptFixup">
+        <Param name="class" value="fixups.BmpColourTable"/>
+        <Param name="ref" value="Bmp"/>
+      </Fixup>
+    </Blob>
+
+    <Blob name="pixel_array" mutable="false">
+      <Fixup class="ScriptFixup">
+        <Param name="class" value="fixups.BmpPixels"/>
+        <Param name="ref" value="Bmp"/>
+      </Fixup>
+    </Blob>
+  </DataModel>
+
+  <StateModel name="Write" initialState="Write">
+    <State name="Write">
+      <Action type="output">
+        <DataModel ref="Bmp"/>
+      </Action>
+    </State>
+  </StateModel>
+
+  <Test name="Default">
+    <StateModel ref="Write"/>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.bmp"/>
+    </Publisher>
+  </Test>
+
+  <!-- Peach restricted to the choices the specification leaves free: without the mutators
+       that remove, duplicate or swap elements, which break the structure the specification
+       fixes (optional parts still come and go through the array mutators). -->
+  <Test name="Free">
+    <StateModel ref="Write"/>
+    <Mutators mode="exclude">
+      <Mutator class="DataElementRemoveMutator"/>
+      <Mutator class="DataElementDuplicateMutator"/>
+      <Mutator class="DataElementSwapNearNodesMutator"/>
+    </Mutators>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.bmp"/>
+    </Publisher>
+  </Test>
+</Peach>

@@ -1,0 +1,108 @@
+"""Figure 2's numbers and coordinates (scripts/population.py) from a tiny synthetic campaign."""
+
+from __future__ import annotations
+
+import importlib.util
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+_SPEC = importlib.util.spec_from_file_location("population", ROOT / "scripts/population.py")
+population = importlib.util.module_from_spec(_SPEC)
+sys.modules["population"] = population
+_SPEC.loader.exec_module(population)
+
+FIG2_KEYS = ("fig2/png/inputs", "fig2/png/classes", "fig2/png/empty", "fig2/png/perclass",
+             "fig2/format", "fig2/classes", "fig2/inputs", "fig2/seed",
+             "fig2/fandango/occupied", "fig2/fandango/top_pct", "fig2/tablao/occupied",
+             "fig2/tablao/max")
+
+
+def _arm(counts: dict[str, int]) -> dict:
+    return {"attained": sum(counts.values()), "class_counts": counts}
+
+
+def _record(seed: int, fandango: dict, tablao: dict, **arms) -> dict:
+    return {"format": "wave_large", "seed": seed, "target": 10,
+            "fandango": _arm(fandango), "tablao": _arm(tablao),
+            **{arm: _arm(counts) for arm, counts in arms.items()}}
+
+
+def _campaign(root: Path) -> Path:
+    """Three finished seeds of wave_large, one record still being written and one failed."""
+    folder = root / "p1" / "wave_large"
+    folder.mkdir(parents=True)
+    even = {"a": 3, "b": 3, "c": 2, "d": 2}
+    runs = {
+        0: _record(0, {"a": 10}, even, **{"tablao-noturns": {"e": 10}}),
+        1: _record(1, {"a": 6, "b": 4}, even, **{"tablao-nofold": {"zz": 10}}),
+        2: _record(2, {"a": 5, "b": 3, "c": 2}, even),
+    }
+    for seed, record in runs.items():
+        (folder / f"seed_{seed}.json").write_text(json.dumps(record))
+    (folder / "seed_3.json").write_text('{"format": "wave_large", "seed": 3, "fanda')
+    (folder / "seed_4.json").write_text(json.dumps({"seed": 4, "unit_error": "timeout"}))
+    return root
+
+
+def _keys(text: str) -> dict[str, str]:
+    return dict(re.findall(r"\\expandafter\\def\\csname tn@([^\\]+)\\endcsname\{(.*)\}", text))
+
+
+def test_the_simulated_png_draw_is_typical_and_the_turns_even():
+    panel = population.simulated()
+    odds, chance, turns = panel["odds"], panel["chance"], panel["turns"]
+    assert len(odds) == 15 and abs(sum(odds.values()) - 1) < 1e-12
+    assert sum(chance.values()) == sum(turns.values()) == population.INPUTS
+    empty = sum(1 for n in chance.values() if n == 0)
+    assert empty == round(population.expected_empty(odds, population.INPUTS)) > 0
+    assert set(turns.values()) == {population.INPUTS // 15}
+    # A dot per input, inside its cell and never two on one spot.
+    for side, counts in (("chance_dots", chance), ("turns_dots", turns)):
+        for cls, points in panel[side].items():
+            assert len(points) == counts[cls] and len(set(points)) == len(points)
+            assert all(0 < x < 1 and 0 < y < 1 for x, y in points)
+    # The same draw every time.
+    assert population.simulated()["chance"] == chance
+
+
+def test_turns_share_inputs_the_classes_do_not_divide():
+    assert population.in_turns(["a", "b", "c"], 7) == {"a": 3, "b": 2, "c": 2}
+
+
+def test_the_measured_run_reads_only_finished_records_of_the_main_arms(tmp_path):
+    runs = population.records(_campaign(tmp_path), "wave_large")
+    assert sorted(runs) == [0, 1, 2]
+    # Producible: the main arms' classes in any seed; an ablation's class is left out.
+    assert population.producible(runs) == {"a", "b", "c", "d", "e"}
+    # Fandango reaches 1, 2 and 3 classes: seed 1 holds the median.
+    assert population.typical_seed(runs) == 1
+    assert population.measured(runs, 1) == [
+        ("a", 6, 3), ("b", 4, 3), ("c", 0, 2), ("d", 0, 2), ("e", 0, 0)]
+
+
+def test_the_files_hold_every_key_of_the_figure_and_both_panels(tmp_path):
+    campaign = _campaign(tmp_path)
+    written = population.write(campaign, tmp_path / "out")
+    assert [path.name for path in written] == ["population.tex", "population-data.tex"]
+    values = _keys(written[0].read_text())
+    assert set(FIG2_KEYS) <= set(values)
+    assert values["fig2/format"] == "WAVE" and values["fig2/seed"] == "1"
+    assert values["fig2/classes"] == "5" and values["fig2/inputs"] == "10"
+    assert values["fig2/fandango/occupied"] == "2" and values["fig2/fandango/empty"] == "3"
+    assert values["fig2/fandango/top_pct"] == "60.0"
+    assert values["fig2/tablao/occupied"] == "4" and values["fig2/tablao/max"] == "3"
+    assert values["fig2/png/classes"] == "15" and values["fig2/png/perclass"] == "20"
+    data = written[1].read_text()
+    for macro in (r"\def\popcells{", r"\def\popcolumns{", r"\def\popchancedots{",
+                  r"\def\popturnsdots{", r"\pgfplotstableread[row sep=\\]{rank fandango tablao",
+                  r"\def\popclassesn{5}", r"\def\popoccupied{2}", r"\def\popinputs{10}"):
+        assert macro in data
+    assert r"\\ 1 6 3\\ 2 4 3\\ 3 0 2\\" in data
+    assert written[0].read_text().startswith("% Generated by scripts/population.py")
+    assert str(tmp_path) not in written[0].read_text() + data
+    # A seed asked for by hand is used as it is.
+    population.write(campaign, tmp_path / "seed2", seed=2)
+    assert _keys((tmp_path / "seed2" / "population.tex").read_text())["fig2/seed"] == "2"

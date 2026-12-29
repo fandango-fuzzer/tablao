@@ -1,0 +1,1036 @@
+{
+ "format": "tga_large",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "harness_sha256": "362c41c6620ca08c0c1033425014b37341e5672661e9f69f9dc976dfa2d0dcb5",
+ "input_sha256": "b4b142eecdfedcfaaa59b9230ccb42d8e3554f3c8eb6b9d3fa768baeb1d5d1f7",
+ "implementations": [
+  "stb_image",
+  "wuffs",
+  "libgd",
+  "gdk-pixbuf",
+  "pillow",
+  "go-tga",
+  "rust-image",
+  "imagemagick",
+  "netpbm-tgatoppm",
+  "ffmpeg"
+ ],
+ "distinct_inputs": 102,
+ "seconds": {
+  "stb_image": 0.1,
+  "wuffs": 0.1,
+  "libgd": 0.1,
+  "gdk-pixbuf": 0.1,
+  "pillow": 0.1,
+  "go-tga": 0.1,
+  "rust-image": 0.1,
+  "imagemagick": 0.3,
+  "netpbm-tgatoppm": 0.1,
+  "ffmpeg": 4.1
+ },
+ "classes": [
+  {
+   "signature": "gdk-pixbuf: red and blue swapped; libgd: reject",
+   "dissent": [
+    [
+     "gdk-pixbuf",
+     "red and blue swapped"
+    ],
+    [
+     "libgd",
+     "reject"
+    ]
+   ],
+   "inputs": 65
+  },
+  {
+   "signature": "libgd: reject",
+   "dissent": [
+    [
+     "libgd",
+     "reject"
+    ]
+   ],
+   "inputs": 26
+  },
+  {
+   "signature": "go-tga: reject; libgd: reject",
+   "dissent": [
+    [
+     "go-tga",
+     "reject"
+    ],
+    [
+     "libgd",
+     "reject"
+    ]
+   ],
+   "inputs": 8
+  },
+  {
+   "signature": "go-tga: reject",
+   "dissent": [
+    [
+     "go-tga",
+     "reject"
+    ]
+   ],
+   "inputs": 3
+  }
+ ],
+ "runs": {
+  "0": {
+   "inputs": 86,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 0.917
+    },
+    "libgd: reject": {
+     "position": 9,
+     "seconds": 37.581
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 38,
+     "seconds": 277.354
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "1": {
+   "inputs": 91,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 4.138
+    },
+    "libgd: reject": {
+     "position": 15,
+     "seconds": 88.79
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 89,
+     "seconds": 585.762
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "2": {
+   "inputs": 81,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 0.46
+    },
+    "libgd: reject": {
+     "position": 6,
+     "seconds": 23.209
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "3": {
+   "inputs": 89,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 15.538
+    },
+    "libgd: reject": {
+     "position": 8,
+     "seconds": 56.075
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "4": {
+   "inputs": 63,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 7.203
+    },
+    "libgd: reject": {
+     "position": 4,
+     "seconds": 45.497
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 12,
+     "seconds": 115.275
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "5": {
+   "inputs": 81,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 2.368
+    },
+    "libgd: reject": {
+     "position": 8,
+     "seconds": 60.653
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 37,
+     "seconds": 287.599
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "6": {
+   "inputs": 97,
+   "first": {
+    "libgd: reject": {
+     "position": 1,
+     "seconds": 3.036
+    },
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 2,
+     "seconds": 3.563
+    },
+    "go-tga: reject": {
+     "position": 25,
+     "seconds": 163.518
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 55,
+     "seconds": 307.813
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "7": {
+   "inputs": 89,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 15.671
+    },
+    "libgd: reject": {
+     "position": 29,
+     "seconds": 194.257
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 39,
+     "seconds": 276.461
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "8": {
+   "inputs": 80,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 0.542
+    },
+    "libgd: reject": {
+     "position": 31,
+     "seconds": 172.976
+    },
+    "go-tga: reject": {
+     "position": 71,
+     "seconds": 546.447
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "9": {
+   "inputs": 79,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 8.302
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 9,
+     "seconds": 62.429
+    },
+    "libgd: reject": {
+     "position": 39,
+     "seconds": 292.128
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "10": {
+   "inputs": 83,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 6.645
+    },
+    "libgd: reject": {
+     "position": 17,
+     "seconds": 89.916
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "11": {
+   "inputs": 79,
+   "first": {
+    "libgd: reject": {
+     "position": 1,
+     "seconds": 9.573
+    },
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 2,
+     "seconds": 12.098
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "12": {
+   "inputs": 70,
+   "first": {
+    "libgd: reject": {
+     "position": 1,
+     "seconds": 12.056
+    },
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 3,
+     "seconds": 17.251
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "13": {
+   "inputs": 88,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 9.13
+    },
+    "libgd: reject": {
+     "position": 22,
+     "seconds": 149.501
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "14": {
+   "inputs": 73,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 2.034
+    },
+    "libgd: reject": {
+     "position": 7,
+     "seconds": 18.999
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "15": {
+   "inputs": 71,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 0.5
+    },
+    "libgd: reject": {
+     "position": 2,
+     "seconds": 5.573
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 20,
+     "seconds": 148.984
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "16": {
+   "inputs": 91,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 0.487
+    },
+    "libgd: reject": {
+     "position": 16,
+     "seconds": 79.028
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 55,
+     "seconds": 365.048
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "17": {
+   "inputs": 81,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 1.966
+    },
+    "libgd: reject": {
+     "position": 8,
+     "seconds": 44.164
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "18": {
+   "inputs": 92,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 0.997
+    },
+    "libgd: reject": {
+     "position": 7,
+     "seconds": 39.346
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "19": {
+   "inputs": 83,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 1.563
+    },
+    "libgd: reject": {
+     "position": 5,
+     "seconds": 38.828
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 74,
+     "seconds": 515.55
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "20": {
+   "inputs": 74,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 10.998
+    },
+    "libgd: reject": {
+     "position": 12,
+     "seconds": 102.513
+    },
+    "go-tga: reject": {
+     "position": 21,
+     "seconds": 172.947
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 28,
+     "seconds": 230.588
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "21": {
+   "inputs": 66,
+   "first": {
+    "libgd: reject": {
+     "position": 1,
+     "seconds": 2.465
+    },
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 2,
+     "seconds": 12.082
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "22": {
+   "inputs": 81,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 16.957
+    },
+    "libgd: reject": {
+     "position": 4,
+     "seconds": 33.212
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "23": {
+   "inputs": 74,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 1.431
+    },
+    "libgd: reject": {
+     "position": 2,
+     "seconds": 6.836
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 32,
+     "seconds": 278.823
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "24": {
+   "inputs": 67,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 1.928
+    },
+    "libgd: reject": {
+     "position": 9,
+     "seconds": 81.906
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "25": {
+   "inputs": 72,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 8.932
+    },
+    "libgd: reject": {
+     "position": 3,
+     "seconds": 14.892
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 50,
+     "seconds": 418.042
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "26": {
+   "inputs": 81,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 9.088
+    },
+    "libgd: reject": {
+     "position": 2,
+     "seconds": 12.146
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "27": {
+   "inputs": 72,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 9.468
+    },
+    "libgd: reject": {
+     "position": 11,
+     "seconds": 113.965
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "28": {
+   "inputs": 77,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 3.517
+    },
+    "libgd: reject": {
+     "position": 13,
+     "seconds": 84.22
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 73,
+     "seconds": 563.521
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  },
+  "29": {
+   "inputs": 91,
+   "first": {
+    "gdk-pixbuf: red and blue swapped; libgd: reject": {
+     "position": 1,
+     "seconds": 0.443
+    },
+    "go-tga: reject; libgd: reject": {
+     "position": 8,
+     "seconds": 50.738
+    },
+    "libgd: reject": {
+     "position": 55,
+     "seconds": 382.788
+    }
+   },
+   "within": {
+    "30": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject"
+    ],
+    "120": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ],
+    "300": [
+     "gdk-pixbuf: red and blue swapped; libgd: reject",
+     "go-tga: reject; libgd: reject",
+     "libgd: reject"
+    ]
+   }
+  }
+ }
+}

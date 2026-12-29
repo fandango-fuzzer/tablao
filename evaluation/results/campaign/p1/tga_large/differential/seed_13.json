@@ -1,0 +1,158 @@
+{
+ "format": "tga_large",
+ "seed": 13,
+ "implementations": [
+  "stb_image",
+  "wuffs",
+  "libgd",
+  "gdk-pixbuf",
+  "pillow",
+  "go-tga",
+  "rust-image",
+  "imagemagick",
+  "netpbm-tgatoppm",
+  "ffmpeg"
+ ],
+ "arms": {
+  "tablao": [
+   "gdk-pixbuf: red and blue swapped; libgd: reject",
+   "gdk-pixbuf: red and blue swapped; libgd: reject; pillow: alpha",
+   "go-tga: reject",
+   "go-tga: reject; libgd: reject",
+   "go-tga: reject; libgd: reject; pillow: alpha",
+   "libgd: reject",
+   "libgd: reject; pillow: alpha"
+  ],
+  "tablao-noturns": [
+   "gdk-pixbuf: red and blue swapped; libgd: reject",
+   "gdk-pixbuf: red and blue swapped; libgd: reject; pillow: alpha",
+   "go-tga: reject",
+   "go-tga: reject; libgd: reject",
+   "go-tga: reject; libgd: reject; pillow: alpha",
+   "libgd: reject",
+   "libgd: reject; pillow: alpha"
+  ],
+  "tablao-nopartition": [
+   "go-tga: reject",
+   "go-tga: reject; libgd: reject",
+   "go-tga: reject; libgd: reject; pillow: alpha",
+   "libgd: reject",
+   "libgd: reject; pillow: alpha"
+  ],
+  "fandango": []
+ },
+ "within": {
+  "tablao": {
+   "30": [
+    "gdk-pixbuf: red and blue swapped; libgd: reject",
+    "gdk-pixbuf: red and blue swapped; libgd: reject; pillow: alpha",
+    "go-tga: reject",
+    "go-tga: reject; libgd: reject",
+    "libgd: reject",
+    "libgd: reject; pillow: alpha"
+   ],
+   "120": [
+    "gdk-pixbuf: red and blue swapped; libgd: reject",
+    "gdk-pixbuf: red and blue swapped; libgd: reject; pillow: alpha",
+    "go-tga: reject",
+    "go-tga: reject; libgd: reject",
+    "go-tga: reject; libgd: reject; pillow: alpha",
+    "libgd: reject",
+    "libgd: reject; pillow: alpha"
+   ],
+   "300": [
+    "gdk-pixbuf: red and blue swapped; libgd: reject",
+    "gdk-pixbuf: red and blue swapped; libgd: reject; pillow: alpha",
+    "go-tga: reject",
+    "go-tga: reject; libgd: reject",
+    "go-tga: reject; libgd: reject; pillow: alpha",
+    "libgd: reject",
+    "libgd: reject; pillow: alpha"
+   ]
+  },
+  "tablao-noturns": {
+   "30": [
+    "gdk-pixbuf: red and blue swapped; libgd: reject; pillow: alpha",
+    "go-tga: reject",
+    "go-tga: reject; libgd: reject",
+    "go-tga: reject; libgd: reject; pillow: alpha",
+    "libgd: reject",
+    "libgd: reject; pillow: alpha"
+   ],
+   "120": [
+    "gdk-pixbuf: red and blue swapped; libgd: reject",
+    "gdk-pixbuf: red and blue swapped; libgd: reject; pillow: alpha",
+    "go-tga: reject",
+    "go-tga: reject; libgd: reject",
+    "go-tga: reject; libgd: reject; pillow: alpha",
+    "libgd: reject",
+    "libgd: reject; pillow: alpha"
+   ],
+   "300": [
+    "gdk-pixbuf: red and blue swapped; libgd: reject",
+    "gdk-pixbuf: red and blue swapped; libgd: reject; pillow: alpha",
+    "go-tga: reject",
+    "go-tga: reject; libgd: reject",
+    "go-tga: reject; libgd: reject; pillow: alpha",
+    "libgd: reject",
+    "libgd: reject; pillow: alpha"
+   ]
+  },
+  "tablao-nopartition": {
+   "30": [
+    "go-tga: reject",
+    "go-tga: reject; libgd: reject",
+    "go-tga: reject; libgd: reject; pillow: alpha",
+    "libgd: reject",
+    "libgd: reject; pillow: alpha"
+   ],
+   "120": [
+    "go-tga: reject",
+    "go-tga: reject; libgd: reject",
+    "go-tga: reject; libgd: reject; pillow: alpha",
+    "libgd: reject",
+    "libgd: reject; pillow: alpha"
+   ],
+   "300": [
+    "go-tga: reject",
+    "go-tga: reject; libgd: reject",
+    "go-tga: reject; libgd: reject; pillow: alpha",
+    "libgd: reject",
+    "libgd: reject; pillow: alpha"
+   ]
+  },
+  "fandango": {
+   "30": [],
+   "120": [],
+   "300": []
+  }
+ },
+ "first_exposure": {
+  "tablao": {
+   "gdk-pixbuf: red and blue swapped; libgd: reject; pillow: alpha": 1,
+   "libgd: reject; pillow: alpha": 2,
+   "libgd: reject": 3,
+   "go-tga: reject; libgd: reject": 6,
+   "gdk-pixbuf: red and blue swapped; libgd: reject": 16,
+   "go-tga: reject": 26,
+   "go-tga: reject; libgd: reject; pillow: alpha": 60
+  },
+  "tablao-noturns": {
+   "go-tga: reject; libgd: reject": 2,
+   "libgd: reject; pillow: alpha": 3,
+   "libgd: reject": 5,
+   "gdk-pixbuf: red and blue swapped; libgd: reject; pillow: alpha": 10,
+   "go-tga: reject": 11,
+   "go-tga: reject; libgd: reject; pillow: alpha": 21,
+   "gdk-pixbuf: red and blue swapped; libgd: reject": 64
+  },
+  "tablao-nopartition": {
+   "libgd: reject; pillow: alpha": 1,
+   "libgd: reject": 3,
+   "go-tga: reject; libgd: reject": 14,
+   "go-tga: reject": 22,
+   "go-tga: reject; libgd: reject; pillow: alpha": 25
+  },
+  "fandango": {}
+ }
+}

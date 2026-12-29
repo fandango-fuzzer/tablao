@@ -1,0 +1,4499 @@
+
+[[ Peach v3.1.124.0
+[[ Copyright (c) Michael Eddington
+
+[*] Test 'Free' starting with random seed 1800000126.
+
+[R1,-,-] Performing iteration
+
+[1,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+
+[2,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[3,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+
+[4,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[5,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[6,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[7,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[8,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[9,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[10,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+
+[11,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[12,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[13,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[14,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[15,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[16,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[17,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[18,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[19,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+
+[20,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[21,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[22,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[23,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[24,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[25,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[26,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+
+[27,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+
+[28,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[29,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[30,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+
+[31,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+
+[32,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[33,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[34,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[35,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[36,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[37,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[38,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[39,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[40,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[41,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+
+[42,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+
+[43,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+
+[44,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[45,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[46,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+
+[47,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[48,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+
+[49,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+
+[50,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[51,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+
+[52,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[53,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[54,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[55,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[56,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[57,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+
+[58,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[59,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[60,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[61,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[62,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+
+[63,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[64,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[65,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[66,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[67,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+
+[68,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[69,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[70,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[71,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[72,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[73,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[74,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[75,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[76,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[77,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[78,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[79,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[80,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[81,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[82,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[83,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[84,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[85,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[86,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[87,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[88,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[89,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[90,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+
+[91,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+
+[92,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[93,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[94,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+
+[95,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+
+[96,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[97,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[98,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[99,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[100,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[101,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[102,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[103,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[104,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[105,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+
+[106,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[107,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[108,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+
+[109,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[110,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[111,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[112,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[113,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[114,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[115,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[116,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[117,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[118,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[119,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[120,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[121,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[122,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[123,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[124,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[125,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+
+[126,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+
+[127,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[128,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[129,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[130,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+
+[131,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+
+[132,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+
+[133,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[134,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[135,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[136,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[137,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[138,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[139,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[140,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+
+[141,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[142,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[143,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[144,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[145,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[146,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+
+[147,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+
+[148,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[149,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[150,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+
+[151,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+
+[152,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[153,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[154,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[155,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[156,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[157,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[158,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[159,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[160,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+
+[161,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[162,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[163,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[164,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[165,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[166,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[167,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[168,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[169,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[170,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+
+[171,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[172,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[173,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[174,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[175,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+
+[176,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+
+[177,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+
+[178,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[179,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[180,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[181,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[182,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[183,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[184,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[185,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[186,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[187,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[188,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+
+[189,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[190,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[191,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[192,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[193,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+
+[194,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[195,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[196,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[197,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[198,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[199,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[200,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[201,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+
+[202,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[203,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[204,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[205,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[206,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[207,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[208,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+
+[209,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[210,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[211,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[212,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[213,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[214,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[215,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[216,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[217,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[218,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[219,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[220,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[221,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[222,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+
+[223,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[224,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[225,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[226,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[227,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[228,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[229,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+
+[230,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[231,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[232,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[233,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+
+[234,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[235,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+
+[236,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[237,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[238,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[239,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+
+[240,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[241,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[242,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[243,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[244,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[245,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[246,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[247,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[248,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[249,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[250,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[251,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[252,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[253,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+
+[254,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[255,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[256,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[257,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+
+[258,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+
+[259,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[260,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[261,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[262,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+
+[263,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+
+[264,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[265,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[266,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+
+[267,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[268,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[269,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[270,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+
+[271,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[272,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[273,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[274,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[275,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[276,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[277,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[278,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[279,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[280,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[281,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+
+[282,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[283,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[284,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[285,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[286,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[287,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+
+[288,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[289,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[290,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+
+[291,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+
+[292,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[293,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[294,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[295,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[296,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[297,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+
+[298,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[299,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[300,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[301,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[302,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[303,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+
+[304,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[305,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[306,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+
+[307,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+
+[308,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[309,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+
+[310,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[311,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[312,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[313,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[314,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[315,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[316,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[317,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[318,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+
+[319,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[320,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[321,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[322,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[323,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[324,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[325,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[326,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+
+[327,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[328,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[329,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+
+[330,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+
+[331,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[332,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+
+[333,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+
+[334,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[335,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[336,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+
+[337,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[338,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[339,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[340,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[341,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[342,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[343,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[344,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[345,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[346,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[347,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[348,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[349,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[350,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[351,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[352,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+
+[353,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+
+[354,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[355,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+
+[356,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[357,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[358,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[359,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+
+[360,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[361,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[362,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[363,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[364,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+
+[365,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+
+[366,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[367,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[368,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[369,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[370,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+
+[371,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[372,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[373,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[374,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[375,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[376,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+
+[377,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[378,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[379,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+
+[380,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[381,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[382,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[383,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[384,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+
+[385,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[386,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[387,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[388,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[389,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[390,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[391,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[392,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[393,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[394,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+
+[395,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[396,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[397,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[398,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[399,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+
+[400,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+
+[401,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+
+[402,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[403,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[404,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[405,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[406,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[407,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+
+[408,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+
+[409,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[410,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[411,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[412,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[413,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[414,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+
+[415,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[416,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+
+[417,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[418,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+
+[419,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[420,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+
+[421,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[422,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[423,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[424,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[425,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+
+[426,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+
+[427,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[428,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[429,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[430,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+
+[431,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[432,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[433,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[434,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[435,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+
+[436,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[437,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[438,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[439,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[440,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+
+[441,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[442,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[443,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+
+[444,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[445,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[446,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+
+[447,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[448,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[449,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[450,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[451,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[452,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[453,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+
+[454,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+
+[455,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[456,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[457,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[458,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+
+[459,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+
+[460,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[461,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[462,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[463,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[464,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: FiniteRandomNumbersMutator
+
+[465,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[466,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[467,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[468,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[469,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+
+[470,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[471,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[472,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: FiniteRandomNumbersMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+
+[473,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[474,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[475,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[476,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobDWORDSliderMutator
+
+[477,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+
+[478,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[479,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[480,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[481,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+
+[482,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[483,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[484,-,-] Performing iteration
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+
+[485,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[486,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+
+[487,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[488,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[489,-,-] Performing iteration
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[490,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+
+[491,-,-] Performing iteration
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[492,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBomMutator
+
+[493,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[494,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: StringCaseMutator
+
+[495,-,-] Performing iteration
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobBitFlipperMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+
+[496,-,-] Performing iteration
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[497,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayReverseOrderMutator
+
+[498,-,-] Performing iteration
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+
+[499,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: StringCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayVarianceMutator
+
+[500,-,-] Performing iteration
+[*] Fuzzing: Tar.pax_extension
+[*] Mutator: ArrayNumericalEdgeCasesMutator
+[*] Fuzzing: Tar.header.typeflag
+[*] Mutator: StringMutator
+[*] Fuzzing: Tar.header.name
+[*] Mutator: UnicodeBomMutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeUtf8ThreeCharMutator
+[*] Fuzzing: Tar.data
+[*] Mutator: BlobMutator
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+
+[501,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.header.prefix
+[*] Mutator: UnicodeBadUtf8Mutator
+[*] Fuzzing: Tar.header.linkname
+[*] Mutator: UnicodeBadUtf8Mutator
+
+[502,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalVarianceMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayReverseOrderMutator
+
+[503,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: ValidValuesMutator
+
+[504,-,-] Performing iteration
+[*] Fuzzing: Tar.header.magic
+[*] Mutator: NumericalEdgeCaseMutator
+[*] Fuzzing: Tar.long_name_header
+[*] Mutator: ArrayVarianceMutator

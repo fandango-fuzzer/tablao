@@ -1,0 +1,214 @@
+{
+  "commit": null,
+  "dirty": null,
+  "fork_source_sha256": "f102c74be9ee0f44e53a4e5346eef1c56529c07ebb1c8a856a7ad97fb8a49e38",
+  "analysis_sha256": "84eb444e62eef8b3953ed02af478e9f02ab435a152193540360c3d437732f9ea",
+  "analysis_files": [
+    "harness/arms.py",
+    "harness/effects.py",
+    "harness/metrics.py",
+    "harness/generation.py",
+    "harness/subjects.py",
+    "scripts/unit.py",
+    "scripts/campaign.py",
+    "scripts/defects.py",
+    "scripts/readers_stage.py",
+    "harness/specvariants.py",
+    "scripts/specrq.py",
+    "scripts/specs_analysis.py",
+    "scripts/analyze.py",
+    "scripts/figures.py",
+    "scripts/paper_figures.py",
+    "scripts/paper.py",
+    "scripts/bug_catalog.py",
+    "BUGS.md",
+    "peach/run.py",
+    "peach/analyze.py",
+    "peach/coverage.py",
+    "peach/branches.py",
+    "peach/rq4.py",
+    "scripts/paper_tables.py",
+    "scripts/prose_values.py",
+    "scripts/verify.py",
+    "scripts/render_assets.py",
+    "peach/express.py",
+    "peach/make_pits.py",
+    "Dockerfile",
+    "evaluate.sh"
+  ],
+  "templates_sha256": "105514012063aaaeb92193f6dd910f2b45ebf968b00e57a9a4fe86e6bd926f16",
+  "peach_pits_sha256": "f25cb12e423cd44b4cc8de4adab84e4b3e2a7d130b11111741bd1754472b7ff4",
+  "harness_source_sha256": "1feff1f8c075433b1087f97ebbd89abdd391462bc2b7ece35000dae22e1d04a1",
+  "formats": {
+    "bmp": {
+      "specification": "specs/bmp.fan",
+      "specification_sha256": "8a70e4d3ab4aab10067e437996eb78c508b4d1e116aa5b698f65484ec07dbfb7",
+      "parser": "stb_image 2.30",
+      "parser_binary_sha256": "720ef93a942ee6f9e7aacc63ba0b9deb65f07a4634dd2903bc7f435b118f6644",
+      "plugin_sha256": "52ab70d5ae7d6fc9b1880d66dd77d54927b2ea1959222cfa0f7ecc88f5a46f20",
+      "declared_classes": 5
+    },
+    "bmp_large": {
+      "specification": "specs/bmp_large.fan",
+      "specification_sha256": "57cea3f146cafc59814e8176e09682813fa0c3fea7f09217e6a5e74e1217d0e2",
+      "parser": "stb_image 2.30",
+      "parser_binary_sha256": "720ef93a942ee6f9e7aacc63ba0b9deb65f07a4634dd2903bc7f435b118f6644",
+      "plugin_sha256": "8e4f5d5178283a5cc234f44c62466d608d0f0e60c87aa48aa1732c45d405e126",
+      "declared_classes": 64
+    },
+    "bmp_rich": {
+      "specification": "specs/bmp_rich.fan",
+      "specification_sha256": "9cc2b734fe2178f026da3049c18d39ca962cf0d782c76a0df6cdfc18b7a24e20",
+      "parser": "stb_image 2.30",
+      "parser_binary_sha256": "720ef93a942ee6f9e7aacc63ba0b9deb65f07a4634dd2903bc7f435b118f6644",
+      "plugin_sha256": "1f0d4d19e87b06f91f653b21ef49451a46b3f637140fb13da8df7a240d12e379",
+      "declared_classes": 54
+    },
+    "cbor": {
+      "specification": "specs/cbor.fan",
+      "specification_sha256": "b30c9bd55ff6a81790128cc4c0b5fe945b6c301664073719cf69a4023a16738b",
+      "parser": "tinycbor 0.6.0",
+      "parser_binary_sha256": "5a5619fcf3f7f04da2c722b77c1124e7bb7df226c7e59ab31a72ac8a784ea5d5",
+      "plugin_sha256": "1bbbffa306f22b92acd9c8bd0e1daa5f14c34ec00d1243a5174e350a61422ccd",
+      "declared_classes": 1
+    },
+    "cbor_large": {
+      "specification": "specs/cbor_large.fan",
+      "specification_sha256": "360ca88887846ec846f5a949372d6cf19393919a945270a915867d8e0efd1f55",
+      "parser": "tinycbor 0.6.0",
+      "parser_binary_sha256": "5a5619fcf3f7f04da2c722b77c1124e7bb7df226c7e59ab31a72ac8a784ea5d5",
+      "plugin_sha256": "8f25c5474ce0c303175437e23f67f444d76cd55c7f34c705813adc0f3a91e70b",
+      "declared_classes": 32
+    },
+    "json": {
+      "specification": "specs/json.fan",
+      "specification_sha256": "48419d119d18ea62b541c0334cad5681ed47a8386d55ec8bba74901bf4ddb33f",
+      "parser": "cJSON 1.7.18",
+      "parser_binary_sha256": "8f1772071bff3b6cb17aed996fb5c5d3d3092a1b4d8a67222d5fb6b84884b2ed",
+      "plugin_sha256": "a51e8c63c5d02476327b238cc4c8644ae5c4850f6d3e14fd01f6000c14cbfdf8",
+      "declared_classes": 8
+    },
+    "json_large": {
+      "specification": "specs/json_large.fan",
+      "specification_sha256": "89d6bebe1e03d5b7de09066178dc918fd5a74bc926e371d54c199df89f84efb5",
+      "parser": "cJSON 1.7.18",
+      "parser_binary_sha256": "8f1772071bff3b6cb17aed996fb5c5d3d3092a1b4d8a67222d5fb6b84884b2ed",
+      "plugin_sha256": "2e5750ae3d0fbad37088ffe36d8785d2c6eea8ee8eee738ae7d21bdd78bd6926",
+      "declared_classes": 28
+    },
+    "png": {
+      "specification": "specs/png.fan",
+      "specification_sha256": "8b689062207318cca39bc738e572d4e3fa90a0f9af266d06dae7a61794ee50d5",
+      "parser": "libspng 0.7.4",
+      "parser_binary_sha256": "dceebf2b6f333f6a5f9e495b704808c2a604ea2a1504492e3e2aadc66075e200",
+      "plugin_sha256": "591aeb0c3bc9c5bd60c1b25804e1cb99f7ed4195bca6581ee93d9753b7635a90",
+      "declared_classes": 5
+    },
+    "png25": {
+      "specification": "specs/png25.fan",
+      "specification_sha256": "958ec57db860f1294773e38750e782dda7dc605dc8a18b5d77f5720d20615913",
+      "parser": "libspng 0.7.4",
+      "parser_binary_sha256": "dceebf2b6f333f6a5f9e495b704808c2a604ea2a1504492e3e2aadc66075e200",
+      "plugin_sha256": "03f5a7ff5dac8c39295a822be887fb8592184d433a16a8d570c30356d7b38a60",
+      "declared_classes": 25
+    },
+    "png_large": {
+      "specification": "specs/png_large.fan",
+      "specification_sha256": "95e12cc4e1123a83f6ae33d788ef4414019a0f36f03cbff96bfe30b1a8aeff5f",
+      "parser": "libspng 0.7.4",
+      "parser_binary_sha256": "dceebf2b6f333f6a5f9e495b704808c2a604ea2a1504492e3e2aadc66075e200",
+      "plugin_sha256": "fbe3983664d8787df4314cc71e0094cb8991237fbcd18a2feda4dc9f6816b543",
+      "declared_classes": 30
+    },
+    "png_rich": {
+      "specification": "specs/png_rich.fan",
+      "specification_sha256": "c97c061764afc6f551c2d9c9627a1e89187f069355b907beeb0ca906fc82331d",
+      "parser": "libspng 0.7.4",
+      "parser_binary_sha256": "dceebf2b6f333f6a5f9e495b704808c2a604ea2a1504492e3e2aadc66075e200",
+      "plugin_sha256": "26df8a5705065ae76499810c9b438f69546e367e4924c45e3a1d3c5ca6178bcf",
+      "declared_classes": 15
+    },
+    "tar": {
+      "specification": "specs/tar.fan",
+      "specification_sha256": "bffeaf6d36cd0357d5ca4398adf18b8fa3b2f25eccd7a45b6811245678c98769",
+      "parser": "libarchive 3.8.7",
+      "parser_binary_sha256": "515bd1ab8e1a339c33fe6e63a755fa5b2ce89436f10db9baca11bbc10822542d",
+      "plugin_sha256": "7e3e105e4012885e0204dab7f77a7e25058b7c12f1b1038da8d205eb6b4f5d7b",
+      "declared_classes": 2
+    },
+    "tar_large": {
+      "specification": "specs/tar_large.fan",
+      "specification_sha256": "6b31f495b99e25a7d3063981f71f06fad0b233f2bd4ab63514c705f411bebffe",
+      "parser": "libarchive 3.8.7",
+      "parser_binary_sha256": "515bd1ab8e1a339c33fe6e63a755fa5b2ce89436f10db9baca11bbc10822542d",
+      "plugin_sha256": "9997a6801f358dd5ca47ddf0c169d4270781d553f06d299b10ceb0a2b01565a9",
+      "declared_classes": 39
+    },
+    "tga": {
+      "specification": "specs/tga.fan",
+      "specification_sha256": "f405e365e30f993895738bec83c3d4561c82d9c31c26956f49574f78eccf9f04",
+      "parser": "stb_image 2.30",
+      "parser_binary_sha256": "d61c9c9f90eb28ea80bc4df22adf623a2a31f3228c3574521cd19a9ff6473d73",
+      "plugin_sha256": "de7ae191cab2b10ccd8c518ff7c32c7e32e6e0b927353151a8281db44e2fb5fd",
+      "declared_classes": 8
+    },
+    "tga32": {
+      "specification": "specs/tga32.fan",
+      "specification_sha256": "efaf8e1a951ad5353d1082354115b4ddee4e40786b256259aad84f0130184bd8",
+      "parser": "stb_image 2.30",
+      "parser_binary_sha256": "d61c9c9f90eb28ea80bc4df22adf623a2a31f3228c3574521cd19a9ff6473d73",
+      "plugin_sha256": "b657e763bb146750493da162a01ab90a74c7af16404366989da5391ab2489856",
+      "declared_classes": 32
+    },
+    "tga_large": {
+      "specification": "specs/tga_large.fan",
+      "specification_sha256": "8d79dbb8bc0871ca18ec9e13e0038877efc6b6f2cb236b785f254ae1327c4a51",
+      "parser": "stb_image 2.30",
+      "parser_binary_sha256": "d61c9c9f90eb28ea80bc4df22adf623a2a31f3228c3574521cd19a9ff6473d73",
+      "plugin_sha256": "7388d6f92167088a7de4d3b3d49be038aea059477c414feff33a88254baf7342",
+      "declared_classes": 56
+    },
+    "wave": {
+      "specification": "specs/wave.fan",
+      "specification_sha256": "da224ff8e6fc9d58f3cba7b6a13e43885d66b8fe0f3cc3188f0b2e82d0b6a9d3",
+      "parser": "dr_wav 0.14.5 (dr_libs fa931f3285ced10ace628f7f1ac951e1951e7ea6)",
+      "parser_binary_sha256": "7de5f8d3acd4d5e2e9f811233fb7529f0300c41974420d41db436b102209fadf",
+      "plugin_sha256": "160794a4418137b941317296b0280677f259cd24b24c34e795db7ced28af6d48",
+      "declared_classes": 8
+    },
+    "wave_large": {
+      "specification": "specs/wave_large.fan",
+      "specification_sha256": "14131a42792b37c64fe89a79dfabccd4a8bc7496ad71cf3a1cf24752afc761ca",
+      "parser": "dr_wav 0.14.5 (dr_libs fa931f3285ced10ace628f7f1ac951e1951e7ea6)",
+      "parser_binary_sha256": "7de5f8d3acd4d5e2e9f811233fb7529f0300c41974420d41db436b102209fadf",
+      "plugin_sha256": "c9e2de0abc4c69455d0230c99c9be6352d82c8d8eb85849a0833172bb82d4a49",
+      "declared_classes": 60
+    },
+    "xml": {
+      "specification": "specs/xml.fan",
+      "specification_sha256": "8d6a98c75adde3488d9d70cf4e0ae89b402daf4763c884dc53413853328074f3",
+      "parser": "Expat 2.6.4 (libexpat; xmlparse.c, xmlrole.c, xmltok.c)",
+      "parser_binary_sha256": "9157a2eac0ed10ecb78eb2f306601da6c466e588294e461a95abae84c38f2ae8",
+      "plugin_sha256": "0aa361923a9f15538eb9627b69e2d8b319499fc2f4e82a17e7f5eea3db87d3df",
+      "declared_classes": 7
+    },
+    "xml_large": {
+      "specification": "specs/xml_large.fan",
+      "specification_sha256": "dd3ccb77bda8fca1f77a57ff7c15f872393d0af0541c23bc56316b2674464849",
+      "parser": "Expat 2.6.4 (libexpat; xmlparse.c, xmlrole.c, xmltok.c)",
+      "parser_binary_sha256": "9157a2eac0ed10ecb78eb2f306601da6c466e588294e461a95abae84c38f2ae8",
+      "plugin_sha256": "5a8289585edeb29fa087ca2e1b49763eaf720a42310f1073cfd88433c1f519cb",
+      "declared_classes": 76
+    }
+  },
+  "llvm": "Debian clang version 19.1.7 (3+b1)",
+  "python": "3.14.9",
+  "packages_sha256": "b2e73fc0f61be08890c4a874273ef66488496b3e5065a083c8bf036d216ce2c1",
+  "machine": {
+    "platform": "Linux-7.0.14-linuxkit-aarch64-with-glibc2.41",
+    "processor": "",
+    "cores": 12,
+    "architecture": "aarch64",
+    "workers": "6"
+  }
+}

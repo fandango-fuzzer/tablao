@@ -1,0 +1,4295 @@
+{
+ "format": "xml",
+ "source": "build/differential/corpus/xml/notwf",
+ "inputs": 261,
+ "input_sources": {
+  "corpus": {
+   "files": 262,
+   "distinct": 261
+  }
+ },
+ "implementations": [
+  {
+   "name": "expat",
+   "version": "2.6.4",
+   "language": "C (ASan+UBSan)",
+   "seconds": 0.2
+  },
+  {
+   "name": "libxml2",
+   "version": "2.15.4",
+   "language": "C (ASan+UBSan)",
+   "seconds": 0.2
+  },
+  {
+   "name": "pugixml",
+   "version": "1.16",
+   "language": "C++ (ASan+UBSan)",
+   "note": "no namespace processing; names resolved by the normalizer",
+   "seconds": 0.19
+  },
+  {
+   "name": "tinyxml2",
+   "version": "11.0.0",
+   "language": "C++ (ASan+UBSan)",
+   "note": "no namespace processing; names resolved by the normalizer",
+   "seconds": 0.19
+  },
+  {
+   "name": "go-encoding/xml",
+   "version": "Go 1.27.1",
+   "language": "Go",
+   "seconds": 0.06
+  },
+  {
+   "name": "rust-quick-xml",
+   "version": "0.42.0",
+   "language": "Rust",
+   "seconds": 0.06
+  },
+  {
+   "name": "rust-roxmltree",
+   "version": "0.21.1",
+   "language": "Rust",
+   "seconds": 0.05
+  },
+  {
+   "name": "rust-xml-rs",
+   "version": "xml 1.4.0",
+   "language": "Rust",
+   "seconds": 0.06
+  },
+  {
+   "name": "java-sax",
+   "version": "OpenJDK 27 (Homebrew), internal Xerces",
+   "language": "Java",
+   "seconds": 0.29
+  }
+ ],
+ "missing": [],
+ "outcomes": {
+  "expat": {
+   "ok": 5,
+   "reject": 256
+  },
+  "libxml2": {
+   "ok": 5,
+   "reject": 256
+  },
+  "pugixml": {
+   "ok": 194,
+   "reject": 67
+  },
+  "tinyxml2": {
+   "ok": 159,
+   "reject": 102
+  },
+  "go-encoding/xml": {
+   "ok": 84,
+   "reject": 177
+  },
+  "rust-quick-xml": {
+   "ok": 145,
+   "reject": 116
+  },
+  "rust-roxmltree": {
+   "ok": 33,
+   "reject": 228
+  },
+  "rust-xml-rs": {
+   "ok": 8,
+   "reject": 253
+  },
+  "java-sax": {
+   "ok": 8,
+   "reject": 253
+  }
+ },
+ "agreeing_inputs": 38,
+ "seconds": 1.3,
+ "classes": [
+  {
+   "signature": "pugixml: accepts; rust-quick-xml: accepts; tinyxml2: accepts",
+   "dissent": [
+    [
+     "pugixml",
+     "accepts"
+    ],
+    [
+     "rust-quick-xml",
+     "accepts"
+    ],
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "go-encoding/xml",
+    "java-sax",
+    "libxml2",
+    "rust-roxmltree",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 44,
+   "islands": {
+    "attr": 4,
+    "text": 9,
+    "cdata": 1,
+    "None": 30
+   },
+   "arms": {
+    "corpus:handbuilt__outside-lt-in-attribute.xml": 1,
+    "corpus:w3c__not-wf-sa-014.xml": 1,
+    "corpus:w3c__not-wf-sa-025.xml": 1,
+    "corpus:w3c__not-wf-sa-026.xml": 1,
+    "corpus:w3c__not-wf-sa-029.xml": 1,
+    "corpus:w3c__not-wf-sa-030.xml": 1,
+    "corpus:w3c__not-wf-sa-033.xml": 1,
+    "corpus:w3c__not-wf-sa-166.xml": 1,
+    "corpus:w3c__not-wf-sa-167.xml": 1,
+    "corpus:w3c__not-wf-sa-173.xml": 1,
+    "corpus:w3c__not-wf-sa-174.xml": 1,
+    "corpus:w3c__o-p03fail10.xml": 1,
+    "corpus:w3c__o-p03fail11.xml": 1,
+    "corpus:w3c__o-p03fail12.xml": 1,
+    "corpus:w3c__o-p03fail13.xml": 1,
+    "corpus:w3c__o-p03fail14.xml": 1,
+    "corpus:w3c__o-p03fail15.xml": 1,
+    "corpus:w3c__o-p03fail16.xml": 1,
+    "corpus:w3c__o-p03fail17.xml": 1,
+    "corpus:w3c__o-p03fail18.xml": 1,
+    "corpus:w3c__o-p03fail19.xml": 1,
+    "corpus:w3c__o-p03fail2.xml": 1,
+    "corpus:w3c__o-p03fail20.xml": 1,
+    "corpus:w3c__o-p03fail21.xml": 1,
+    "corpus:w3c__o-p03fail22.xml": 1,
+    "corpus:w3c__o-p03fail23.xml": 1,
+    "corpus:w3c__o-p03fail24.xml": 1,
+    "corpus:w3c__o-p03fail25.xml": 1,
+    "corpus:w3c__o-p03fail26.xml": 1,
+    "corpus:w3c__o-p03fail27.xml": 1,
+    "corpus:w3c__o-p03fail28.xml": 1,
+    "corpus:w3c__o-p03fail29.xml": 1,
+    "corpus:w3c__o-p03fail3.xml": 1,
+    "corpus:w3c__o-p03fail4.xml": 1,
+    "corpus:w3c__o-p03fail5.xml": 1,
+    "corpus:w3c__o-p03fail7.xml": 1,
+    "corpus:w3c__o-p03fail8.xml": 1,
+    "corpus:w3c__o-p03fail9.xml": 1,
+    "corpus:w3c__o-p05fail4.xml": 1,
+    "corpus:w3c__o-p05fail5.xml": 1,
+    "corpus:w3c__o-p10fail1.xml": 1,
+    "corpus:w3c__o-p14fail3.xml": 1,
+    "corpus:w3c__o-p18fail3.xml": 1,
+    "corpus:w3c__o-p66fail5.xml": 1
+   },
+   "suites": {
+    "corpus:handbuilt__outside-lt-in-attribute.xml": 1,
+    "corpus:w3c__not-wf-sa-014.xml": 1,
+    "corpus:w3c__not-wf-sa-025.xml": 1,
+    "corpus:w3c__not-wf-sa-026.xml": 1,
+    "corpus:w3c__not-wf-sa-029.xml": 1,
+    "corpus:w3c__not-wf-sa-030.xml": 1,
+    "corpus:w3c__not-wf-sa-033.xml": 1,
+    "corpus:w3c__not-wf-sa-166.xml": 1,
+    "corpus:w3c__not-wf-sa-167.xml": 1,
+    "corpus:w3c__not-wf-sa-173.xml": 1,
+    "corpus:w3c__not-wf-sa-174.xml": 1,
+    "corpus:w3c__o-p03fail10.xml": 1,
+    "corpus:w3c__o-p03fail11.xml": 1,
+    "corpus:w3c__o-p03fail12.xml": 1,
+    "corpus:w3c__o-p03fail13.xml": 1,
+    "corpus:w3c__o-p03fail14.xml": 1,
+    "corpus:w3c__o-p03fail15.xml": 1,
+    "corpus:w3c__o-p03fail16.xml": 1,
+    "corpus:w3c__o-p03fail17.xml": 1,
+    "corpus:w3c__o-p03fail18.xml": 1,
+    "corpus:w3c__o-p03fail19.xml": 1,
+    "corpus:w3c__o-p03fail2.xml": 1,
+    "corpus:w3c__o-p03fail20.xml": 1,
+    "corpus:w3c__o-p03fail21.xml": 1,
+    "corpus:w3c__o-p03fail22.xml": 1,
+    "corpus:w3c__o-p03fail23.xml": 1,
+    "corpus:w3c__o-p03fail24.xml": 1,
+    "corpus:w3c__o-p03fail25.xml": 1,
+    "corpus:w3c__o-p03fail26.xml": 1,
+    "corpus:w3c__o-p03fail27.xml": 1,
+    "corpus:w3c__o-p03fail28.xml": 1,
+    "corpus:w3c__o-p03fail29.xml": 1,
+    "corpus:w3c__o-p03fail3.xml": 1,
+    "corpus:w3c__o-p03fail4.xml": 1,
+    "corpus:w3c__o-p03fail5.xml": 1,
+    "corpus:w3c__o-p03fail7.xml": 1,
+    "corpus:w3c__o-p03fail8.xml": 1,
+    "corpus:w3c__o-p03fail9.xml": 1,
+    "corpus:w3c__o-p05fail4.xml": 1,
+    "corpus:w3c__o-p05fail5.xml": 1,
+    "corpus:w3c__o-p10fail1.xml": 1,
+    "corpus:w3c__o-p14fail3.xml": 1,
+    "corpus:w3c__o-p18fail3.xml": 1,
+    "corpus:w3c__o-p66fail5.xml": 1
+   },
+   "example_hex": "3cc2b7412f3e",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "reject",
+     "detail": "XML syntax error on line 1: invalid XML name: \u00b7A"
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 2; The markup in the document preceding the root element must be well-formed."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "StartTag: invalid element name "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "\u00b7A",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "\u00b7A",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "invalid name token at 1:2"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:3 Unexpected token inside qualified name: \u00b7"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "\u00b7A",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "pugixml: accepts; rust-quick-xml: accepts",
+   "dissent": [
+    [
+     "pugixml",
+     "accepts"
+    ],
+    [
+     "rust-quick-xml",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "go-encoding/xml",
+    "java-sax",
+    "libxml2",
+    "rust-roxmltree",
+    "rust-xml-rs",
+    "tinyxml2"
+   ],
+   "majority_kind": "reject",
+   "inputs": 30,
+   "islands": {
+    "None": 30
+   },
+   "arms": {
+    "corpus:w3c__o-p02fail10.xml": 1,
+    "corpus:w3c__o-p02fail11.xml": 1,
+    "corpus:w3c__o-p02fail12.xml": 1,
+    "corpus:w3c__o-p02fail13.xml": 1,
+    "corpus:w3c__o-p02fail14.xml": 1,
+    "corpus:w3c__o-p02fail15.xml": 1,
+    "corpus:w3c__o-p02fail16.xml": 1,
+    "corpus:w3c__o-p02fail17.xml": 1,
+    "corpus:w3c__o-p02fail18.xml": 1,
+    "corpus:w3c__o-p02fail19.xml": 1,
+    "corpus:w3c__o-p02fail2.xml": 1,
+    "corpus:w3c__o-p02fail20.xml": 1,
+    "corpus:w3c__o-p02fail21.xml": 1,
+    "corpus:w3c__o-p02fail22.xml": 1,
+    "corpus:w3c__o-p02fail23.xml": 1,
+    "corpus:w3c__o-p02fail24.xml": 1,
+    "corpus:w3c__o-p02fail25.xml": 1,
+    "corpus:w3c__o-p02fail26.xml": 1,
+    "corpus:w3c__o-p02fail27.xml": 1,
+    "corpus:w3c__o-p02fail28.xml": 1,
+    "corpus:w3c__o-p02fail29.xml": 1,
+    "corpus:w3c__o-p02fail3.xml": 1,
+    "corpus:w3c__o-p02fail30.xml": 1,
+    "corpus:w3c__o-p02fail31.xml": 1,
+    "corpus:w3c__o-p02fail4.xml": 1,
+    "corpus:w3c__o-p02fail5.xml": 1,
+    "corpus:w3c__o-p02fail6.xml": 1,
+    "corpus:w3c__o-p02fail7.xml": 1,
+    "corpus:w3c__o-p02fail8.xml": 1,
+    "corpus:w3c__o-p02fail9.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__o-p02fail10.xml": 1,
+    "corpus:w3c__o-p02fail11.xml": 1,
+    "corpus:w3c__o-p02fail12.xml": 1,
+    "corpus:w3c__o-p02fail13.xml": 1,
+    "corpus:w3c__o-p02fail14.xml": 1,
+    "corpus:w3c__o-p02fail15.xml": 1,
+    "corpus:w3c__o-p02fail16.xml": 1,
+    "corpus:w3c__o-p02fail17.xml": 1,
+    "corpus:w3c__o-p02fail18.xml": 1,
+    "corpus:w3c__o-p02fail19.xml": 1,
+    "corpus:w3c__o-p02fail2.xml": 1,
+    "corpus:w3c__o-p02fail20.xml": 1,
+    "corpus:w3c__o-p02fail21.xml": 1,
+    "corpus:w3c__o-p02fail22.xml": 1,
+    "corpus:w3c__o-p02fail23.xml": 1,
+    "corpus:w3c__o-p02fail24.xml": 1,
+    "corpus:w3c__o-p02fail25.xml": 1,
+    "corpus:w3c__o-p02fail26.xml": 1,
+    "corpus:w3c__o-p02fail27.xml": 1,
+    "corpus:w3c__o-p02fail28.xml": 1,
+    "corpus:w3c__o-p02fail29.xml": 1,
+    "corpus:w3c__o-p02fail3.xml": 1,
+    "corpus:w3c__o-p02fail30.xml": 1,
+    "corpus:w3c__o-p02fail31.xml": 1,
+    "corpus:w3c__o-p02fail4.xml": 1,
+    "corpus:w3c__o-p02fail5.xml": 1,
+    "corpus:w3c__o-p02fail6.xml": 1,
+    "corpus:w3c__o-p02fail7.xml": 1,
+    "corpus:w3c__o-p02fail8.xml": 1,
+    "corpus:w3c__o-p02fail9.xml": 1
+   },
+   "example_hex": "fffe3c0064006f0063003e0001003c002f0064006f0063003e00",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "reject",
+     "detail": "XML syntax error on line 1: invalid UTF-8"
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 6; An invalid XML character (Unicode: 0x1) was found in the element content of the document."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "PCDATA invalid Char value 1 "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": [
+         {
+          "text": "\u0001"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": [
+         {
+          "text": "\u0001"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "input is not UTF-8: invalid utf-8 sequence of 1 bytes from index 0"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:6 Invalid character U+0001"
+    },
+    "tinyxml2": {
+     "kind": "reject",
+     "detail": "Error=XML_ERROR_PARSING ErrorID=15 (0xf) Line number=1"
+    }
+   }
+  },
+  {
+   "signature": "pugixml: accepts; tinyxml2: accepts",
+   "dissent": [
+    [
+     "pugixml",
+     "accepts"
+    ],
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "go-encoding/xml",
+    "java-sax",
+    "libxml2",
+    "rust-quick-xml",
+    "rust-roxmltree",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 30,
+   "islands": {
+    "text": 16,
+    "None": 7,
+    "comment": 2,
+    "attr": 5
+   },
+   "arms": {
+    "corpus:handbuilt__outside-char-ref-zero.xml": 1,
+    "corpus:handbuilt__outside-colon-name.xml": 1,
+    "corpus:handbuilt__outside-comment-double-hyphen.xml": 1,
+    "corpus:handbuilt__outside-unknown-entity.xml": 1,
+    "corpus:w3c__not-wf-sa-006.xml": 1,
+    "corpus:w3c__not-wf-sa-007.xml": 1,
+    "corpus:w3c__not-wf-sa-008.xml": 1,
+    "corpus:w3c__not-wf-sa-009.xml": 1,
+    "corpus:w3c__not-wf-sa-010.xml": 1,
+    "corpus:w3c__not-wf-sa-020.xml": 1,
+    "corpus:w3c__not-wf-sa-021.xml": 1,
+    "corpus:w3c__not-wf-sa-022.xml": 1,
+    "corpus:w3c__not-wf-sa-070.xml": 1,
+    "corpus:w3c__not-wf-sa-072.xml": 1,
+    "corpus:w3c__not-wf-sa-076.xml": 1,
+    "corpus:w3c__not-wf-sa-093.xml": 1,
+    "corpus:w3c__not-wf-sa-097.xml": 1,
+    "corpus:w3c__not-wf-sa-168.xml": 1,
+    "corpus:w3c__not-wf-sa-169.xml": 1,
+    "corpus:w3c__not-wf-sa-170.xml": 1,
+    "corpus:w3c__o-p10fail2.xml": 1,
+    "corpus:w3c__o-p14fail2.xml": 1,
+    "corpus:w3c__o-p15fail1.xml": 1,
+    "corpus:w3c__o-p15fail2.xml": 1,
+    "corpus:w3c__o-p15fail3.xml": 1,
+    "corpus:w3c__o-p66fail1.xml": 1,
+    "corpus:w3c__o-p66fail2.xml": 1,
+    "corpus:w3c__o-p66fail3.xml": 1,
+    "corpus:w3c__o-p66fail4.xml": 1,
+    "corpus:w3c__rmt-ns10-013.xml": 1
+   },
+   "suites": {
+    "corpus:handbuilt__outside-char-ref-zero.xml": 1,
+    "corpus:handbuilt__outside-colon-name.xml": 1,
+    "corpus:handbuilt__outside-comment-double-hyphen.xml": 1,
+    "corpus:handbuilt__outside-unknown-entity.xml": 1,
+    "corpus:w3c__not-wf-sa-006.xml": 1,
+    "corpus:w3c__not-wf-sa-007.xml": 1,
+    "corpus:w3c__not-wf-sa-008.xml": 1,
+    "corpus:w3c__not-wf-sa-009.xml": 1,
+    "corpus:w3c__not-wf-sa-010.xml": 1,
+    "corpus:w3c__not-wf-sa-020.xml": 1,
+    "corpus:w3c__not-wf-sa-021.xml": 1,
+    "corpus:w3c__not-wf-sa-022.xml": 1,
+    "corpus:w3c__not-wf-sa-070.xml": 1,
+    "corpus:w3c__not-wf-sa-072.xml": 1,
+    "corpus:w3c__not-wf-sa-076.xml": 1,
+    "corpus:w3c__not-wf-sa-093.xml": 1,
+    "corpus:w3c__not-wf-sa-097.xml": 1,
+    "corpus:w3c__not-wf-sa-168.xml": 1,
+    "corpus:w3c__not-wf-sa-169.xml": 1,
+    "corpus:w3c__not-wf-sa-170.xml": 1,
+    "corpus:w3c__o-p10fail2.xml": 1,
+    "corpus:w3c__o-p14fail2.xml": 1,
+    "corpus:w3c__o-p15fail1.xml": 1,
+    "corpus:w3c__o-p15fail2.xml": 1,
+    "corpus:w3c__o-p15fail3.xml": 1,
+    "corpus:w3c__o-p66fail1.xml": 1,
+    "corpus:w3c__o-p66fail2.xml": 1,
+    "corpus:w3c__o-p66fail3.xml": 1,
+    "corpus:w3c__o-p66fail4.xml": 1,
+    "corpus:w3c__rmt-ns10-013.xml": 1
+   },
+   "example_hex": "3c613a623a632f3e",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "reject",
+     "detail": "XML syntax error on line 1: expected element name after <"
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 5; Element type \"a:b\" must be followed by either attribute specifications, \">\" or \"/>\"."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "namespace error: Failed to parse QName 'a:b:c' "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "a:b:c",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "reject",
+     "detail": "unknown namespace prefix \"a\""
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "invalid name token at 1:2"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:5 Unexpected token inside qualified name: :"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "a:b:c",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "go-encoding/xml: accepts; pugixml: accepts; rust-quick-xml: accepts; tinyxml2: accepts",
+   "dissent": [
+    [
+     "go-encoding/xml",
+     "accepts"
+    ],
+    [
+     "pugixml",
+     "accepts"
+    ],
+    [
+     "rust-quick-xml",
+     "accepts"
+    ],
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "java-sax",
+    "libxml2",
+    "rust-roxmltree",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 26,
+   "islands": {
+    "None": 24,
+    "comment": 1,
+    "ns": 1
+   },
+   "arms": {
+    "corpus:handbuilt__outside-duplicate-expanded-attribute.xml": 1,
+    "corpus:handbuilt__outside-two-roots.xml": 1,
+    "corpus:w3c__not-wf-sa-032.xml": 1,
+    "corpus:w3c__not-wf-sa-040.xml": 1,
+    "corpus:w3c__not-wf-sa-041.xml": 1,
+    "corpus:w3c__not-wf-sa-044.xml": 1,
+    "corpus:w3c__not-wf-sa-048.xml": 1,
+    "corpus:w3c__not-wf-sa-051.xml": 1,
+    "corpus:w3c__not-wf-sa-052.xml": 1,
+    "corpus:w3c__not-wf-sa-094.xml": 1,
+    "corpus:w3c__not-wf-sa-095.xml": 1,
+    "corpus:w3c__not-wf-sa-096.xml": 1,
+    "corpus:w3c__not-wf-sa-098.xml": 1,
+    "corpus:w3c__not-wf-sa-099.xml": 1,
+    "corpus:w3c__not-wf-sa-105.xml": 1,
+    "corpus:w3c__not-wf-sa-106.xml": 1,
+    "corpus:w3c__not-wf-sa-152.xml": 1,
+    "corpus:w3c__not-wf-sa-171.xml": 1,
+    "corpus:w3c__not-wf-sa-172.xml": 1,
+    "corpus:w3c__o-p23fail2.xml": 1,
+    "corpus:w3c__o-p23fail3.xml": 1,
+    "corpus:w3c__o-p23fail4.xml": 1,
+    "corpus:w3c__o-p27fail1.xml": 1,
+    "corpus:w3c__o-p32fail3.xml": 1,
+    "corpus:w3c__rmt-ns10-016.xml": 1,
+    "corpus:w3c__rmt-ns10-036.xml": 1
+   },
+   "suites": {
+    "corpus:handbuilt__outside-duplicate-expanded-attribute.xml": 1,
+    "corpus:handbuilt__outside-two-roots.xml": 1,
+    "corpus:w3c__not-wf-sa-032.xml": 1,
+    "corpus:w3c__not-wf-sa-040.xml": 1,
+    "corpus:w3c__not-wf-sa-041.xml": 1,
+    "corpus:w3c__not-wf-sa-044.xml": 1,
+    "corpus:w3c__not-wf-sa-048.xml": 1,
+    "corpus:w3c__not-wf-sa-051.xml": 1,
+    "corpus:w3c__not-wf-sa-052.xml": 1,
+    "corpus:w3c__not-wf-sa-094.xml": 1,
+    "corpus:w3c__not-wf-sa-095.xml": 1,
+    "corpus:w3c__not-wf-sa-096.xml": 1,
+    "corpus:w3c__not-wf-sa-098.xml": 1,
+    "corpus:w3c__not-wf-sa-099.xml": 1,
+    "corpus:w3c__not-wf-sa-105.xml": 1,
+    "corpus:w3c__not-wf-sa-106.xml": 1,
+    "corpus:w3c__not-wf-sa-152.xml": 1,
+    "corpus:w3c__not-wf-sa-171.xml": 1,
+    "corpus:w3c__not-wf-sa-172.xml": 1,
+    "corpus:w3c__o-p23fail2.xml": 1,
+    "corpus:w3c__o-p23fail3.xml": 1,
+    "corpus:w3c__o-p23fail4.xml": 1,
+    "corpus:w3c__o-p27fail1.xml": 1,
+    "corpus:w3c__o-p32fail3.xml": 1,
+    "corpus:w3c__rmt-ns10-016.xml": 1,
+    "corpus:w3c__rmt-ns10-036.xml": 1
+   },
+   "example_hex": "3c722f3e3c732f3e",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: junk after document element"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "r",
+        "attributes": [],
+        "children": []
+       },
+       {
+        "element": "s",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 6; The markup in the document following the root element must be well-formed."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "Extra content at the end of the document "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "r",
+        "attributes": [],
+        "children": []
+       },
+       {
+        "element": "s",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "r",
+        "attributes": [],
+        "children": []
+       },
+       {
+        "element": "s",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "unknown token at 1:5"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:5 Unexpected token: <"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "r",
+        "attributes": [],
+        "children": []
+       },
+       {
+        "element": "s",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "go-encoding/xml: accepts; pugixml: accepts; tinyxml2: accepts",
+   "dissent": [
+    [
+     "go-encoding/xml",
+     "accepts"
+    ],
+    [
+     "pugixml",
+     "accepts"
+    ],
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "java-sax",
+    "libxml2",
+    "rust-quick-xml",
+    "rust-roxmltree",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 14,
+   "islands": {
+    "None": 14
+   },
+   "arms": {
+    "corpus:handbuilt__outside-undeclared-prefix.xml": 1,
+    "corpus:w3c__not-wf-sa-147.xml": 1,
+    "corpus:w3c__o-p22fail1.xml": 1,
+    "corpus:w3c__o-p24fail1.xml": 1,
+    "corpus:w3c__o-p24fail2.xml": 1,
+    "corpus:w3c__o-p25fail1.xml": 1,
+    "corpus:w3c__o-p32fail1.xml": 1,
+    "corpus:w3c__o-p32fail2.xml": 1,
+    "corpus:w3c__o-p32fail4.xml": 1,
+    "corpus:w3c__rmt-ns10-014.xml": 1,
+    "corpus:w3c__rmt-ns10-025.xml": 1,
+    "corpus:w3c__rmt-ns10-026.xml": 1,
+    "corpus:w3c__rmt-ns10-029.xml": 1,
+    "corpus:w3c__rmt-ns10-031.xml": 1
+   },
+   "suites": {
+    "corpus:handbuilt__outside-undeclared-prefix.xml": 1,
+    "corpus:w3c__not-wf-sa-147.xml": 1,
+    "corpus:w3c__o-p22fail1.xml": 1,
+    "corpus:w3c__o-p24fail1.xml": 1,
+    "corpus:w3c__o-p24fail2.xml": 1,
+    "corpus:w3c__o-p25fail1.xml": 1,
+    "corpus:w3c__o-p32fail1.xml": 1,
+    "corpus:w3c__o-p32fail2.xml": 1,
+    "corpus:w3c__o-p32fail4.xml": 1,
+    "corpus:w3c__rmt-ns10-014.xml": 1,
+    "corpus:w3c__rmt-ns10-025.xml": 1,
+    "corpus:w3c__rmt-ns10-026.xml": 1,
+    "corpus:w3c__rmt-ns10-029.xml": 1,
+    "corpus:w3c__rmt-ns10-031.xml": 1
+   },
+   "example_hex": "3c703a722f3e",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: unbound prefix"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "{p}r",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 7; The prefix \"p\" for element \"p:r\" is not bound."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "namespace error: Namespace prefix p on r is not defined "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "p:r",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "reject",
+     "detail": "unknown namespace prefix \"p\""
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "an unknown namespace prefix 'p' at 1:2"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:5 Element p:r prefix is unbound"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "p:r",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "rust-quick-xml: accepts",
+   "dissent": [
+    [
+     "rust-quick-xml",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "go-encoding/xml",
+    "java-sax",
+    "libxml2",
+    "pugixml",
+    "rust-roxmltree",
+    "rust-xml-rs",
+    "tinyxml2"
+   ],
+   "majority_kind": "reject",
+   "inputs": 13,
+   "islands": {
+    "child": 2,
+    "pi": 1,
+    "attr": 1,
+    "None": 9
+   },
+   "arms": {
+    "corpus:w3c__not-wf-sa-002.xml": 1,
+    "corpus:w3c__not-wf-sa-003.xml": 1,
+    "corpus:w3c__not-wf-sa-023.xml": 1,
+    "corpus:w3c__not-wf-sa-024.xml": 1,
+    "corpus:w3c__o-p02fail1.xml": 1,
+    "corpus:w3c__o-p03fail1.xml": 1,
+    "corpus:w3c__o-p04fail1.xml": 1,
+    "corpus:w3c__o-p04fail2.xml": 1,
+    "corpus:w3c__o-p04fail3.xml": 1,
+    "corpus:w3c__o-p05fail1.xml": 1,
+    "corpus:w3c__o-p05fail2.xml": 1,
+    "corpus:w3c__o-p05fail3.xml": 1,
+    "corpus:w3c__o-p40fail2.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__not-wf-sa-002.xml": 1,
+    "corpus:w3c__not-wf-sa-003.xml": 1,
+    "corpus:w3c__not-wf-sa-023.xml": 1,
+    "corpus:w3c__not-wf-sa-024.xml": 1,
+    "corpus:w3c__o-p02fail1.xml": 1,
+    "corpus:w3c__o-p03fail1.xml": 1,
+    "corpus:w3c__o-p04fail1.xml": 1,
+    "corpus:w3c__o-p04fail2.xml": 1,
+    "corpus:w3c__o-p04fail3.xml": 1,
+    "corpus:w3c__o-p05fail1.xml": 1,
+    "corpus:w3c__o-p05fail2.xml": 1,
+    "corpus:w3c__o-p05fail3.xml": 1,
+    "corpus:w3c__o-p40fail2.xml": 1
+   },
+   "example_hex": "3c2d412f3e",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "reject",
+     "detail": "XML syntax error on line 1: invalid XML name: -A"
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 2; The markup in the document preceding the root element must be well-formed."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "StartTag: invalid element name "
+    },
+    "pugixml": {
+     "kind": "reject",
+     "detail": "offset 1: Could not determine tag type"
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "-A",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "invalid name token at 1:2"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:3 Unexpected token inside qualified name: -"
+    },
+    "tinyxml2": {
+     "kind": "reject",
+     "detail": "Error=XML_ERROR_PARSING ErrorID=15 (0xf) Line number=1"
+    }
+   }
+  },
+  {
+   "signature": "go-encoding/xml: accepts; pugixml: accepts",
+   "dissent": [
+    [
+     "go-encoding/xml",
+     "accepts"
+    ],
+    [
+     "pugixml",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "java-sax",
+    "libxml2",
+    "rust-quick-xml",
+    "rust-roxmltree",
+    "rust-xml-rs",
+    "tinyxml2"
+   ],
+   "majority_kind": "reject",
+   "inputs": 10,
+   "islands": {
+    "attr": 3,
+    "pi": 1,
+    "None": 2,
+    "text": 1,
+    "child": 2,
+    "ns": 1
+   },
+   "arms": {
+    "corpus:handbuilt__outside-duplicate-attribute.xml": 1,
+    "corpus:handbuilt__outside-pi-target-xml.xml": 1,
+    "corpus:w3c__not-wf-sa-038.xml": 1,
+    "corpus:w3c__not-wf-sa-148.xml": 1,
+    "corpus:w3c__not-wf-sa-150.xml": 1,
+    "corpus:w3c__not-wf-sa-151.xml": 1,
+    "corpus:w3c__o-p01fail1.xml": 1,
+    "corpus:w3c__o-p01fail2.xml": 1,
+    "corpus:w3c__o-p44fail5.xml": 1,
+    "corpus:w3c__rmt-ns10-035.xml": 1
+   },
+   "suites": {
+    "corpus:handbuilt__outside-duplicate-attribute.xml": 1,
+    "corpus:handbuilt__outside-pi-target-xml.xml": 1,
+    "corpus:w3c__not-wf-sa-038.xml": 1,
+    "corpus:w3c__not-wf-sa-148.xml": 1,
+    "corpus:w3c__not-wf-sa-150.xml": 1,
+    "corpus:w3c__not-wf-sa-151.xml": 1,
+    "corpus:w3c__o-p01fail1.xml": 1,
+    "corpus:w3c__o-p01fail2.xml": 1,
+    "corpus:w3c__o-p44fail5.xml": 1,
+    "corpus:w3c__rmt-ns10-035.xml": 1
+   },
+   "example_hex": "3c7220613d22312220613d2232222f3e",
+   "example_island": "attr",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: duplicate attribute"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "r",
+        "attributes": [
+         [
+          "a",
+          "1"
+         ],
+         [
+          "a",
+          "2"
+         ]
+        ],
+        "children": []
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 17; Attribute \"a\" was already specified for element \"r\"."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "Attribute a redefined "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "r",
+        "attributes": [
+         [
+          "a",
+          "1"
+         ],
+         [
+          "a",
+          "2"
+         ]
+        ],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "reject",
+     "detail": "position 8: duplicated attribute, previous declaration at position 2"
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "attribute 'a' at 1:10 is already defined"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:10 Attribute 'a' is redefined"
+    },
+    "tinyxml2": {
+     "kind": "reject",
+     "detail": "Error=XML_ERROR_PARSING_ATTRIBUTE ErrorID=7 (0x7) Line number=1: XMLElement name=r"
+    }
+   }
+  },
+  {
+   "signature": "tinyxml2: accepts",
+   "dissent": [
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "go-encoding/xml",
+    "java-sax",
+    "libxml2",
+    "pugixml",
+    "rust-quick-xml",
+    "rust-roxmltree",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 8,
+   "islands": {
+    "None": 8
+   },
+   "arms": {
+    "corpus:w3c__not-wf-sa-018.xml": 1,
+    "corpus:w3c__not-wf-sa-042.xml": 1,
+    "corpus:w3c__not-wf-sa-108.xml": 1,
+    "corpus:w3c__not-wf-sa-112.xml": 1,
+    "corpus:w3c__o-p18fail1.xml": 1,
+    "corpus:w3c__o-p18fail2.xml": 1,
+    "corpus:w3c__o-p40fail4.xml": 1,
+    "corpus:w3c__o-p44fail1.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__not-wf-sa-018.xml": 1,
+    "corpus:w3c__not-wf-sa-042.xml": 1,
+    "corpus:w3c__not-wf-sa-108.xml": 1,
+    "corpus:w3c__not-wf-sa-112.xml": 1,
+    "corpus:w3c__o-p18fail1.xml": 1,
+    "corpus:w3c__o-p18fail2.xml": 1,
+    "corpus:w3c__o-p40fail4.xml": 1,
+    "corpus:w3c__o-p44fail1.xml": 1
+   },
+   "example_hex": "3c20646f632f3e",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "reject",
+     "detail": "XML syntax error on line 1: expected element name after <"
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 2; The markup in the document preceding the root element must be well-formed."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "StartTag: invalid element name "
+    },
+    "pugixml": {
+     "kind": "reject",
+     "detail": "offset 1: Could not determine tag type"
+    },
+    "rust-quick-xml": {
+     "kind": "reject",
+     "detail": "position 4: attribute key must be directly followed by `=` or space"
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "invalid name token at 1:2"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:3 Qualified name is invalid: "
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "go-encoding/xml: accepts; pugixml: accepts; rust-roxmltree: accepts; tinyxml2: accepts",
+   "dissent": [
+    [
+     "go-encoding/xml",
+     "accepts"
+    ],
+    [
+     "pugixml",
+     "accepts"
+    ],
+    [
+     "rust-roxmltree",
+     "accepts"
+    ],
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "java-sax",
+    "libxml2",
+    "rust-quick-xml",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 7,
+   "islands": {
+    "ns": 3,
+    "None": 3,
+    "text": 1
+   },
+   "arms": {
+    "corpus:cpython__c14n-20_out_inC14N3_c14nPrefix.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsDefault_c14nPrefix.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsRedecl_c14nPrefix.xml": 1,
+    "corpus:w3c__o-p16fail1.xml": 1,
+    "corpus:w3c__o-p66fail6.xml": 1,
+    "corpus:w3c__rmt-ns10-023.xml": 1,
+    "corpus:w3c__rmt-ns10-032.xml": 1
+   },
+   "suites": {
+    "corpus:cpython__c14n-20_out_inC14N3_c14nPrefix.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsDefault_c14nPrefix.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsRedecl_c14nPrefix.xml": 1,
+    "corpus:w3c__o-p16fail1.xml": 1,
+    "corpus:w3c__o-p66fail6.xml": 1,
+    "corpus:w3c__rmt-ns10-023.xml": 1,
+    "corpus:w3c__rmt-ns10-032.xml": 1
+   },
+   "example_hex": "3c646f633e262378643830323b262378646330323b3c2f646f633e",
+   "example_island": "text",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: reference to invalid character number"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": [
+         {
+          "text": "\ufffd\ufffd"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 14; Character reference \"&#xd802\" is an invalid XML character."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "xmlParseCharRef: invalid xmlChar value 56322 "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": [
+         {
+          "text": "\udced\udca0\udc82\udced\udcb0\udc82"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "reject",
+     "detail": "invalid character reference: `55298` is not a valid codepoint"
+    },
+    "rust-roxmltree": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": [
+         {
+          "text": "\ufffd\ufffd"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:13 Invalid character U+D802"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": [
+         {
+          "text": "\udced\udca0\udc82\udced\udcb0\udc82"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "go-encoding/xml: accepts; pugixml: accepts; rust-quick-xml: accepts",
+   "dissent": [
+    [
+     "go-encoding/xml",
+     "accepts"
+    ],
+    [
+     "pugixml",
+     "accepts"
+    ],
+    [
+     "rust-quick-xml",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "java-sax",
+    "libxml2",
+    "rust-roxmltree",
+    "rust-xml-rs",
+    "tinyxml2"
+   ],
+   "majority_kind": "reject",
+   "inputs": 6,
+   "islands": {
+    "None": 5,
+    "pi": 1
+   },
+   "arms": {
+    "corpus:handbuilt__outside-text-after-root.xml": 1,
+    "corpus:w3c__not-wf-sa-031.xml": 1,
+    "corpus:w3c__not-wf-sa-036.xml": 1,
+    "corpus:w3c__not-wf-sa-037.xml": 1,
+    "corpus:w3c__not-wf-sa-043.xml": 1,
+    "corpus:w3c__o-p01fail3.xml": 1
+   },
+   "suites": {
+    "corpus:handbuilt__outside-text-after-root.xml": 1,
+    "corpus:w3c__not-wf-sa-031.xml": 1,
+    "corpus:w3c__not-wf-sa-036.xml": 1,
+    "corpus:w3c__not-wf-sa-037.xml": 1,
+    "corpus:w3c__not-wf-sa-043.xml": 1,
+    "corpus:w3c__o-p01fail3.xml": 1
+   },
+   "example_hex": "3c722f3e74657874",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: junk after document element"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "r",
+        "attributes": [],
+        "children": []
+       },
+       {
+        "text": "text"
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 5; Content is not allowed in trailing section."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "Extra content at the end of the document "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "r",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "r",
+        "attributes": [],
+        "children": []
+       },
+       {
+        "text": "text"
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "unknown token at 1:5"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:5 Unexpected characters outside the root element: t"
+    },
+    "tinyxml2": {
+     "kind": "reject",
+     "detail": "Error=XML_ERROR_PARSING_TEXT ErrorID=8 (0x8) Line number=1"
+    }
+   }
+  },
+  {
+   "signature": "pugixml: accepts; rust-quick-xml: accepts; rust-roxmltree: accepts; tinyxml2: accepts",
+   "dissent": [
+    [
+     "pugixml",
+     "accepts"
+    ],
+    [
+     "rust-quick-xml",
+     "accepts"
+    ],
+    [
+     "rust-roxmltree",
+     "accepts"
+    ],
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "go-encoding/xml",
+    "java-sax",
+    "libxml2",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 6,
+   "islands": {
+    "None": 6
+   },
+   "arms": {
+    "corpus:w3c__encoding01.xml": 1,
+    "corpus:w3c__not-wf-sa-101.xml": 1,
+    "corpus:w3c__not-wf-sa-102.xml": 1,
+    "corpus:w3c__o-p26fail1.xml": 1,
+    "corpus:w3c__o-p26fail2.xml": 1,
+    "corpus:w3c__rmt-e2e-61.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__encoding01.xml": 1,
+    "corpus:w3c__not-wf-sa-101.xml": 1,
+    "corpus:w3c__not-wf-sa-102.xml": 1,
+    "corpus:w3c__o-p26fail1.xml": 1,
+    "corpus:w3c__o-p26fail2.xml": 1,
+    "corpus:w3c__rmt-e2e-61.xml": 1
+   },
+   "example_hex": "3c3f786d6c2076657273696f6e3d22312e303f223f3e0d0a3c646f632f3e0d0a",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: XML declaration not well-formed"
+    },
+    "go-encoding/xml": {
+     "kind": "reject",
+     "detail": "xml: unsupported version \"1.0?\"; only version 1.0 is supported"
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 21; XML version \"1.0?\" is not supported, only XML 1.0 is supported."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "parsing XML declaration: '?>' expected "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:21 Invalid XML version: 1.0?"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "pugixml: accepts; rust-roxmltree: accepts; tinyxml2: accepts",
+   "dissent": [
+    [
+     "pugixml",
+     "accepts"
+    ],
+    [
+     "rust-roxmltree",
+     "accepts"
+    ],
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "go-encoding/xml",
+    "java-sax",
+    "libxml2",
+    "rust-quick-xml",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 5,
+   "islands": {
+    "None": 5
+   },
+   "arms": {
+    "corpus:w3c__encoding02.xml": 1,
+    "corpus:w3c__encoding03.xml": 1,
+    "corpus:w3c__encoding04.xml": 1,
+    "corpus:w3c__encoding05.xml": 1,
+    "corpus:w3c__encoding06.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__encoding02.xml": 1,
+    "corpus:w3c__encoding03.xml": 1,
+    "corpus:w3c__encoding04.xml": 1,
+    "corpus:w3c__encoding05.xml": 1,
+    "corpus:w3c__encoding06.xml": 1
+   },
+   "example_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d22612f62223f3e0a3c726f6f742f3e0a0a",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: XML declaration not well-formed"
+    },
+    "go-encoding/xml": {
+     "kind": "reject",
+     "detail": "xml: opening charset \"a/b\": no reader for charset \"a/b\""
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 37; Invalid encoding name \"a/b\"."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "parsing XML declaration: '?>' expected "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "root",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "reject",
+     "detail": "unsupported encoding \"a/b\""
+    },
+    "rust-roxmltree": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "root",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:35 Unsupported encoding: a/b"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "root",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "tinyxml2: structure",
+   "dissent": [
+    [
+     "tinyxml2",
+     "structure"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "go-encoding/xml",
+    "java-sax",
+    "libxml2",
+    "pugixml",
+    "rust-quick-xml",
+    "rust-roxmltree",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "ok",
+   "inputs": 5,
+   "islands": {
+    "None": 5
+   },
+   "arms": {
+    "corpus:cpython__c14n-20_inNsXml.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsXml_c14nDefault.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsXml_c14nPrefix.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsXml_c14nPrefixQname.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsXml_c14nQname.xml": 1
+   },
+   "suites": {
+    "corpus:cpython__c14n-20_inNsXml.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsXml_c14nDefault.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsXml_c14nPrefix.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsXml_c14nPrefixQname.xml": 1,
+    "corpus:cpython__c14n-20_out_inNsXml_c14nQname.xml": 1
+   },
+   "example_hex": "3c666f6f20786d6c6e733d22687474703a2f2f7a302220786d6c3a69643d223233223e0a20203c62617220786d6c6e733a7873693d22687474703a2f2f7777772e77332e6f72672f323030312f584d4c536368656d612d696e7374616e636522207873693a747970653d227873643a737472696e67223e646174613c2f6261723e0a3c2f666f6f3e",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "{http://z0}foo",
+        "attributes": [
+         [
+          "{http://www.w3.org/XML/1998/namespace}id",
+          "23"
+         ]
+        ],
+        "children": [
+         {
+          "text": "\n  "
+         },
+         {
+          "element": "{http://z0}bar",
+          "attributes": [
+           [
+            "{http://www.w3.org/2001/XMLSchema-instance}type",
+            "xsd:string"
+           ]
+          ],
+          "children": [
+           {
+            "text": "data"
+           }
+          ]
+         },
+         {
+          "text": "\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "{http://z0}foo",
+        "attributes": [
+         [
+          "{http://www.w3.org/XML/1998/namespace}id",
+          "23"
+         ]
+        ],
+        "children": [
+         {
+          "text": "\n  "
+         },
+         {
+          "element": "{http://z0}bar",
+          "attributes": [
+           [
+            "{http://www.w3.org/2001/XMLSchema-instance}type",
+            "xsd:string"
+           ]
+          ],
+          "children": [
+           {
+            "text": "data"
+           }
+          ]
+         },
+         {
+          "text": "\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "{http://z0}foo",
+        "attributes": [
+         [
+          "{http://www.w3.org/XML/1998/namespace}id",
+          "23"
+         ]
+        ],
+        "children": [
+         {
+          "text": "\n  "
+         },
+         {
+          "element": "{http://z0}bar",
+          "attributes": [
+           [
+            "{http://www.w3.org/2001/XMLSchema-instance}type",
+            "xsd:string"
+           ]
+          ],
+          "children": [
+           {
+            "text": "data"
+           }
+          ]
+         },
+         {
+          "text": "\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "libxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "{http://z0}foo",
+        "attributes": [
+         [
+          "{http://www.w3.org/XML/1998/namespace}id",
+          "23"
+         ]
+        ],
+        "children": [
+         {
+          "text": "\n  "
+         },
+         {
+          "element": "{http://z0}bar",
+          "attributes": [
+           [
+            "{http://www.w3.org/2001/XMLSchema-instance}type",
+            "xsd:string"
+           ]
+          ],
+          "children": [
+           {
+            "text": "data"
+           }
+          ]
+         },
+         {
+          "text": "\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "{http://z0}foo",
+        "attributes": [
+         [
+          "{http://www.w3.org/XML/1998/namespace}id",
+          "23"
+         ]
+        ],
+        "children": [
+         {
+          "text": "\n  "
+         },
+         {
+          "element": "{http://z0}bar",
+          "attributes": [
+           [
+            "{http://www.w3.org/2001/XMLSchema-instance}type",
+            "xsd:string"
+           ]
+          ],
+          "children": [
+           {
+            "text": "data"
+           }
+          ]
+         },
+         {
+          "text": "\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "{http://z0}foo",
+        "attributes": [
+         [
+          "{http://www.w3.org/XML/1998/namespace}id",
+          "23"
+         ]
+        ],
+        "children": [
+         {
+          "text": "\n  "
+         },
+         {
+          "element": "{http://z0}bar",
+          "attributes": [
+           [
+            "{http://www.w3.org/2001/XMLSchema-instance}type",
+            "xsd:string"
+           ]
+          ],
+          "children": [
+           {
+            "text": "data"
+           }
+          ]
+         },
+         {
+          "text": "\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "{http://z0}foo",
+        "attributes": [
+         [
+          "{http://www.w3.org/XML/1998/namespace}id",
+          "23"
+         ]
+        ],
+        "children": [
+         {
+          "text": "\n  "
+         },
+         {
+          "element": "{http://z0}bar",
+          "attributes": [
+           [
+            "{http://www.w3.org/2001/XMLSchema-instance}type",
+            "xsd:string"
+           ]
+          ],
+          "children": [
+           {
+            "text": "data"
+           }
+          ]
+         },
+         {
+          "text": "\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "rust-xml-rs": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "{http://z0}foo",
+        "attributes": [
+         [
+          "{http://www.w3.org/XML/1998/namespace}id",
+          "23"
+         ]
+        ],
+        "children": [
+         {
+          "text": "\n  "
+         },
+         {
+          "element": "{http://z0}bar",
+          "attributes": [
+           [
+            "{http://www.w3.org/2001/XMLSchema-instance}type",
+            "xsd:string"
+           ]
+          ],
+          "children": [
+           {
+            "text": "data"
+           }
+          ]
+         },
+         {
+          "text": "\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "{http://z0}foo",
+        "attributes": [
+         [
+          "{http://www.w3.org/XML/1998/namespace}id",
+          "23"
+         ]
+        ],
+        "children": [
+         {
+          "element": "{http://z0}bar",
+          "attributes": [
+           [
+            "{http://www.w3.org/2001/XMLSchema-instance}type",
+            "xsd:string"
+           ]
+          ],
+          "children": [
+           {
+            "text": "data"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "expat: reject; java-sax: reject; libxml2: reject; pugixml: document structure; rust-xml-rs: reject (tie)",
+   "dissent": [
+    [
+     "expat",
+     "reject"
+    ],
+    [
+     "java-sax",
+     "reject"
+    ],
+    [
+     "libxml2",
+     "reject"
+    ],
+    [
+     "pugixml",
+     "document structure"
+    ],
+    [
+     "rust-xml-rs",
+     "reject"
+    ]
+   ],
+   "majority": [
+    "go-encoding/xml",
+    "rust-quick-xml",
+    "rust-roxmltree",
+    "tinyxml2"
+   ],
+   "majority_kind": "ok",
+   "inputs": 3,
+   "islands": {
+    "None": 3
+   },
+   "arms": {
+    "corpus:w3c__not-wf-sa-154.xml": 1,
+    "corpus:w3c__not-wf-sa-155.xml": 1,
+    "corpus:w3c__o-p23fail1.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__not-wf-sa-154.xml": 1,
+    "corpus:w3c__not-wf-sa-155.xml": 1,
+    "corpus:w3c__o-p23fail1.xml": 1
+   },
+   "example_hex": "3c3f584d4c2076657273696f6e3d22312e30223f3e0d0a3c646f632f3e0d0a",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "pi": [
+         "XML",
+         "version=\"1.0\""
+        ]
+       },
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 6; The processing instruction target matching \"[xX][mM][lL]\" is not allowed."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "Invalid PI name "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "pi": [
+         "XML",
+         "version=\"1.0\""
+        ]
+       },
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "pi": [
+         "XML",
+         "version=\"1.0\""
+        ]
+       },
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:6 Invalid processing instruction: <?XML The XML spec only allows \"<?xml\" at the very beginning of the file, with no whitespace, comments, or any elements before it"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "pi": [
+         "XML",
+         "version=\"1.0\""
+        ]
+       },
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "go-encoding/xml: accepts; rust-quick-xml: accepts; tinyxml2: accepts",
+   "dissent": [
+    [
+     "go-encoding/xml",
+     "accepts"
+    ],
+    [
+     "rust-quick-xml",
+     "accepts"
+    ],
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "java-sax",
+    "libxml2",
+    "pugixml",
+    "rust-roxmltree",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 3,
+   "islands": {
+    "None": 1,
+    "attr": 2
+   },
+   "arms": {
+    "corpus:w3c__ibm-not-wf-P28-ibm28n05.xml.xml": 1,
+    "corpus:w3c__o-p40fail1.xml": 1,
+    "corpus:w3c__o-p44fail4.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__ibm-not-wf-P28-ibm28n05.xml.xml": 1,
+    "corpus:w3c__o-p40fail1.xml": 1,
+    "corpus:w3c__o-p44fail4.xml": 1
+   },
+   "example_hex": "3c646f63206174743d2276616c22617474323d2276616c32222f3e",
+   "example_island": "attr",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [
+         [
+          "att",
+          "val"
+         ],
+         [
+          "att2",
+          "val2"
+         ]
+        ],
+        "children": []
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 15; Element type \"doc\" must be followed by either attribute specifications, \">\" or \"/>\"."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "Couldn't find end of Start Tag doc line 1 "
+    },
+    "pugixml": {
+     "kind": "reject",
+     "detail": "offset 14: Error parsing element attribute"
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [
+         [
+          "att",
+          "val"
+         ],
+         [
+          "att2",
+          "val2"
+         ]
+        ],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "expected a whitespace not 'a' at 1:15"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:15 Unexpected token inside opening tag: a"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [
+         [
+          "att",
+          "val"
+         ],
+         [
+          "att2",
+          "val2"
+         ]
+        ],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "expat: reject; java-sax: reject; libxml2: reject; rust-xml-rs: reject",
+   "dissent": [
+    [
+     "expat",
+     "reject"
+    ],
+    [
+     "java-sax",
+     "reject"
+    ],
+    [
+     "libxml2",
+     "reject"
+    ],
+    [
+     "rust-xml-rs",
+     "reject"
+    ]
+   ],
+   "majority": [
+    "go-encoding/xml",
+    "pugixml",
+    "rust-quick-xml",
+    "rust-roxmltree",
+    "tinyxml2"
+   ],
+   "majority_kind": "ok",
+   "inputs": 2,
+   "islands": {
+    "None": 2
+   },
+   "arms": {
+    "corpus:w3c__not-wf-sa-100.xml": 1,
+    "corpus:w3c__o-p32fail5.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__not-wf-sa-100.xml": 1,
+    "corpus:w3c__o-p32fail5.xml": 1
+   },
+   "example_hex": "3c3f786d6c2076657273696f6e3d22312e3022207374616e64616c6f6e653d22594553223f3e0d0a3c646f632f3e0d0a",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: XML declaration not well-formed"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 37; The standalone document declaration value must be \"yes\" or \"no\", not \"YES\"."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "parsing XML declaration: '?>' expected "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:36 Invalid standalone declaration value: YES"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "go-encoding/xml: accepts; pugixml: accepts; rust-quick-xml: accepts; rust-roxmltree: accepts",
+   "dissent": [
+    [
+     "go-encoding/xml",
+     "accepts"
+    ],
+    [
+     "pugixml",
+     "accepts"
+    ],
+    [
+     "rust-quick-xml",
+     "accepts"
+    ],
+    [
+     "rust-roxmltree",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "java-sax",
+    "libxml2",
+    "rust-xml-rs",
+    "tinyxml2"
+   ],
+   "majority_kind": "reject",
+   "inputs": 2,
+   "islands": {
+    "None": 2
+   },
+   "arms": {
+    "corpus:w3c__not-wf-sa-156.xml": 1,
+    "corpus:w3c__not-wf-sa-157.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__not-wf-sa-156.xml": 1,
+    "corpus:w3c__not-wf-sa-157.xml": 1
+   },
+   "example_hex": "3c646f633e0d0a3c3f786d4c3f3e0d0a3c2f646f633e0d0a",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 2: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": [
+         {
+          "text": "\n"
+         },
+         {
+          "pi": [
+           "xmL",
+           ""
+          ]
+         },
+         {
+          "text": "\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 2; columnNumber: 6; The processing instruction target matching \"[xX][mM][lL]\" is not allowed."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "Invalid PI name "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": [
+         {
+          "text": "\n\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": [
+         {
+          "text": "\n"
+         },
+         {
+          "pi": [
+           "xmL",
+           ""
+          ]
+         },
+         {
+          "text": "\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": [
+         {
+          "text": "\n"
+         },
+         {
+          "pi": [
+           "xmL",
+           ""
+          ]
+         },
+         {
+          "text": "\n"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "2:6 Invalid processing instruction: <?xmL The XML spec only allows \"<?xml\" at the very beginning of the file, with no whitespace, comments, or any elements before it"
+    },
+    "tinyxml2": {
+     "kind": "reject",
+     "detail": "Error=XML_ERROR_PARSING_DECLARATION ErrorID=11 (0xb) Line number=2: XMLDeclaration value=xmL"
+    }
+   }
+  },
+  {
+   "signature": "go-encoding/xml: accepts; pugixml: accepts; rust-xml-rs: accepts; tinyxml2: accepts",
+   "dissent": [
+    [
+     "go-encoding/xml",
+     "accepts"
+    ],
+    [
+     "pugixml",
+     "accepts"
+    ],
+    [
+     "rust-xml-rs",
+     "accepts"
+    ],
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "java-sax",
+    "libxml2",
+    "rust-quick-xml",
+    "rust-roxmltree"
+   ],
+   "majority_kind": "reject",
+   "inputs": 2,
+   "islands": {
+    "None": 2
+   },
+   "arms": {
+    "corpus:w3c__rmt-ns10-030.xml": 1,
+    "corpus:w3c__rmt-ns10-033.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__rmt-ns10-030.xml": 1,
+    "corpus:w3c__rmt-ns10-033.xml": 1
+   },
+   "example_hex": "3c3f786d6c2076657273696f6e3d22312e30223f3e0a3c212d2d20526573657276656420707265666978657320616e64206e616d657370616365733a2062696e64696e6720616e6f74686572207072656669780a2020202020746f2074686520786d6c6e73206e616d657370616365202d2d3e0a3c666f6f20786d6c6e733a796d6c6e733d22687474703a2f2f7777772e77332e6f72672f323030302f786d6c6e732f222f3e0a",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 4: prefix must not be bound to one of the reserved namespace names"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Reserved prefixes and namespaces: binding another prefix\n     to the xmlns namespace "
+       },
+       {
+        "element": "foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 4; columnNumber: 49; The prefix \"xmlns\" cannot be bound to any namespace explicitly; neither can the namespace for \"xmlns\" be bound to any prefix explicitly."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "namespace error: reuse of the xmlns namespace name is forbidden "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Reserved prefixes and namespaces: binding another prefix\n     to the xmlns namespace "
+       },
+       {
+        "element": "foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "reject",
+     "detail": "the namespace prefix 'ymlns' cannot be bound to 'http://www.w3.org/2000/xmlns/'"
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "the 'xmlns' URI is used at 4:6, but it must not be declared"
+    },
+    "rust-xml-rs": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Reserved prefixes and namespaces: binding another prefix\n     to the xmlns namespace "
+       },
+       {
+        "element": "foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Reserved prefixes and namespaces: binding another prefix\n     to the xmlns namespace "
+       },
+       {
+        "element": "foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "rust-quick-xml: accepts; tinyxml2: accepts",
+   "dissent": [
+    [
+     "rust-quick-xml",
+     "accepts"
+    ],
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "go-encoding/xml",
+    "java-sax",
+    "libxml2",
+    "pugixml",
+    "rust-roxmltree",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 2,
+   "islands": {
+    "text": 1,
+    "None": 1
+   },
+   "arms": {
+    "corpus:w3c__not-wf-sa-034.xml": 1,
+    "corpus:w3c__o-p16fail2.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__not-wf-sa-034.xml": 1,
+    "corpus:w3c__o-p16fail2.xml": 1
+   },
+   "example_hex": "3c3f3f3e0d0a3c646f632f3e",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "reject",
+     "detail": "XML syntax error on line 1: expected target name after <?"
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 3; The processing instruction must begin with the name of the target."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "xmlParsePI : no target name "
+    },
+    "pugixml": {
+     "kind": "reject",
+     "detail": "offset 2: Error parsing document declaration/processing instruction"
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "pi": [
+         "",
+         ""
+        ]
+       },
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "invalid name token at 1:3"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:3 Encountered processing instruction without a name"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "pi": [
+         "",
+         ""
+        ]
+       },
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "expat: reject; libxml2: reject; rust-quick-xml: reject; rust-roxmltree: element name; rust-xml-rs: reject (tie)",
+   "dissent": [
+    [
+     "expat",
+     "reject"
+    ],
+    [
+     "libxml2",
+     "reject"
+    ],
+    [
+     "rust-quick-xml",
+     "reject"
+    ],
+    [
+     "rust-roxmltree",
+     "element name"
+    ],
+    [
+     "rust-xml-rs",
+     "reject"
+    ]
+   ],
+   "majority": [
+    "go-encoding/xml",
+    "java-sax",
+    "pugixml",
+    "tinyxml2"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:w3c__rmt-ns10-015.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__rmt-ns10-015.xml": 1
+   },
+   "example_hex": "3c3f786d6c2076657273696f6e3d22312e30223f3e0a3c212d2d2042616420514e616d652073796e7461783a20636f6c6f6e206174207374617274202d2d3e0a3c3a666f6f202f3e0a",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 3: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Bad QName syntax: colon at start "
+       },
+       {
+        "element": ":foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Bad QName syntax: colon at start "
+       },
+       {
+        "element": ":foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "namespace error: Failed to parse QName ':foo' "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Bad QName syntax: colon at start "
+       },
+       {
+        "element": ":foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "reject",
+     "detail": "unknown namespace prefix \"\""
+    },
+    "rust-roxmltree": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Bad QName syntax: colon at start "
+       },
+       {
+        "element": "foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "3:3 Unexpected token inside qualified name: :"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Bad QName syntax: colon at start "
+       },
+       {
+        "element": ":foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "expat: reject; libxml2: reject; tinyxml2: reject",
+   "dissent": [
+    [
+     "expat",
+     "reject"
+    ],
+    [
+     "libxml2",
+     "reject"
+    ],
+    [
+     "tinyxml2",
+     "reject"
+    ]
+   ],
+   "majority": [
+    "go-encoding/xml",
+    "java-sax",
+    "pugixml",
+    "rust-quick-xml",
+    "rust-roxmltree",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:w3c__rmt-ns10-042.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__rmt-ns10-042.xml": 1
+   },
+   "example_hex": "3c3f786d6c2076657273696f6e3d22312e30223f3e0a3c212d2d20436f6c6f6e20696e205049206e616d65202d2d3e0a3c3f613a6220626f6775733f3e0a3c666f6f2f3e0a",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 3: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Colon in PI name "
+       },
+       {
+        "pi": [
+         "a:b",
+         "bogus"
+        ]
+       },
+       {
+        "element": "foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Colon in PI name "
+       },
+       {
+        "pi": [
+         "a:b",
+         "bogus"
+        ]
+       },
+       {
+        "element": "foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "namespace error: colons are forbidden from PI names 'a:b' "
+    },
+    "pugixml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Colon in PI name "
+       },
+       {
+        "pi": [
+         "a:b",
+         "bogus"
+        ]
+       },
+       {
+        "element": "foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Colon in PI name "
+       },
+       {
+        "pi": [
+         "a:b",
+         "bogus"
+        ]
+       },
+       {
+        "element": "foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Colon in PI name "
+       },
+       {
+        "pi": [
+         "a:b",
+         "bogus"
+        ]
+       },
+       {
+        "element": "foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-xml-rs": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "comment": " Colon in PI name "
+       },
+       {
+        "pi": [
+         "a:b",
+         "bogus"
+        ]
+       },
+       {
+        "element": "foo",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "tinyxml2": {
+     "kind": "reject",
+     "detail": "Error=XML_ERROR_PARSING_DECLARATION ErrorID=11 (0xb) Line number=3: XMLDeclaration value=a:b bogus"
+    }
+   }
+  },
+  {
+   "signature": "go-encoding/xml: accepts; rust-quick-xml: accepts",
+   "dissent": [
+    [
+     "go-encoding/xml",
+     "accepts"
+    ],
+    [
+     "rust-quick-xml",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "java-sax",
+    "libxml2",
+    "pugixml",
+    "rust-roxmltree",
+    "rust-xml-rs",
+    "tinyxml2"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:w3c__o-p39fail3.xml": 1,
+    "corpus:w3c__not-wf-sa-050.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__o-p39fail3.xml": 1,
+    "corpus:w3c__not-wf-sa-050.xml": 1
+   },
+   "example_hex": "",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: no element found"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": []
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Premature end of file."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "Document is empty "
+    },
+    "pugixml": {
+     "kind": "reject",
+     "detail": "offset 0: No document element found"
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": []
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "the document does not have a root node"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:1 Unexpected end of stream: no root element found"
+    },
+    "tinyxml2": {
+     "kind": "reject",
+     "detail": "Error=XML_ERROR_EMPTY_DOCUMENT ErrorID=13 (0xd) Line number=0"
+    }
+   }
+  },
+  {
+   "signature": "go-encoding/xml: accepts; rust-quick-xml: accepts; rust-roxmltree: accepts; tinyxml2: accepts",
+   "dissent": [
+    [
+     "go-encoding/xml",
+     "accepts"
+    ],
+    [
+     "rust-quick-xml",
+     "accepts"
+    ],
+    [
+     "rust-roxmltree",
+     "accepts"
+    ],
+    [
+     "tinyxml2",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "java-sax",
+    "libxml2",
+    "pugixml",
+    "rust-xml-rs"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:w3c__o-p16fail3.xml": 1
+   },
+   "suites": {
+    "corpus:w3c__o-p16fail3.xml": 1
+   },
+   "example_hex": "3c3f70697461726765742b2b2b3f3e0d0a3c646f632f3e0d0a",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "pi": [
+         "pitarget",
+         "+++"
+        ]
+       },
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "java-sax": {
+     "kind": "reject",
+     "detail": "org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 11; White space is required between the processing instruction target and data."
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "ParsePI: PI pitarget space expected "
+    },
+    "pugixml": {
+     "kind": "reject",
+     "detail": "offset 11: Error parsing document declaration/processing instruction"
+    },
+    "rust-quick-xml": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "pi": [
+         "pitarget+++",
+         ""
+        ]
+       },
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-roxmltree": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "pi": [
+         "pitarget",
+         "+++"
+        ]
+       },
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:11 Unexpected token inside processing instruction: <?pitarget+"
+    },
+    "tinyxml2": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "pi": [
+         "pitarget+++",
+         ""
+        ]
+       },
+       {
+        "element": "doc",
+        "attributes": [],
+        "children": []
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "java-sax: accepts",
+   "dissent": [
+    [
+     "java-sax",
+     "accepts"
+    ]
+   ],
+   "majority": [
+    "expat",
+    "go-encoding/xml",
+    "libxml2",
+    "pugixml",
+    "rust-quick-xml",
+    "rust-roxmltree",
+    "rust-xml-rs",
+    "tinyxml2"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:libxml2__ebcdic_566012.xml": 1
+   },
+   "suites": {
+    "corpus:libxml2__ebcdic_566012.xml": 1
+   },
+   "example_hex": "4c6fa7949340a58599a28996957e7ff14bf07f4085958396848995877e7fc9c2d460f1f1f4f17f406f6e254ca385a2a34081a3a3997e7f4ae05a7f40616e25",
+   "example_island": "None",
+   "example_outcomes": {
+    "expat": {
+     "kind": "reject",
+     "detail": "line 1: not well-formed (invalid token)"
+    },
+    "go-encoding/xml": {
+     "kind": "reject",
+     "detail": "XML syntax error on line 1: invalid UTF-8"
+    },
+    "java-sax": {
+     "kind": "ok",
+     "value": {
+      "doc": [
+       {
+        "element": "test",
+        "attributes": [
+         [
+          "attr",
+          "\u00c4\u00d6\u00dc"
+         ]
+        ],
+        "children": []
+       }
+      ]
+     }
+    },
+    "libxml2": {
+     "kind": "reject",
+     "detail": "Unsupported encoding: detecting EBCDIC  "
+    },
+    "pugixml": {
+     "kind": "reject",
+     "detail": "offset 63: No document element found"
+    },
+    "rust-quick-xml": {
+     "kind": "reject",
+     "detail": "cannot decode input using UTF-8"
+    },
+    "rust-roxmltree": {
+     "kind": "reject",
+     "detail": "input is not UTF-8: invalid utf-8 sequence of 1 bytes from index 2"
+    },
+    "rust-xml-rs": {
+     "kind": "reject",
+     "detail": "1:1 Unexpected characters outside the root element: L"
+    },
+    "tinyxml2": {
+     "kind": "reject",
+     "detail": "Error=XML_ERROR_PARSING_TEXT ErrorID=8 (0x8) Line number=1"
+    }
+   }
+  }
+ ],
+ "inputs_per_arm": {
+  "corpus:cpython__c14n-20_inNsXml.xml": 1,
+  "corpus:cpython__c14n-20_out_inC14N3_c14nPrefix.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsDefault_c14nPrefix.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsRedecl_c14nPrefix.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nDefault.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nPrefix.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nPrefixQname.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nQname.xml": 1,
+  "corpus:handbuilt__outside-char-ref-zero.xml": 1,
+  "corpus:handbuilt__outside-colon-name.xml": 1,
+  "corpus:handbuilt__outside-comment-double-hyphen.xml": 1,
+  "corpus:handbuilt__outside-duplicate-attribute.xml": 1,
+  "corpus:handbuilt__outside-duplicate-expanded-attribute.xml": 1,
+  "corpus:handbuilt__outside-lt-in-attribute.xml": 1,
+  "corpus:handbuilt__outside-mismatched-tag.xml": 1,
+  "corpus:handbuilt__outside-pi-target-xml.xml": 1,
+  "corpus:handbuilt__outside-text-after-root.xml": 1,
+  "corpus:handbuilt__outside-two-roots.xml": 1,
+  "corpus:handbuilt__outside-undeclared-prefix.xml": 1,
+  "corpus:handbuilt__outside-unknown-entity.xml": 1,
+  "corpus:libxml2__ebcdic_566012.xml": 1,
+  "corpus:w3c__element00.xml": 1,
+  "corpus:w3c__element01.xml": 1,
+  "corpus:w3c__encoding01.xml": 1,
+  "corpus:w3c__encoding02.xml": 1,
+  "corpus:w3c__encoding03.xml": 1,
+  "corpus:w3c__encoding04.xml": 1,
+  "corpus:w3c__encoding05.xml": 1,
+  "corpus:w3c__encoding06.xml": 1,
+  "corpus:w3c__hst-lhs-009.xml": 1,
+  "corpus:w3c__ibm-not-wf-P28-ibm28n05.xml.xml": 1,
+  "corpus:w3c__ibm-not-wf-P28-ibm28n08.xml.xml": 1,
+  "corpus:w3c__not-wf-sa-001.xml": 1,
+  "corpus:w3c__not-wf-sa-002.xml": 1,
+  "corpus:w3c__not-wf-sa-003.xml": 1,
+  "corpus:w3c__not-wf-sa-004.xml": 1,
+  "corpus:w3c__not-wf-sa-005.xml": 1,
+  "corpus:w3c__not-wf-sa-006.xml": 1,
+  "corpus:w3c__not-wf-sa-007.xml": 1,
+  "corpus:w3c__not-wf-sa-008.xml": 1,
+  "corpus:w3c__not-wf-sa-009.xml": 1,
+  "corpus:w3c__not-wf-sa-010.xml": 1,
+  "corpus:w3c__not-wf-sa-011.xml": 1,
+  "corpus:w3c__not-wf-sa-012.xml": 1,
+  "corpus:w3c__not-wf-sa-013.xml": 1,
+  "corpus:w3c__not-wf-sa-014.xml": 1,
+  "corpus:w3c__not-wf-sa-015.xml": 1,
+  "corpus:w3c__not-wf-sa-016.xml": 1,
+  "corpus:w3c__not-wf-sa-017.xml": 1,
+  "corpus:w3c__not-wf-sa-018.xml": 1,
+  "corpus:w3c__not-wf-sa-019.xml": 1,
+  "corpus:w3c__not-wf-sa-020.xml": 1,
+  "corpus:w3c__not-wf-sa-021.xml": 1,
+  "corpus:w3c__not-wf-sa-022.xml": 1,
+  "corpus:w3c__not-wf-sa-023.xml": 1,
+  "corpus:w3c__not-wf-sa-024.xml": 1,
+  "corpus:w3c__not-wf-sa-025.xml": 1,
+  "corpus:w3c__not-wf-sa-026.xml": 1,
+  "corpus:w3c__not-wf-sa-027.xml": 1,
+  "corpus:w3c__not-wf-sa-028.xml": 1,
+  "corpus:w3c__not-wf-sa-029.xml": 1,
+  "corpus:w3c__not-wf-sa-030.xml": 1,
+  "corpus:w3c__not-wf-sa-031.xml": 1,
+  "corpus:w3c__not-wf-sa-032.xml": 1,
+  "corpus:w3c__not-wf-sa-033.xml": 1,
+  "corpus:w3c__not-wf-sa-034.xml": 1,
+  "corpus:w3c__not-wf-sa-035.xml": 1,
+  "corpus:w3c__not-wf-sa-036.xml": 1,
+  "corpus:w3c__not-wf-sa-037.xml": 1,
+  "corpus:w3c__not-wf-sa-038.xml": 1,
+  "corpus:w3c__not-wf-sa-039.xml": 1,
+  "corpus:w3c__not-wf-sa-040.xml": 1,
+  "corpus:w3c__not-wf-sa-041.xml": 1,
+  "corpus:w3c__not-wf-sa-042.xml": 1,
+  "corpus:w3c__not-wf-sa-043.xml": 1,
+  "corpus:w3c__not-wf-sa-044.xml": 1,
+  "corpus:w3c__not-wf-sa-045.xml": 1,
+  "corpus:w3c__not-wf-sa-046.xml": 1,
+  "corpus:w3c__not-wf-sa-047.xml": 1,
+  "corpus:w3c__not-wf-sa-048.xml": 1,
+  "corpus:w3c__not-wf-sa-049.xml": 1,
+  "corpus:w3c__o-p39fail3.xml": 1,
+  "corpus:w3c__not-wf-sa-050.xml": 1,
+  "corpus:w3c__not-wf-sa-051.xml": 1,
+  "corpus:w3c__not-wf-sa-052.xml": 1,
+  "corpus:w3c__not-wf-sa-053.xml": 1,
+  "corpus:w3c__not-wf-sa-070.xml": 1,
+  "corpus:w3c__not-wf-sa-072.xml": 1,
+  "corpus:w3c__not-wf-sa-076.xml": 1,
+  "corpus:w3c__not-wf-sa-093.xml": 1,
+  "corpus:w3c__not-wf-sa-094.xml": 1,
+  "corpus:w3c__not-wf-sa-095.xml": 1,
+  "corpus:w3c__not-wf-sa-096.xml": 1,
+  "corpus:w3c__not-wf-sa-097.xml": 1,
+  "corpus:w3c__not-wf-sa-098.xml": 1,
+  "corpus:w3c__not-wf-sa-099.xml": 1,
+  "corpus:w3c__not-wf-sa-100.xml": 1,
+  "corpus:w3c__not-wf-sa-101.xml": 1,
+  "corpus:w3c__not-wf-sa-102.xml": 1,
+  "corpus:w3c__not-wf-sa-105.xml": 1,
+  "corpus:w3c__not-wf-sa-106.xml": 1,
+  "corpus:w3c__not-wf-sa-108.xml": 1,
+  "corpus:w3c__not-wf-sa-112.xml": 1,
+  "corpus:w3c__not-wf-sa-147.xml": 1,
+  "corpus:w3c__not-wf-sa-148.xml": 1,
+  "corpus:w3c__not-wf-sa-150.xml": 1,
+  "corpus:w3c__not-wf-sa-151.xml": 1,
+  "corpus:w3c__not-wf-sa-152.xml": 1,
+  "corpus:w3c__not-wf-sa-154.xml": 1,
+  "corpus:w3c__not-wf-sa-155.xml": 1,
+  "corpus:w3c__not-wf-sa-156.xml": 1,
+  "corpus:w3c__not-wf-sa-157.xml": 1,
+  "corpus:w3c__not-wf-sa-166.xml": 1,
+  "corpus:w3c__not-wf-sa-167.xml": 1,
+  "corpus:w3c__not-wf-sa-168.xml": 1,
+  "corpus:w3c__not-wf-sa-169.xml": 1,
+  "corpus:w3c__not-wf-sa-170.xml": 1,
+  "corpus:w3c__not-wf-sa-171.xml": 1,
+  "corpus:w3c__not-wf-sa-172.xml": 1,
+  "corpus:w3c__not-wf-sa-173.xml": 1,
+  "corpus:w3c__not-wf-sa-174.xml": 1,
+  "corpus:w3c__o-p01fail1.xml": 1,
+  "corpus:w3c__o-p01fail2.xml": 1,
+  "corpus:w3c__o-p01fail3.xml": 1,
+  "corpus:w3c__o-p01fail4.xml": 1,
+  "corpus:w3c__o-p02fail1.xml": 1,
+  "corpus:w3c__o-p02fail10.xml": 1,
+  "corpus:w3c__o-p02fail11.xml": 1,
+  "corpus:w3c__o-p02fail12.xml": 1,
+  "corpus:w3c__o-p02fail13.xml": 1,
+  "corpus:w3c__o-p02fail14.xml": 1,
+  "corpus:w3c__o-p02fail15.xml": 1,
+  "corpus:w3c__o-p02fail16.xml": 1,
+  "corpus:w3c__o-p02fail17.xml": 1,
+  "corpus:w3c__o-p02fail18.xml": 1,
+  "corpus:w3c__o-p02fail19.xml": 1,
+  "corpus:w3c__o-p02fail2.xml": 1,
+  "corpus:w3c__o-p02fail20.xml": 1,
+  "corpus:w3c__o-p02fail21.xml": 1,
+  "corpus:w3c__o-p02fail22.xml": 1,
+  "corpus:w3c__o-p02fail23.xml": 1,
+  "corpus:w3c__o-p02fail24.xml": 1,
+  "corpus:w3c__o-p02fail25.xml": 1,
+  "corpus:w3c__o-p02fail26.xml": 1,
+  "corpus:w3c__o-p02fail27.xml": 1,
+  "corpus:w3c__o-p02fail28.xml": 1,
+  "corpus:w3c__o-p02fail29.xml": 1,
+  "corpus:w3c__o-p02fail3.xml": 1,
+  "corpus:w3c__o-p02fail30.xml": 1,
+  "corpus:w3c__o-p02fail31.xml": 1,
+  "corpus:w3c__o-p02fail4.xml": 1,
+  "corpus:w3c__o-p02fail5.xml": 1,
+  "corpus:w3c__o-p02fail6.xml": 1,
+  "corpus:w3c__o-p02fail7.xml": 1,
+  "corpus:w3c__o-p02fail8.xml": 1,
+  "corpus:w3c__o-p02fail9.xml": 1,
+  "corpus:w3c__o-p03fail1.xml": 1,
+  "corpus:w3c__o-p03fail10.xml": 1,
+  "corpus:w3c__o-p03fail11.xml": 1,
+  "corpus:w3c__o-p03fail12.xml": 1,
+  "corpus:w3c__o-p03fail13.xml": 1,
+  "corpus:w3c__o-p03fail14.xml": 1,
+  "corpus:w3c__o-p03fail15.xml": 1,
+  "corpus:w3c__o-p03fail16.xml": 1,
+  "corpus:w3c__o-p03fail17.xml": 1,
+  "corpus:w3c__o-p03fail18.xml": 1,
+  "corpus:w3c__o-p03fail19.xml": 1,
+  "corpus:w3c__o-p03fail2.xml": 1,
+  "corpus:w3c__o-p03fail20.xml": 1,
+  "corpus:w3c__o-p03fail21.xml": 1,
+  "corpus:w3c__o-p03fail22.xml": 1,
+  "corpus:w3c__o-p03fail23.xml": 1,
+  "corpus:w3c__o-p03fail24.xml": 1,
+  "corpus:w3c__o-p03fail25.xml": 1,
+  "corpus:w3c__o-p03fail26.xml": 1,
+  "corpus:w3c__o-p03fail27.xml": 1,
+  "corpus:w3c__o-p03fail28.xml": 1,
+  "corpus:w3c__o-p03fail29.xml": 1,
+  "corpus:w3c__o-p03fail3.xml": 1,
+  "corpus:w3c__o-p03fail4.xml": 1,
+  "corpus:w3c__o-p03fail5.xml": 1,
+  "corpus:w3c__o-p03fail7.xml": 1,
+  "corpus:w3c__o-p03fail8.xml": 1,
+  "corpus:w3c__o-p03fail9.xml": 1,
+  "corpus:w3c__o-p04fail1.xml": 1,
+  "corpus:w3c__o-p04fail2.xml": 1,
+  "corpus:w3c__o-p04fail3.xml": 1,
+  "corpus:w3c__o-p05fail1.xml": 1,
+  "corpus:w3c__o-p05fail2.xml": 1,
+  "corpus:w3c__o-p05fail3.xml": 1,
+  "corpus:w3c__o-p05fail4.xml": 1,
+  "corpus:w3c__o-p05fail5.xml": 1,
+  "corpus:w3c__o-p10fail1.xml": 1,
+  "corpus:w3c__o-p10fail2.xml": 1,
+  "corpus:w3c__o-p10fail3.xml": 1,
+  "corpus:w3c__o-p14fail1.xml": 1,
+  "corpus:w3c__o-p14fail2.xml": 1,
+  "corpus:w3c__o-p14fail3.xml": 1,
+  "corpus:w3c__o-p15fail1.xml": 1,
+  "corpus:w3c__o-p15fail2.xml": 1,
+  "corpus:w3c__o-p15fail3.xml": 1,
+  "corpus:w3c__o-p16fail1.xml": 1,
+  "corpus:w3c__o-p16fail2.xml": 1,
+  "corpus:w3c__o-p16fail3.xml": 1,
+  "corpus:w3c__o-p18fail1.xml": 1,
+  "corpus:w3c__o-p18fail2.xml": 1,
+  "corpus:w3c__o-p18fail3.xml": 1,
+  "corpus:w3c__o-p22fail1.xml": 1,
+  "corpus:w3c__o-p23fail1.xml": 1,
+  "corpus:w3c__o-p23fail2.xml": 1,
+  "corpus:w3c__o-p23fail3.xml": 1,
+  "corpus:w3c__o-p23fail4.xml": 1,
+  "corpus:w3c__o-p23fail5.xml": 1,
+  "corpus:w3c__o-p24fail1.xml": 1,
+  "corpus:w3c__o-p24fail2.xml": 1,
+  "corpus:w3c__o-p25fail1.xml": 1,
+  "corpus:w3c__o-p26fail1.xml": 1,
+  "corpus:w3c__o-p26fail2.xml": 1,
+  "corpus:w3c__o-p27fail1.xml": 1,
+  "corpus:w3c__o-p32fail1.xml": 1,
+  "corpus:w3c__o-p32fail2.xml": 1,
+  "corpus:w3c__o-p32fail3.xml": 1,
+  "corpus:w3c__o-p32fail4.xml": 1,
+  "corpus:w3c__o-p32fail5.xml": 1,
+  "corpus:w3c__o-p39fail1.xml": 1,
+  "corpus:w3c__o-p39fail2.xml": 1,
+  "corpus:w3c__o-p39fail4.xml": 1,
+  "corpus:w3c__o-p40fail1.xml": 1,
+  "corpus:w3c__o-p40fail2.xml": 1,
+  "corpus:w3c__o-p40fail3.xml": 1,
+  "corpus:w3c__o-p40fail4.xml": 1,
+  "corpus:w3c__o-p41fail3.xml": 1,
+  "corpus:w3c__o-p42fail1.xml": 1,
+  "corpus:w3c__o-p42fail2.xml": 1,
+  "corpus:w3c__o-p42fail3.xml": 1,
+  "corpus:w3c__o-p44fail1.xml": 1,
+  "corpus:w3c__o-p44fail2.xml": 1,
+  "corpus:w3c__o-p44fail3.xml": 1,
+  "corpus:w3c__o-p44fail4.xml": 1,
+  "corpus:w3c__o-p44fail5.xml": 1,
+  "corpus:w3c__o-p66fail1.xml": 1,
+  "corpus:w3c__o-p66fail2.xml": 1,
+  "corpus:w3c__o-p66fail3.xml": 1,
+  "corpus:w3c__o-p66fail4.xml": 1,
+  "corpus:w3c__o-p66fail5.xml": 1,
+  "corpus:w3c__o-p66fail6.xml": 1,
+  "corpus:w3c__rmt-e2e-61.xml": 1,
+  "corpus:w3c__rmt-ns10-013.xml": 1,
+  "corpus:w3c__rmt-ns10-014.xml": 1,
+  "corpus:w3c__rmt-ns10-015.xml": 1,
+  "corpus:w3c__rmt-ns10-016.xml": 1,
+  "corpus:w3c__rmt-ns10-023.xml": 1,
+  "corpus:w3c__rmt-ns10-025.xml": 1,
+  "corpus:w3c__rmt-ns10-026.xml": 1,
+  "corpus:w3c__rmt-ns10-029.xml": 1,
+  "corpus:w3c__rmt-ns10-030.xml": 1,
+  "corpus:w3c__rmt-ns10-031.xml": 1,
+  "corpus:w3c__rmt-ns10-032.xml": 1,
+  "corpus:w3c__rmt-ns10-033.xml": 1,
+  "corpus:w3c__rmt-ns10-035.xml": 1,
+  "corpus:w3c__rmt-ns10-036.xml": 1,
+  "corpus:w3c__rmt-ns10-042.xml": 1
+ },
+ "inputs_per_suite": {
+  "corpus:cpython__c14n-20_inNsXml.xml": 1,
+  "corpus:cpython__c14n-20_out_inC14N3_c14nPrefix.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsDefault_c14nPrefix.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsRedecl_c14nPrefix.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nDefault.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nPrefix.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nPrefixQname.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nQname.xml": 1,
+  "corpus:handbuilt__outside-char-ref-zero.xml": 1,
+  "corpus:handbuilt__outside-colon-name.xml": 1,
+  "corpus:handbuilt__outside-comment-double-hyphen.xml": 1,
+  "corpus:handbuilt__outside-duplicate-attribute.xml": 1,
+  "corpus:handbuilt__outside-duplicate-expanded-attribute.xml": 1,
+  "corpus:handbuilt__outside-lt-in-attribute.xml": 1,
+  "corpus:handbuilt__outside-mismatched-tag.xml": 1,
+  "corpus:handbuilt__outside-pi-target-xml.xml": 1,
+  "corpus:handbuilt__outside-text-after-root.xml": 1,
+  "corpus:handbuilt__outside-two-roots.xml": 1,
+  "corpus:handbuilt__outside-undeclared-prefix.xml": 1,
+  "corpus:handbuilt__outside-unknown-entity.xml": 1,
+  "corpus:libxml2__ebcdic_566012.xml": 1,
+  "corpus:w3c__element00.xml": 1,
+  "corpus:w3c__element01.xml": 1,
+  "corpus:w3c__encoding01.xml": 1,
+  "corpus:w3c__encoding02.xml": 1,
+  "corpus:w3c__encoding03.xml": 1,
+  "corpus:w3c__encoding04.xml": 1,
+  "corpus:w3c__encoding05.xml": 1,
+  "corpus:w3c__encoding06.xml": 1,
+  "corpus:w3c__hst-lhs-009.xml": 1,
+  "corpus:w3c__ibm-not-wf-P28-ibm28n05.xml.xml": 1,
+  "corpus:w3c__ibm-not-wf-P28-ibm28n08.xml.xml": 1,
+  "corpus:w3c__not-wf-sa-001.xml": 1,
+  "corpus:w3c__not-wf-sa-002.xml": 1,
+  "corpus:w3c__not-wf-sa-003.xml": 1,
+  "corpus:w3c__not-wf-sa-004.xml": 1,
+  "corpus:w3c__not-wf-sa-005.xml": 1,
+  "corpus:w3c__not-wf-sa-006.xml": 1,
+  "corpus:w3c__not-wf-sa-007.xml": 1,
+  "corpus:w3c__not-wf-sa-008.xml": 1,
+  "corpus:w3c__not-wf-sa-009.xml": 1,
+  "corpus:w3c__not-wf-sa-010.xml": 1,
+  "corpus:w3c__not-wf-sa-011.xml": 1,
+  "corpus:w3c__not-wf-sa-012.xml": 1,
+  "corpus:w3c__not-wf-sa-013.xml": 1,
+  "corpus:w3c__not-wf-sa-014.xml": 1,
+  "corpus:w3c__not-wf-sa-015.xml": 1,
+  "corpus:w3c__not-wf-sa-016.xml": 1,
+  "corpus:w3c__not-wf-sa-017.xml": 1,
+  "corpus:w3c__not-wf-sa-018.xml": 1,
+  "corpus:w3c__not-wf-sa-019.xml": 1,
+  "corpus:w3c__not-wf-sa-020.xml": 1,
+  "corpus:w3c__not-wf-sa-021.xml": 1,
+  "corpus:w3c__not-wf-sa-022.xml": 1,
+  "corpus:w3c__not-wf-sa-023.xml": 1,
+  "corpus:w3c__not-wf-sa-024.xml": 1,
+  "corpus:w3c__not-wf-sa-025.xml": 1,
+  "corpus:w3c__not-wf-sa-026.xml": 1,
+  "corpus:w3c__not-wf-sa-027.xml": 1,
+  "corpus:w3c__not-wf-sa-028.xml": 1,
+  "corpus:w3c__not-wf-sa-029.xml": 1,
+  "corpus:w3c__not-wf-sa-030.xml": 1,
+  "corpus:w3c__not-wf-sa-031.xml": 1,
+  "corpus:w3c__not-wf-sa-032.xml": 1,
+  "corpus:w3c__not-wf-sa-033.xml": 1,
+  "corpus:w3c__not-wf-sa-034.xml": 1,
+  "corpus:w3c__not-wf-sa-035.xml": 1,
+  "corpus:w3c__not-wf-sa-036.xml": 1,
+  "corpus:w3c__not-wf-sa-037.xml": 1,
+  "corpus:w3c__not-wf-sa-038.xml": 1,
+  "corpus:w3c__not-wf-sa-039.xml": 1,
+  "corpus:w3c__not-wf-sa-040.xml": 1,
+  "corpus:w3c__not-wf-sa-041.xml": 1,
+  "corpus:w3c__not-wf-sa-042.xml": 1,
+  "corpus:w3c__not-wf-sa-043.xml": 1,
+  "corpus:w3c__not-wf-sa-044.xml": 1,
+  "corpus:w3c__not-wf-sa-045.xml": 1,
+  "corpus:w3c__not-wf-sa-046.xml": 1,
+  "corpus:w3c__not-wf-sa-047.xml": 1,
+  "corpus:w3c__not-wf-sa-048.xml": 1,
+  "corpus:w3c__not-wf-sa-049.xml": 1,
+  "corpus:w3c__o-p39fail3.xml": 1,
+  "corpus:w3c__not-wf-sa-050.xml": 1,
+  "corpus:w3c__not-wf-sa-051.xml": 1,
+  "corpus:w3c__not-wf-sa-052.xml": 1,
+  "corpus:w3c__not-wf-sa-053.xml": 1,
+  "corpus:w3c__not-wf-sa-070.xml": 1,
+  "corpus:w3c__not-wf-sa-072.xml": 1,
+  "corpus:w3c__not-wf-sa-076.xml": 1,
+  "corpus:w3c__not-wf-sa-093.xml": 1,
+  "corpus:w3c__not-wf-sa-094.xml": 1,
+  "corpus:w3c__not-wf-sa-095.xml": 1,
+  "corpus:w3c__not-wf-sa-096.xml": 1,
+  "corpus:w3c__not-wf-sa-097.xml": 1,
+  "corpus:w3c__not-wf-sa-098.xml": 1,
+  "corpus:w3c__not-wf-sa-099.xml": 1,
+  "corpus:w3c__not-wf-sa-100.xml": 1,
+  "corpus:w3c__not-wf-sa-101.xml": 1,
+  "corpus:w3c__not-wf-sa-102.xml": 1,
+  "corpus:w3c__not-wf-sa-105.xml": 1,
+  "corpus:w3c__not-wf-sa-106.xml": 1,
+  "corpus:w3c__not-wf-sa-108.xml": 1,
+  "corpus:w3c__not-wf-sa-112.xml": 1,
+  "corpus:w3c__not-wf-sa-147.xml": 1,
+  "corpus:w3c__not-wf-sa-148.xml": 1,
+  "corpus:w3c__not-wf-sa-150.xml": 1,
+  "corpus:w3c__not-wf-sa-151.xml": 1,
+  "corpus:w3c__not-wf-sa-152.xml": 1,
+  "corpus:w3c__not-wf-sa-154.xml": 1,
+  "corpus:w3c__not-wf-sa-155.xml": 1,
+  "corpus:w3c__not-wf-sa-156.xml": 1,
+  "corpus:w3c__not-wf-sa-157.xml": 1,
+  "corpus:w3c__not-wf-sa-166.xml": 1,
+  "corpus:w3c__not-wf-sa-167.xml": 1,
+  "corpus:w3c__not-wf-sa-168.xml": 1,
+  "corpus:w3c__not-wf-sa-169.xml": 1,
+  "corpus:w3c__not-wf-sa-170.xml": 1,
+  "corpus:w3c__not-wf-sa-171.xml": 1,
+  "corpus:w3c__not-wf-sa-172.xml": 1,
+  "corpus:w3c__not-wf-sa-173.xml": 1,
+  "corpus:w3c__not-wf-sa-174.xml": 1,
+  "corpus:w3c__o-p01fail1.xml": 1,
+  "corpus:w3c__o-p01fail2.xml": 1,
+  "corpus:w3c__o-p01fail3.xml": 1,
+  "corpus:w3c__o-p01fail4.xml": 1,
+  "corpus:w3c__o-p02fail1.xml": 1,
+  "corpus:w3c__o-p02fail10.xml": 1,
+  "corpus:w3c__o-p02fail11.xml": 1,
+  "corpus:w3c__o-p02fail12.xml": 1,
+  "corpus:w3c__o-p02fail13.xml": 1,
+  "corpus:w3c__o-p02fail14.xml": 1,
+  "corpus:w3c__o-p02fail15.xml": 1,
+  "corpus:w3c__o-p02fail16.xml": 1,
+  "corpus:w3c__o-p02fail17.xml": 1,
+  "corpus:w3c__o-p02fail18.xml": 1,
+  "corpus:w3c__o-p02fail19.xml": 1,
+  "corpus:w3c__o-p02fail2.xml": 1,
+  "corpus:w3c__o-p02fail20.xml": 1,
+  "corpus:w3c__o-p02fail21.xml": 1,
+  "corpus:w3c__o-p02fail22.xml": 1,
+  "corpus:w3c__o-p02fail23.xml": 1,
+  "corpus:w3c__o-p02fail24.xml": 1,
+  "corpus:w3c__o-p02fail25.xml": 1,
+  "corpus:w3c__o-p02fail26.xml": 1,
+  "corpus:w3c__o-p02fail27.xml": 1,
+  "corpus:w3c__o-p02fail28.xml": 1,
+  "corpus:w3c__o-p02fail29.xml": 1,
+  "corpus:w3c__o-p02fail3.xml": 1,
+  "corpus:w3c__o-p02fail30.xml": 1,
+  "corpus:w3c__o-p02fail31.xml": 1,
+  "corpus:w3c__o-p02fail4.xml": 1,
+  "corpus:w3c__o-p02fail5.xml": 1,
+  "corpus:w3c__o-p02fail6.xml": 1,
+  "corpus:w3c__o-p02fail7.xml": 1,
+  "corpus:w3c__o-p02fail8.xml": 1,
+  "corpus:w3c__o-p02fail9.xml": 1,
+  "corpus:w3c__o-p03fail1.xml": 1,
+  "corpus:w3c__o-p03fail10.xml": 1,
+  "corpus:w3c__o-p03fail11.xml": 1,
+  "corpus:w3c__o-p03fail12.xml": 1,
+  "corpus:w3c__o-p03fail13.xml": 1,
+  "corpus:w3c__o-p03fail14.xml": 1,
+  "corpus:w3c__o-p03fail15.xml": 1,
+  "corpus:w3c__o-p03fail16.xml": 1,
+  "corpus:w3c__o-p03fail17.xml": 1,
+  "corpus:w3c__o-p03fail18.xml": 1,
+  "corpus:w3c__o-p03fail19.xml": 1,
+  "corpus:w3c__o-p03fail2.xml": 1,
+  "corpus:w3c__o-p03fail20.xml": 1,
+  "corpus:w3c__o-p03fail21.xml": 1,
+  "corpus:w3c__o-p03fail22.xml": 1,
+  "corpus:w3c__o-p03fail23.xml": 1,
+  "corpus:w3c__o-p03fail24.xml": 1,
+  "corpus:w3c__o-p03fail25.xml": 1,
+  "corpus:w3c__o-p03fail26.xml": 1,
+  "corpus:w3c__o-p03fail27.xml": 1,
+  "corpus:w3c__o-p03fail28.xml": 1,
+  "corpus:w3c__o-p03fail29.xml": 1,
+  "corpus:w3c__o-p03fail3.xml": 1,
+  "corpus:w3c__o-p03fail4.xml": 1,
+  "corpus:w3c__o-p03fail5.xml": 1,
+  "corpus:w3c__o-p03fail7.xml": 1,
+  "corpus:w3c__o-p03fail8.xml": 1,
+  "corpus:w3c__o-p03fail9.xml": 1,
+  "corpus:w3c__o-p04fail1.xml": 1,
+  "corpus:w3c__o-p04fail2.xml": 1,
+  "corpus:w3c__o-p04fail3.xml": 1,
+  "corpus:w3c__o-p05fail1.xml": 1,
+  "corpus:w3c__o-p05fail2.xml": 1,
+  "corpus:w3c__o-p05fail3.xml": 1,
+  "corpus:w3c__o-p05fail4.xml": 1,
+  "corpus:w3c__o-p05fail5.xml": 1,
+  "corpus:w3c__o-p10fail1.xml": 1,
+  "corpus:w3c__o-p10fail2.xml": 1,
+  "corpus:w3c__o-p10fail3.xml": 1,
+  "corpus:w3c__o-p14fail1.xml": 1,
+  "corpus:w3c__o-p14fail2.xml": 1,
+  "corpus:w3c__o-p14fail3.xml": 1,
+  "corpus:w3c__o-p15fail1.xml": 1,
+  "corpus:w3c__o-p15fail2.xml": 1,
+  "corpus:w3c__o-p15fail3.xml": 1,
+  "corpus:w3c__o-p16fail1.xml": 1,
+  "corpus:w3c__o-p16fail2.xml": 1,
+  "corpus:w3c__o-p16fail3.xml": 1,
+  "corpus:w3c__o-p18fail1.xml": 1,
+  "corpus:w3c__o-p18fail2.xml": 1,
+  "corpus:w3c__o-p18fail3.xml": 1,
+  "corpus:w3c__o-p22fail1.xml": 1,
+  "corpus:w3c__o-p23fail1.xml": 1,
+  "corpus:w3c__o-p23fail2.xml": 1,
+  "corpus:w3c__o-p23fail3.xml": 1,
+  "corpus:w3c__o-p23fail4.xml": 1,
+  "corpus:w3c__o-p23fail5.xml": 1,
+  "corpus:w3c__o-p24fail1.xml": 1,
+  "corpus:w3c__o-p24fail2.xml": 1,
+  "corpus:w3c__o-p25fail1.xml": 1,
+  "corpus:w3c__o-p26fail1.xml": 1,
+  "corpus:w3c__o-p26fail2.xml": 1,
+  "corpus:w3c__o-p27fail1.xml": 1,
+  "corpus:w3c__o-p32fail1.xml": 1,
+  "corpus:w3c__o-p32fail2.xml": 1,
+  "corpus:w3c__o-p32fail3.xml": 1,
+  "corpus:w3c__o-p32fail4.xml": 1,
+  "corpus:w3c__o-p32fail5.xml": 1,
+  "corpus:w3c__o-p39fail1.xml": 1,
+  "corpus:w3c__o-p39fail2.xml": 1,
+  "corpus:w3c__o-p39fail4.xml": 1,
+  "corpus:w3c__o-p40fail1.xml": 1,
+  "corpus:w3c__o-p40fail2.xml": 1,
+  "corpus:w3c__o-p40fail3.xml": 1,
+  "corpus:w3c__o-p40fail4.xml": 1,
+  "corpus:w3c__o-p41fail3.xml": 1,
+  "corpus:w3c__o-p42fail1.xml": 1,
+  "corpus:w3c__o-p42fail2.xml": 1,
+  "corpus:w3c__o-p42fail3.xml": 1,
+  "corpus:w3c__o-p44fail1.xml": 1,
+  "corpus:w3c__o-p44fail2.xml": 1,
+  "corpus:w3c__o-p44fail3.xml": 1,
+  "corpus:w3c__o-p44fail4.xml": 1,
+  "corpus:w3c__o-p44fail5.xml": 1,
+  "corpus:w3c__o-p66fail1.xml": 1,
+  "corpus:w3c__o-p66fail2.xml": 1,
+  "corpus:w3c__o-p66fail3.xml": 1,
+  "corpus:w3c__o-p66fail4.xml": 1,
+  "corpus:w3c__o-p66fail5.xml": 1,
+  "corpus:w3c__o-p66fail6.xml": 1,
+  "corpus:w3c__rmt-e2e-61.xml": 1,
+  "corpus:w3c__rmt-ns10-013.xml": 1,
+  "corpus:w3c__rmt-ns10-014.xml": 1,
+  "corpus:w3c__rmt-ns10-015.xml": 1,
+  "corpus:w3c__rmt-ns10-016.xml": 1,
+  "corpus:w3c__rmt-ns10-023.xml": 1,
+  "corpus:w3c__rmt-ns10-025.xml": 1,
+  "corpus:w3c__rmt-ns10-026.xml": 1,
+  "corpus:w3c__rmt-ns10-029.xml": 1,
+  "corpus:w3c__rmt-ns10-030.xml": 1,
+  "corpus:w3c__rmt-ns10-031.xml": 1,
+  "corpus:w3c__rmt-ns10-032.xml": 1,
+  "corpus:w3c__rmt-ns10-033.xml": 1,
+  "corpus:w3c__rmt-ns10-035.xml": 1,
+  "corpus:w3c__rmt-ns10-036.xml": 1,
+  "corpus:w3c__rmt-ns10-042.xml": 1
+ },
+ "disagreeing_per_arm": {
+  "corpus:w3c__o-p39fail3.xml": 1,
+  "corpus:w3c__not-wf-sa-050.xml": 1,
+  "corpus:w3c__rmt-ns10-032.xml": 1,
+  "corpus:handbuilt__outside-comment-double-hyphen.xml": 1,
+  "corpus:w3c__o-p02fail4.xml": 1,
+  "corpus:w3c__o-p04fail2.xml": 1,
+  "corpus:w3c__o-p02fail28.xml": 1,
+  "corpus:w3c__o-p05fail5.xml": 1,
+  "corpus:w3c__rmt-ns10-025.xml": 1,
+  "corpus:w3c__not-wf-sa-096.xml": 1,
+  "corpus:w3c__not-wf-sa-026.xml": 1,
+  "corpus:w3c__not-wf-sa-014.xml": 1,
+  "corpus:w3c__o-p03fail9.xml": 1,
+  "corpus:w3c__o-p01fail1.xml": 1,
+  "corpus:w3c__o-p18fail2.xml": 1,
+  "corpus:w3c__o-p05fail2.xml": 1,
+  "corpus:w3c__o-p40fail1.xml": 1,
+  "corpus:w3c__not-wf-sa-172.xml": 1,
+  "corpus:w3c__o-p03fail16.xml": 1,
+  "corpus:handbuilt__outside-lt-in-attribute.xml": 1,
+  "corpus:w3c__o-p02fail18.xml": 1,
+  "corpus:w3c__not-wf-sa-051.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nPrefix.xml": 1,
+  "corpus:w3c__o-p02fail6.xml": 1,
+  "corpus:w3c__o-p15fail1.xml": 1,
+  "corpus:w3c__not-wf-sa-169.xml": 1,
+  "corpus:w3c__not-wf-sa-171.xml": 1,
+  "corpus:w3c__o-p15fail3.xml": 1,
+  "corpus:w3c__not-wf-sa-006.xml": 1,
+  "corpus:w3c__not-wf-sa-003.xml": 1,
+  "corpus:w3c__not-wf-sa-094.xml": 1,
+  "corpus:w3c__o-p04fail3.xml": 1,
+  "corpus:w3c__o-p03fail1.xml": 1,
+  "corpus:w3c__not-wf-sa-112.xml": 1,
+  "corpus:w3c__not-wf-sa-170.xml": 1,
+  "corpus:w3c__o-p02fail30.xml": 1,
+  "corpus:w3c__o-p02fail31.xml": 1,
+  "corpus:w3c__o-p02fail23.xml": 1,
+  "corpus:w3c__ibm-not-wf-P28-ibm28n05.xml.xml": 1,
+  "corpus:w3c__not-wf-sa-101.xml": 1,
+  "corpus:cpython__c14n-20_out_inC14N3_c14nPrefix.xml": 1,
+  "corpus:w3c__o-p14fail3.xml": 1,
+  "corpus:w3c__o-p24fail1.xml": 1,
+  "corpus:w3c__rmt-ns10-013.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nQname.xml": 1,
+  "corpus:handbuilt__outside-char-ref-zero.xml": 1,
+  "corpus:w3c__o-p66fail1.xml": 1,
+  "corpus:w3c__o-p04fail1.xml": 1,
+  "corpus:w3c__rmt-ns10-033.xml": 1,
+  "corpus:w3c__o-p03fail5.xml": 1,
+  "corpus:w3c__o-p03fail17.xml": 1,
+  "corpus:w3c__o-p03fail25.xml": 1,
+  "corpus:w3c__o-p18fail3.xml": 1,
+  "corpus:w3c__not-wf-sa-029.xml": 1,
+  "corpus:w3c__o-p03fail4.xml": 1,
+  "corpus:w3c__o-p16fail2.xml": 1,
+  "corpus:handbuilt__outside-text-after-root.xml": 1,
+  "corpus:w3c__o-p02fail29.xml": 1,
+  "corpus:w3c__o-p40fail2.xml": 1,
+  "corpus:w3c__o-p02fail7.xml": 1,
+  "corpus:w3c__o-p02fail16.xml": 1,
+  "corpus:w3c__not-wf-sa-021.xml": 1,
+  "corpus:w3c__not-wf-sa-106.xml": 1,
+  "corpus:w3c__rmt-ns10-036.xml": 1,
+  "corpus:handbuilt__outside-pi-target-xml.xml": 1,
+  "corpus:w3c__not-wf-sa-043.xml": 1,
+  "corpus:w3c__o-p03fail10.xml": 1,
+  "corpus:w3c__rmt-ns10-026.xml": 1,
+  "corpus:w3c__o-p03fail13.xml": 1,
+  "corpus:w3c__o-p18fail1.xml": 1,
+  "corpus:w3c__not-wf-sa-007.xml": 1,
+  "corpus:w3c__not-wf-sa-174.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsDefault_c14nPrefix.xml": 1,
+  "corpus:w3c__not-wf-sa-032.xml": 1,
+  "corpus:w3c__o-p02fail11.xml": 1,
+  "corpus:w3c__not-wf-sa-108.xml": 1,
+  "corpus:w3c__o-p02fail15.xml": 1,
+  "corpus:w3c__not-wf-sa-167.xml": 1,
+  "corpus:w3c__rmt-ns10-031.xml": 1,
+  "corpus:w3c__o-p02fail26.xml": 1,
+  "corpus:w3c__not-wf-sa-036.xml": 1,
+  "corpus:w3c__o-p16fail3.xml": 1,
+  "corpus:w3c__o-p32fail2.xml": 1,
+  "corpus:w3c__o-p02fail8.xml": 1,
+  "corpus:handbuilt__outside-unknown-entity.xml": 1,
+  "corpus:w3c__o-p32fail4.xml": 1,
+  "corpus:w3c__o-p44fail1.xml": 1,
+  "corpus:w3c__encoding03.xml": 1,
+  "corpus:w3c__not-wf-sa-010.xml": 1,
+  "corpus:w3c__encoding04.xml": 1,
+  "corpus:w3c__not-wf-sa-037.xml": 1,
+  "corpus:w3c__not-wf-sa-044.xml": 1,
+  "corpus:w3c__not-wf-sa-008.xml": 1,
+  "corpus:w3c__o-p02fail27.xml": 1,
+  "corpus:w3c__o-p16fail1.xml": 1,
+  "corpus:w3c__o-p22fail1.xml": 1,
+  "corpus:w3c__o-p05fail1.xml": 1,
+  "corpus:w3c__o-p03fail23.xml": 1,
+  "corpus:w3c__o-p26fail1.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nDefault.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsRedecl_c14nPrefix.xml": 1,
+  "corpus:w3c__not-wf-sa-070.xml": 1,
+  "corpus:w3c__not-wf-sa-157.xml": 1,
+  "corpus:w3c__o-p25fail1.xml": 1,
+  "corpus:w3c__o-p03fail26.xml": 1,
+  "corpus:w3c__o-p44fail4.xml": 1,
+  "corpus:w3c__not-wf-sa-147.xml": 1,
+  "corpus:w3c__rmt-ns10-016.xml": 1,
+  "corpus:w3c__o-p02fail2.xml": 1,
+  "corpus:w3c__o-p03fail18.xml": 1,
+  "corpus:w3c__o-p03fail24.xml": 1,
+  "corpus:w3c__o-p03fail3.xml": 1,
+  "corpus:w3c__not-wf-sa-102.xml": 1,
+  "corpus:w3c__rmt-ns10-035.xml": 1,
+  "corpus:w3c__o-p03fail21.xml": 1,
+  "corpus:w3c__o-p14fail2.xml": 1,
+  "corpus:w3c__o-p03fail27.xml": 1,
+  "corpus:w3c__o-p02fail5.xml": 1,
+  "corpus:w3c__o-p10fail1.xml": 1,
+  "corpus:w3c__not-wf-sa-150.xml": 1,
+  "corpus:w3c__o-p27fail1.xml": 1,
+  "corpus:w3c__rmt-ns10-042.xml": 1,
+  "corpus:w3c__o-p02fail24.xml": 1,
+  "corpus:w3c__o-p05fail3.xml": 1,
+  "corpus:handbuilt__outside-duplicate-expanded-attribute.xml": 1,
+  "corpus:w3c__not-wf-sa-034.xml": 1,
+  "corpus:w3c__not-wf-sa-002.xml": 1,
+  "corpus:w3c__o-p23fail2.xml": 1,
+  "corpus:w3c__o-p26fail2.xml": 1,
+  "corpus:w3c__not-wf-sa-076.xml": 1,
+  "corpus:w3c__o-p66fail5.xml": 1,
+  "corpus:w3c__o-p01fail2.xml": 1,
+  "corpus:w3c__o-p66fail6.xml": 1,
+  "corpus:w3c__o-p03fail14.xml": 1,
+  "corpus:w3c__not-wf-sa-095.xml": 1,
+  "corpus:w3c__o-p02fail3.xml": 1,
+  "corpus:handbuilt__outside-duplicate-attribute.xml": 1,
+  "corpus:w3c__not-wf-sa-100.xml": 1,
+  "corpus:w3c__o-p05fail4.xml": 1,
+  "corpus:w3c__o-p03fail11.xml": 1,
+  "corpus:w3c__not-wf-sa-040.xml": 1,
+  "corpus:w3c__not-wf-sa-048.xml": 1,
+  "corpus:w3c__o-p02fail9.xml": 1,
+  "corpus:w3c__not-wf-sa-033.xml": 1,
+  "corpus:w3c__o-p15fail2.xml": 1,
+  "corpus:w3c__rmt-ns10-015.xml": 1,
+  "corpus:w3c__o-p02fail22.xml": 1,
+  "corpus:w3c__o-p03fail12.xml": 1,
+  "corpus:handbuilt__outside-undeclared-prefix.xml": 1,
+  "corpus:w3c__not-wf-sa-024.xml": 1,
+  "corpus:w3c__o-p02fail20.xml": 1,
+  "corpus:w3c__o-p03fail28.xml": 1,
+  "corpus:w3c__o-p24fail2.xml": 1,
+  "corpus:w3c__rmt-ns10-014.xml": 1,
+  "corpus:w3c__rmt-ns10-029.xml": 1,
+  "corpus:w3c__not-wf-sa-072.xml": 1,
+  "corpus:w3c__o-p32fail3.xml": 1,
+  "corpus:w3c__o-p40fail4.xml": 1,
+  "corpus:w3c__o-p44fail5.xml": 1,
+  "corpus:w3c__o-p03fail15.xml": 1,
+  "corpus:w3c__not-wf-sa-154.xml": 1,
+  "corpus:w3c__encoding01.xml": 1,
+  "corpus:w3c__o-p03fail19.xml": 1,
+  "corpus:w3c__rmt-ns10-023.xml": 1,
+  "corpus:w3c__not-wf-sa-041.xml": 1,
+  "corpus:w3c__not-wf-sa-098.xml": 1,
+  "corpus:w3c__not-wf-sa-156.xml": 1,
+  "corpus:w3c__o-p02fail1.xml": 1,
+  "corpus:w3c__o-p03fail2.xml": 1,
+  "corpus:w3c__o-p23fail3.xml": 1,
+  "corpus:w3c__o-p03fail7.xml": 1,
+  "corpus:w3c__not-wf-sa-173.xml": 1,
+  "corpus:w3c__not-wf-sa-099.xml": 1,
+  "corpus:w3c__encoding02.xml": 1,
+  "corpus:w3c__not-wf-sa-009.xml": 1,
+  "corpus:w3c__o-p02fail21.xml": 1,
+  "corpus:w3c__not-wf-sa-020.xml": 1,
+  "corpus:w3c__o-p01fail3.xml": 1,
+  "corpus:w3c__not-wf-sa-025.xml": 1,
+  "corpus:w3c__o-p32fail5.xml": 1,
+  "corpus:w3c__o-p66fail3.xml": 1,
+  "corpus:w3c__o-p66fail4.xml": 1,
+  "corpus:w3c__not-wf-sa-030.xml": 1,
+  "corpus:w3c__not-wf-sa-038.xml": 1,
+  "corpus:w3c__o-p02fail12.xml": 1,
+  "corpus:w3c__not-wf-sa-168.xml": 1,
+  "corpus:w3c__encoding05.xml": 1,
+  "corpus:w3c__o-p03fail29.xml": 1,
+  "corpus:w3c__not-wf-sa-166.xml": 1,
+  "corpus:w3c__encoding06.xml": 1,
+  "corpus:w3c__not-wf-sa-105.xml": 1,
+  "corpus:w3c__not-wf-sa-097.xml": 1,
+  "corpus:w3c__o-p32fail1.xml": 1,
+  "corpus:w3c__o-p02fail19.xml": 1,
+  "corpus:w3c__o-p10fail2.xml": 1,
+  "corpus:w3c__o-p23fail1.xml": 1,
+  "corpus:cpython__c14n-20_inNsXml.xml": 1,
+  "corpus:w3c__o-p03fail8.xml": 1,
+  "corpus:w3c__o-p23fail4.xml": 1,
+  "corpus:w3c__not-wf-sa-018.xml": 1,
+  "corpus:w3c__not-wf-sa-023.xml": 1,
+  "corpus:w3c__not-wf-sa-031.xml": 1,
+  "corpus:handbuilt__outside-colon-name.xml": 1,
+  "corpus:w3c__o-p02fail13.xml": 1,
+  "corpus:w3c__o-p02fail14.xml": 1,
+  "corpus:w3c__o-p03fail22.xml": 1,
+  "corpus:w3c__o-p66fail2.xml": 1,
+  "corpus:handbuilt__outside-two-roots.xml": 1,
+  "corpus:w3c__rmt-e2e-61.xml": 1,
+  "corpus:w3c__not-wf-sa-151.xml": 1,
+  "corpus:w3c__rmt-ns10-030.xml": 1,
+  "corpus:w3c__not-wf-sa-152.xml": 1,
+  "corpus:w3c__not-wf-sa-148.xml": 1,
+  "corpus:w3c__o-p02fail10.xml": 1,
+  "corpus:w3c__o-p02fail17.xml": 1,
+  "corpus:w3c__o-p03fail20.xml": 1,
+  "corpus:libxml2__ebcdic_566012.xml": 1,
+  "corpus:w3c__not-wf-sa-022.xml": 1,
+  "corpus:w3c__not-wf-sa-155.xml": 1,
+  "corpus:w3c__not-wf-sa-052.xml": 1,
+  "corpus:w3c__o-p02fail25.xml": 1,
+  "corpus:w3c__not-wf-sa-042.xml": 1,
+  "corpus:cpython__c14n-20_out_inNsXml_c14nPrefixQname.xml": 1,
+  "corpus:w3c__not-wf-sa-093.xml": 1
+ },
+ "islands": {
+  "None": {
+   "inputs": 200,
+   "disagreeing": 164
+  },
+  "attr": {
+   "inputs": 15,
+   "disagreeing": 15
+  },
+  "cdata": {
+   "inputs": 1,
+   "disagreeing": 1
+  },
+  "child": {
+   "inputs": 6,
+   "disagreeing": 4
+  },
+  "comment": {
+   "inputs": 3,
+   "disagreeing": 3
+  },
+  "ns": {
+   "inputs": 5,
+   "disagreeing": 5
+  },
+  "pi": {
+   "inputs": 3,
+   "disagreeing": 3
+  },
+  "text": {
+   "inputs": 28,
+   "disagreeing": 28
+  }
+ }
+}

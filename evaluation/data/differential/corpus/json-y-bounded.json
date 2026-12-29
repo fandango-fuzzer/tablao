@@ -1,0 +1,672 @@
+{
+ "format": "json",
+ "source": "build/differential/corpus/json-y-bounded",
+ "inputs": 93,
+ "files": 94,
+ "implementations": [
+  {
+   "name": "cjson",
+   "version": "1.7.18",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "yyjson",
+   "version": "0.13.0",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "json-c",
+   "version": "0.19 (Homebrew)",
+   "language": "C",
+   "note": "library not instrumented; driver built with sanitizers"
+  },
+  {
+   "name": "simdjson",
+   "version": "4.6.11 (Homebrew)",
+   "language": "C",
+   "note": "library not instrumented; driver built with sanitizers"
+  },
+  {
+   "name": "jansson",
+   "version": "2.15.1",
+   "language": "C (ASan+UBSan)"
+  },
+  {
+   "name": "nlohmann-json",
+   "version": "3.12.0",
+   "language": "C++ (ASan+UBSan)"
+  },
+  {
+   "name": "rapidjson",
+   "version": "commit 24b5e7a",
+   "language": "C++ (ASan+UBSan)"
+  },
+  {
+   "name": "python-json",
+   "version": "Python 3.14.7",
+   "language": "Python"
+  },
+  {
+   "name": "ujson",
+   "version": "6.0.0",
+   "language": "C (Python extension)"
+  },
+  {
+   "name": "go-encoding/json",
+   "version": "Go 1.27.1",
+   "language": "Go"
+  },
+  {
+   "name": "go-goccy/go-json",
+   "version": "0.11.2",
+   "language": "Go"
+  },
+  {
+   "name": "rust-serde_json",
+   "version": "1.0.154",
+   "language": "Rust"
+  },
+  {
+   "name": "rust-sonic-rs",
+   "version": "0.5.10",
+   "language": "Rust"
+  },
+  {
+   "name": "js-JSON.parse",
+   "version": "Node 26.10.0, V8 14.6 (Homebrew)",
+   "language": "JavaScript"
+  }
+ ],
+ "missing": [],
+ "outcomes": {
+  "cjson": {
+   "ok": 92,
+   "reject": 1
+  },
+  "yyjson": {
+   "ok": 93
+  },
+  "json-c": {
+   "ok": 93
+  },
+  "simdjson": {
+   "ok": 93
+  },
+  "jansson": {
+   "ok": 92,
+   "reject": 1
+  },
+  "nlohmann-json": {
+   "ok": 93
+  },
+  "rapidjson": {
+   "ok": 93
+  },
+  "python-json": {
+   "ok": 93
+  },
+  "ujson": {
+   "ok": 93
+  },
+  "go-encoding/json": {
+   "ok": 93
+  },
+  "go-goccy/go-json": {
+   "ok": 93
+  },
+  "rust-serde_json": {
+   "ok": 93
+  },
+  "rust-sonic-rs": {
+   "ok": 93
+  },
+  "js-JSON.parse": {
+   "ok": 93
+  }
+ },
+ "agreeing_inputs": 90,
+ "classes": [
+  {
+   "signature": "cjson: array.string",
+   "majority": [
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "json-c",
+    "nlohmann-json",
+    "python-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "features": {
+    "U+0000 in a string": 1
+   },
+   "files": [
+    "y_string_null_escape.json"
+   ],
+   "islands": {
+    "array": 1
+   },
+   "example_hex": "5b225c7530303030225d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": ""
+       }
+      ]
+     }
+    },
+    "go-encoding/json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "go-goccy/go-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "jansson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "js-JSON.parse": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "rapidjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "rust-serde_json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "rust-sonic-rs": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "simdjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    },
+    "yyjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "string": "00"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "cjson: object; jansson: reject; json-c: object",
+   "majority": [
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "js-JSON.parse",
+    "nlohmann-json",
+    "python-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "features": {
+    "U+0000 in a member name": 1
+   },
+   "files": [
+    "y_object_escaped_null_in_key.json"
+   ],
+   "islands": {
+    "object": 1
+   },
+   "example_hex": "7b22666f6f5c7530303030626172223a2034327d",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "go-encoding/json": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f00626172",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "go-goccy/go-json": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f00626172",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "jansson": {
+     "kind": "reject",
+     "detail": "NUL byte in object key not supported near '\"foo\\u0000bar\"'"
+    },
+    "js-JSON.parse": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f00626172",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f00626172",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f00626172",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "rapidjson": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f00626172",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "rust-serde_json": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f00626172",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "rust-sonic-rs": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f00626172",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "simdjson": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f00626172",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f00626172",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    },
+    "yyjson": {
+     "kind": "ok",
+     "value": {
+      "object": [
+       [
+        "666f6f00626172",
+        {
+         "int": "42"
+        }
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "signature": "cjson: reject",
+   "majority": [
+    "go-encoding/json",
+    "go-goccy/go-json",
+    "jansson",
+    "js-JSON.parse",
+    "json-c",
+    "nlohmann-json",
+    "python-json",
+    "rapidjson",
+    "rust-serde_json",
+    "rust-sonic-rs",
+    "simdjson",
+    "ujson",
+    "yyjson"
+   ],
+   "majority_kind": "ok",
+   "inputs": 1,
+   "features": {
+    "number lexeme longer than 63 characters": 1
+   },
+   "files": [
+    "y_number_double_close_to_zero.json"
+   ],
+   "islands": {
+    "array": 1
+   },
+   "example_hex": "5b2d302e3030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030315d0a",
+   "example_outcomes": {
+    "cjson": {
+     "kind": "reject",
+     "detail": "cJSON_Parse failed"
+    },
+    "go-encoding/json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "go-goccy/go-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "jansson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "js-JSON.parse": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "json-c": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "nlohmann-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "python-json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "rapidjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "rust-serde_json": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "rust-sonic-rs": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "simdjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "ujson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    },
+    "yyjson": {
+     "kind": "ok",
+     "value": {
+      "array": [
+       {
+        "float": "-0x1.da48ce468e7c7p-260"
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "seconds": 1.0
+}

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+XML as specs/xml_large.fan describes it, as a Peach 3 pit written by peach/make_pits.py.
+
+A document is an 8-bit document, present, or a UTF-16 document in little- or big-endian order
+with its byte order mark, absent (optional blocks). An 8-bit document has an optional XML
+declaration with an optional encoding declaration (a hinted field: UTF-8, ISO-8859-1,
+US-ASCII), an optional DOCTYPE with an optional internal subset, and the root element. An
+element at depth d (Element1 to Element4) has a free name, an optional namespace declaration
+(hinted: a default namespace or a prefix), free text and, above depth 4, up to 3 child
+elements, all optional; its end tag repeats its name and the DOCTYPE names the root element
+(fixups). A UTF-16 document is the root alone or with one child (the specification's depth 2).
+The defaults are the specification's first alternatives: no declaration, no DOCTYPE, the root
+alone without namespace.
+
+Left out: the byte order mark of 8-bit documents, the version and standalone forms, the
+declarations of the internal subset, attributes, references, CDATA, comments, processing
+instructions and whitespace, none of which decides a class.
+-->
+<Peach xmlns="http://peachfuzzer.com/2012/Peach">
+  <Import import="fixups"/>
+  <DataModel name="Element4">
+    <String value="&lt;" mutable="false"/>
+    <String name="name4" value="c"/>
+    <Block name="ns4" minOccurs="0" maxOccurs="1"><String name="ns_attr4" value=' xmlns="urn:a"'><Hint name="ValidValues" value=' xmlns="urn:a"; xmlns:p="urn:a"'/></String></Block>
+    <String value="&gt;" mutable="false"/>
+    <String name="text4" value=""/>
+    
+    <String value="&lt;/" mutable="false"/>
+    <Blob name="end4" mutable="false"><Fixup class="ScriptFixup"><Param name="class" value="fixups.CopyBytes"/><Param name="ref" value="name4"/></Fixup></Blob>
+    <String value="&gt;" mutable="false"/>
+  </DataModel>
+
+  <DataModel name="Element3">
+    <String value="&lt;" mutable="false"/>
+    <String name="name3" value="c"/>
+    <Block name="ns3" minOccurs="0" maxOccurs="1"><String name="ns_attr3" value=' xmlns="urn:a"'><Hint name="ValidValues" value=' xmlns="urn:a"; xmlns:p="urn:a"'/></String></Block>
+    <String value="&gt;" mutable="false"/>
+    <String name="text3" value=""/>
+    <Block name="children3" minOccurs="0" maxOccurs="3"><Block name="child" ref="Element4"/></Block>
+    <String value="&lt;/" mutable="false"/>
+    <Blob name="end3" mutable="false"><Fixup class="ScriptFixup"><Param name="class" value="fixups.CopyBytes"/><Param name="ref" value="name3"/></Fixup></Blob>
+    <String value="&gt;" mutable="false"/>
+  </DataModel>
+
+  <DataModel name="Element2">
+    <String value="&lt;" mutable="false"/>
+    <String name="name2" value="c"/>
+    <Block name="ns2" minOccurs="0" maxOccurs="1"><String name="ns_attr2" value=' xmlns="urn:a"'><Hint name="ValidValues" value=' xmlns="urn:a"; xmlns:p="urn:a"'/></String></Block>
+    <String value="&gt;" mutable="false"/>
+    <String name="text2" value=""/>
+    <Block name="children2" minOccurs="0" maxOccurs="3"><Block name="child" ref="Element3"/></Block>
+    <String value="&lt;/" mutable="false"/>
+    <Blob name="end2" mutable="false"><Fixup class="ScriptFixup"><Param name="class" value="fixups.CopyBytes"/><Param name="ref" value="name2"/></Fixup></Blob>
+    <String value="&gt;" mutable="false"/>
+  </DataModel>
+
+  <DataModel name="Element1">
+    <String value="&lt;" mutable="false"/>
+    <String name="name1" value="r"/>
+    <Block name="ns1" minOccurs="0" maxOccurs="1"><String name="ns_attr1" value=' xmlns="urn:a"'><Hint name="ValidValues" value=' xmlns="urn:a"; xmlns:p="urn:a"'/></String></Block>
+    <String value="&gt;" mutable="false"/>
+    <String name="text1" value=""/>
+    <Block name="children1" minOccurs="0" maxOccurs="3"><Block name="child" ref="Element2"/></Block>
+    <String value="&lt;/" mutable="false"/>
+    <Blob name="end1" mutable="false"><Fixup class="ScriptFixup"><Param name="class" value="fixups.CopyBytes"/><Param name="ref" value="name1"/></Fixup></Blob>
+    <String value="&gt;" mutable="false"/>
+  </DataModel>
+
+  <DataModel name="Xml">
+    <Block name="doc8" minOccurs="0" maxOccurs="1" occurs="1"><Block name="xmldecl" minOccurs="0" maxOccurs="1"><String value='&lt;?xml version="1.0"' mutable="false"/><Block name="encoding_decl" minOccurs="0" maxOccurs="1"><String value=' encoding="' mutable="false"/><String name="encoding" value="UTF-8"><Hint name="ValidValues" value="UTF-8;ISO-8859-1;US-ASCII"/></String><String value='"' mutable="false"/></Block><String value="?&gt;" mutable="false"/></Block><Block name="doctype" minOccurs="0" maxOccurs="1"><String value="&lt;!DOCTYPE " mutable="false"/><Blob name="doctype_name" mutable="false"><Fixup class="ScriptFixup"><Param name="class" value="fixups.CopyBytes"/><Param name="ref" value="name1"/></Fixup></Blob><Block name="subset" minOccurs="0" maxOccurs="1"><String value=" []" mutable="false"/></Block><String value="&gt;" mutable="false"/></Block><Block name="root" ref="Element1"/></Block>
+    <Block name="doc16le" minOccurs="0" maxOccurs="1"><Blob value="ff fe" valueType="hex" mutable="false"/><String value="&lt;r&gt;" type="utf16" mutable="false"/><Block name="child16le" minOccurs="0" maxOccurs="1"><String value="&lt;c/&gt;" type="utf16" mutable="false"/></Block><String value="&lt;/r&gt;" type="utf16" mutable="false"/></Block>
+    <Block name="doc16be" minOccurs="0" maxOccurs="1"><Blob value="fe ff" valueType="hex" mutable="false"/><String value="&lt;r&gt;" type="utf16be" mutable="false"/><Block name="child16be" minOccurs="0" maxOccurs="1"><String value="&lt;c/&gt;" type="utf16be" mutable="false"/></Block><String value="&lt;/r&gt;" type="utf16be" mutable="false"/></Block>
+  </DataModel>
+
+  <StateModel name="Write" initialState="Write">
+    <State name="Write">
+      <Action type="output">
+        <DataModel ref="Xml"/>
+      </Action>
+    </State>
+  </StateModel>
+
+  <Test name="Default">
+    <StateModel ref="Write"/>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.xml"/>
+    </Publisher>
+  </Test>
+
+  <!-- Peach restricted to the choices the specification leaves free: without the mutators
+       that remove, duplicate or swap elements, which break the structure the specification
+       fixes (optional parts still come and go through the array mutators). -->
+  <Test name="Free">
+    <StateModel ref="Write"/>
+    <Mutators mode="exclude">
+      <Mutator class="DataElementRemoveMutator"/>
+      <Mutator class="DataElementDuplicateMutator"/>
+      <Mutator class="DataElementSwapNearNodesMutator"/>
+    </Mutators>
+    <Publisher class="FilePerIteration">
+      <Param name="FileName" value="##OUT##/{0}.xml"/>
+    </Publisher>
+  </Test>
+</Peach>

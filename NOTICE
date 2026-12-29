@@ -1,0 +1,12 @@
+Tablao: Language-Based Partition Testing
+
+The files of this repository are licensed under the Apache License, Version 2.0 (LICENSE),
+except the third-party components below, which keep their own licenses.
+
+fandango/                Fandango 1.3.2 with Tablao (fandango/src/fandango/evolution/algorithm/
+                         tablao/), European Union Public Licence 1.2 (fandango/LICENSE.md)
+evaluation/csubjects/    the vendored C parsers, each under its upstream license
+                         (evaluation/csubjects/README.md lists them)
+
+evaluation/templates/texmf/  Inconsolata fonts and LaTeX support, under SIL OFL 1.1 and
+                             the support files' licenses (doc/fonts/inconsolata/).

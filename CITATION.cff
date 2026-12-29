@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: If you use Tablao in your research, please cite the ICST 2027 paper below.
+title: Tablao
+abstract: >-
+  Tablao generates test inputs from a Fandango specification, a grammar with
+  constraints written in Python. It partitions the input language into
+  equivalence classes, constructs valid inputs of each class, and takes turns
+  over the classes.
+type: software
+version: 1.0.0
+date-released: 2026-12-29
+license: Apache-2.0
+repository-code: https://github.com/fandango-fuzzer/tablao
+keywords:
+  - partition testing
+  - specification-based testing
+  - test generation
+  - grammar-based fuzzing
+authors:
+  - given-names: José Antonio
+    family-names: Zamudio Amaya
+    affiliation: CISPA Helmholtz Center for Information Security
+  - given-names: Lukas
+    family-names: Krodinger
+    affiliation: University of Passau
+  - given-names: Gordon
+    family-names: Fraser
+    affiliation: University of Passau
+  - given-names: Andreas
+    family-names: Zeller
+    affiliation: CISPA Helmholtz Center for Information Security
+
+preferred-citation:
+  type: conference-paper
+  title: Language-Based Partition Testing
+  year: 2027
+  month: 5
+  collection-title: IEEE International Conference on Software Testing, Verification and Validation (ICST)
+  authors:
+    - given-names: José Antonio
+      family-names: Zamudio Amaya
+      affiliation: CISPA Helmholtz Center for Information Security
+    - given-names: Lukas
+      family-names: Krodinger
+      affiliation: University of Passau
+    - given-names: Gordon
+      family-names: Fraser
+      affiliation: University of Passau
+    - given-names: Andreas
+      family-names: Zeller
+      affiliation: CISPA Helmholtz Center for Information Security

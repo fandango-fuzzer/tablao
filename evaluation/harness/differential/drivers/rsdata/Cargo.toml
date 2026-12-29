@@ -1,0 +1,17 @@
+[package]
+name = "rsdata"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# Rust implementations of JSON for the differential harness (src/main.rs). Separate from
+# drivers/rust so that these crates are pinned on their own.
+[dependencies]
+sonic-rs = "=0.5.10"
+serde_json = "1"
+hex = "0.4"
+libc = "0.2"
+
+[profile.release]
+debug = 1
+panic = "unwind"

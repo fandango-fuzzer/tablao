@@ -1,0 +1,1688 @@
+{
+  "crates": [
+    {
+      "name": "adler2",
+      "sha256": "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa",
+      "url": "https://crates.io/api/v1/crates/adler2/2.0.1/download",
+      "version": "2.0.1"
+    },
+    {
+      "name": "autocfg",
+      "sha256": "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53",
+      "url": "https://crates.io/api/v1/crates/autocfg/1.5.1/download",
+      "version": "1.5.1"
+    },
+    {
+      "name": "bitflags",
+      "sha256": "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06",
+      "url": "https://crates.io/api/v1/crates/bitflags/2.13.2/download",
+      "version": "2.13.2"
+    },
+    {
+      "name": "bytemuck",
+      "sha256": "95832e849adfb21180ccb6826a99da14e5d266ae5c2e668e1602cf234f153797",
+      "url": "https://crates.io/api/v1/crates/bytemuck/1.25.2/download",
+      "version": "1.25.2"
+    },
+    {
+      "name": "byteorder-lite",
+      "sha256": "8f1fe948ff07f4bd06c30984e69f5b4899c516a3ef74f34df92a2df2ab535495",
+      "url": "https://crates.io/api/v1/crates/byteorder-lite/0.1.0/download",
+      "version": "0.1.0"
+    },
+    {
+      "name": "bytes",
+      "sha256": "fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04",
+      "url": "https://crates.io/api/v1/crates/bytes/1.12.1/download",
+      "version": "1.12.1"
+    },
+    {
+      "name": "cfg-if",
+      "sha256": "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600",
+      "url": "https://crates.io/api/v1/crates/cfg-if/1.0.5/download",
+      "version": "1.0.5"
+    },
+    {
+      "name": "ciborium",
+      "sha256": "42e69ffd6f0917f5c029256a24d0161db17cea3997d185db0d35926308770f0e",
+      "url": "https://crates.io/api/v1/crates/ciborium/0.2.2/download",
+      "version": "0.2.2"
+    },
+    {
+      "name": "ciborium-io",
+      "sha256": "05afea1e0a06c9be33d539b876f1ce3692f4afea2cb41f740e7743225ed1c757",
+      "url": "https://crates.io/api/v1/crates/ciborium-io/0.2.2/download",
+      "version": "0.2.2"
+    },
+    {
+      "name": "ciborium-ll",
+      "sha256": "57663b653d948a338bfb3eeba9bb2fd5fcfaecb9e199e87e1eda4d9e8b240fd9",
+      "url": "https://crates.io/api/v1/crates/ciborium-ll/0.2.2/download",
+      "version": "0.2.2"
+    },
+    {
+      "name": "crc32fast",
+      "sha256": "0ba106e844045ddc02c20768ac4b0b7cb45f2cc2ecbd833ac9f5dacb183c2055",
+      "url": "https://crates.io/api/v1/crates/crc32fast/1.5.3/download",
+      "version": "1.5.3"
+    },
+    {
+      "name": "crunchy",
+      "sha256": "460fbee9c2c2f33933d720630a6a0bac33ba7053db5344fac858d4b8952d77d5",
+      "url": "https://crates.io/api/v1/crates/crunchy/0.2.4/download",
+      "version": "0.2.4"
+    },
+    {
+      "name": "equivalent",
+      "sha256": "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826",
+      "url": "https://crates.io/api/v1/crates/equivalent/1.0.3/download",
+      "version": "1.0.3"
+    },
+    {
+      "name": "fdeflate",
+      "sha256": "1e6853b52649d4ac5c0bd02320cddc5ba956bdb407c4b75a2c6b75bf51500f8c",
+      "url": "https://crates.io/api/v1/crates/fdeflate/0.3.7/download",
+      "version": "0.3.7"
+    },
+    {
+      "name": "filetime",
+      "sha256": "5c287a33c7f0a620c38e641e7f60827713987b3c0f26e8ddc9462cc69cf75759",
+      "url": "https://crates.io/api/v1/crates/filetime/0.2.29/download",
+      "version": "0.2.29"
+    },
+    {
+      "name": "flate2",
+      "sha256": "6e634e2e0ebac1ee034020da1ca582e17ffe4e0f5e985823721e168928136dcb",
+      "url": "https://crates.io/api/v1/crates/flate2/1.1.10/download",
+      "version": "1.1.10"
+    },
+    {
+      "name": "foldhash",
+      "sha256": "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb",
+      "url": "https://crates.io/api/v1/crates/foldhash/0.2.0/download",
+      "version": "0.2.0"
+    },
+    {
+      "name": "half",
+      "sha256": "6ea2d84b969582b4b1864a92dc5d27cd2b77b622a8d79306834f1be5ba20d84b",
+      "url": "https://crates.io/api/v1/crates/half/2.7.1/download",
+      "version": "2.7.1"
+    },
+    {
+      "name": "hashbrown",
+      "sha256": "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a",
+      "url": "https://crates.io/api/v1/crates/hashbrown/0.17.1/download",
+      "version": "0.17.1"
+    },
+    {
+      "name": "hex",
+      "sha256": "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70",
+      "url": "https://crates.io/api/v1/crates/hex/0.4.3/download",
+      "version": "0.4.3"
+    },
+    {
+      "name": "image",
+      "sha256": "85ab80394333c02fe689eaf900ab500fbd0c2213da414687ebf995a65d5a6104",
+      "url": "https://crates.io/api/v1/crates/image/0.25.10/download",
+      "version": "0.25.10"
+    },
+    {
+      "name": "indexmap",
+      "sha256": "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855",
+      "url": "https://crates.io/api/v1/crates/indexmap/2.14.2/download",
+      "version": "2.14.2"
+    },
+    {
+      "name": "itoa",
+      "sha256": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682",
+      "url": "https://crates.io/api/v1/crates/itoa/1.0.18/download",
+      "version": "1.0.18"
+    },
+    {
+      "name": "libc",
+      "sha256": "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a",
+      "url": "https://crates.io/api/v1/crates/libc/0.2.191/download",
+      "version": "0.2.191"
+    },
+    {
+      "name": "log",
+      "sha256": "f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6",
+      "url": "https://crates.io/api/v1/crates/log/0.4.34/download",
+      "version": "0.4.34"
+    },
+    {
+      "name": "memchr",
+      "sha256": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
+      "url": "https://crates.io/api/v1/crates/memchr/2.8.3/download",
+      "version": "2.8.3"
+    },
+    {
+      "name": "miniz_oxide",
+      "sha256": "1fa76a2c86f704bdb222d66965fb3d63269ce38518b83cb0575fca855ebb6316",
+      "url": "https://crates.io/api/v1/crates/miniz_oxide/0.8.9/download",
+      "version": "0.8.9"
+    },
+    {
+      "name": "miniz_oxide",
+      "sha256": "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c",
+      "url": "https://crates.io/api/v1/crates/miniz_oxide/0.9.1/download",
+      "version": "0.9.1"
+    },
+    {
+      "name": "moxcms",
+      "sha256": "bb85c154ba489f01b25c0d36ae69a87e4a1c73a72631fc6c0eb6dde34a73e44b",
+      "url": "https://crates.io/api/v1/crates/moxcms/0.8.1/download",
+      "version": "0.8.1"
+    },
+    {
+      "name": "num-traits",
+      "sha256": "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841",
+      "url": "https://crates.io/api/v1/crates/num-traits/0.2.19/download",
+      "version": "0.2.19"
+    },
+    {
+      "name": "once_cell",
+      "sha256": "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50",
+      "url": "https://crates.io/api/v1/crates/once_cell/1.21.4/download",
+      "version": "1.21.4"
+    },
+    {
+      "name": "pin-project-lite",
+      "sha256": "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd",
+      "url": "https://crates.io/api/v1/crates/pin-project-lite/0.2.17/download",
+      "version": "0.2.17"
+    },
+    {
+      "name": "png",
+      "sha256": "60769b8b31b2a9f263dae2776c37b1b28ae246943cf719eb6946a1db05128a61",
+      "url": "https://crates.io/api/v1/crates/png/0.18.1/download",
+      "version": "0.18.1"
+    },
+    {
+      "name": "proc-macro2",
+      "sha256": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9",
+      "url": "https://crates.io/api/v1/crates/proc-macro2/1.0.107/download",
+      "version": "1.0.107"
+    },
+    {
+      "name": "pxfm",
+      "sha256": "d55d956fa96f5ec02be2e13af0e20391a5aa83d6a074e3ad368959d0fab299ea",
+      "url": "https://crates.io/api/v1/crates/pxfm/0.1.30/download",
+      "version": "0.1.30"
+    },
+    {
+      "name": "quote",
+      "sha256": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
+      "url": "https://crates.io/api/v1/crates/quote/1.0.47/download",
+      "version": "1.0.47"
+    },
+    {
+      "name": "serde",
+      "sha256": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+      "url": "https://crates.io/api/v1/crates/serde/1.0.229/download",
+      "version": "1.0.229"
+    },
+    {
+      "name": "serde_core",
+      "sha256": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
+      "url": "https://crates.io/api/v1/crates/serde_core/1.0.229/download",
+      "version": "1.0.229"
+    },
+    {
+      "name": "serde_derive",
+      "sha256": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
+      "url": "https://crates.io/api/v1/crates/serde_derive/1.0.229/download",
+      "version": "1.0.229"
+    },
+    {
+      "name": "serde_json",
+      "sha256": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6",
+      "url": "https://crates.io/api/v1/crates/serde_json/1.0.154/download",
+      "version": "1.0.154"
+    },
+    {
+      "name": "simd-adler32",
+      "sha256": "3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea",
+      "url": "https://crates.io/api/v1/crates/simd-adler32/0.3.10/download",
+      "version": "0.3.10"
+    },
+    {
+      "name": "simdutf8",
+      "sha256": "e3a9fe34e3e7a50316060351f37187a3f546bce95496156754b601a5fa71b76e",
+      "url": "https://crates.io/api/v1/crates/simdutf8/0.1.5/download",
+      "version": "0.1.5"
+    },
+    {
+      "name": "smallvec",
+      "sha256": "5b3dc8af474f516a851ff4bd12db780f948b9250ad37211e4eec0bccea54e01b",
+      "url": "https://crates.io/api/v1/crates/smallvec/1.16.3/download",
+      "version": "1.16.3"
+    },
+    {
+      "name": "syn",
+      "sha256": "872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297",
+      "url": "https://crates.io/api/v1/crates/syn/2.0.119/download",
+      "version": "2.0.119"
+    },
+    {
+      "name": "syn",
+      "sha256": "d78c8dee4c7bf0e14673097256fed6142ce9d3b85a408189d07482442145823b",
+      "url": "https://crates.io/api/v1/crates/syn/3.0.9/download",
+      "version": "3.0.9"
+    },
+    {
+      "name": "tar",
+      "sha256": "3f6221d9a6003c78398e3b239969f352578258df48c8eb051caadae0015bc840",
+      "url": "https://crates.io/api/v1/crates/tar/0.4.46/download",
+      "version": "0.4.46"
+    },
+    {
+      "name": "thiserror",
+      "sha256": "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e",
+      "url": "https://crates.io/api/v1/crates/thiserror/2.0.21/download",
+      "version": "2.0.21"
+    },
+    {
+      "name": "thiserror-impl",
+      "sha256": "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524",
+      "url": "https://crates.io/api/v1/crates/thiserror-impl/2.0.21/download",
+      "version": "2.0.21"
+    },
+    {
+      "name": "tinyvec",
+      "sha256": "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee",
+      "url": "https://crates.io/api/v1/crates/tinyvec/1.13.3/download",
+      "version": "1.13.3"
+    },
+    {
+      "name": "unicode-ident",
+      "sha256": "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
+      "url": "https://crates.io/api/v1/crates/unicode-ident/1.0.27/download",
+      "version": "1.0.27"
+    },
+    {
+      "name": "zerocopy",
+      "sha256": "e5fe1f8f1b06191a00962174c61aa5005e0bb391a6d80d07e24d115c01a92ed8",
+      "url": "https://crates.io/api/v1/crates/zerocopy/0.8.63/download",
+      "version": "0.8.63"
+    },
+    {
+      "name": "zerocopy-derive",
+      "sha256": "863ad3ac83293fb4d740aedbfdc9240dd8d1a50c1099acd76ce80ce7c7230c7f",
+      "url": "https://crates.io/api/v1/crates/zerocopy-derive/0.8.63/download",
+      "version": "0.8.63"
+    },
+    {
+      "name": "zlib-rs",
+      "sha256": "b268e58e7c693d7c271f93ffc4ba3b380412554231c85bf61ca7af91042a4112",
+      "url": "https://crates.io/api/v1/crates/zlib-rs/0.6.8/download",
+      "version": "0.6.8"
+    },
+    {
+      "name": "zmij",
+      "sha256": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b",
+      "url": "https://crates.io/api/v1/crates/zmij/1.0.23/download",
+      "version": "1.0.23"
+    },
+    {
+      "name": "ahash",
+      "sha256": "5a15f179cd60c4584b8a8c596927aadc462e27f2ca70c04e0071964a73ba7a75",
+      "url": "https://crates.io/api/v1/crates/ahash/0.8.12/download",
+      "version": "0.8.12"
+    },
+    {
+      "name": "bumpalo",
+      "sha256": "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649",
+      "url": "https://crates.io/api/v1/crates/bumpalo/3.20.3/download",
+      "version": "3.20.3"
+    },
+    {
+      "name": "faststr",
+      "sha256": "1ca7d44d22004409a61c393afb3369c8f7bb74abcae49fe249ee01dcc3002113",
+      "url": "https://crates.io/api/v1/crates/faststr/0.2.34/download",
+      "version": "0.2.34"
+    },
+    {
+      "name": "futures-core",
+      "sha256": "92d699e522242e69e3003b94ecc1f960f3a5e015aa7c5d7486e65ad01dd94f5e",
+      "url": "https://crates.io/api/v1/crates/futures-core/0.3.34/download",
+      "version": "0.3.34"
+    },
+    {
+      "name": "futures-task",
+      "sha256": "cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd",
+      "url": "https://crates.io/api/v1/crates/futures-task/0.3.34/download",
+      "version": "0.3.34"
+    },
+    {
+      "name": "futures-util",
+      "sha256": "0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc",
+      "url": "https://crates.io/api/v1/crates/futures-util/0.3.34/download",
+      "version": "0.3.34"
+    },
+    {
+      "name": "getrandom",
+      "sha256": "899def5c37c4fd7b2664648c28120ecec138e4d395b459e5ca34f9cce2dd77fd",
+      "url": "https://crates.io/api/v1/crates/getrandom/0.3.4/download",
+      "version": "0.3.4"
+    },
+    {
+      "name": "js-sys",
+      "sha256": "7883d941dae510fb2d978fc3fe018c71c9e2892fd38854de3e8b92c2e5ad9cc5",
+      "url": "https://crates.io/api/v1/crates/js-sys/0.3.106/download",
+      "version": "0.3.106"
+    },
+    {
+      "name": "munge",
+      "sha256": "5e17401f259eba956ca16491461b6e8f72913a0a114e39736ce404410f915a0c",
+      "url": "https://crates.io/api/v1/crates/munge/0.4.7/download",
+      "version": "0.4.7"
+    },
+    {
+      "name": "munge_macro",
+      "sha256": "4568f25ccbd45ab5d5603dc34318c1ec56b117531781260002151b8530a9f931",
+      "url": "https://crates.io/api/v1/crates/munge_macro/0.4.7/download",
+      "version": "0.4.7"
+    },
+    {
+      "name": "ptr_meta",
+      "sha256": "743da816b98c921cdbe8628ef7381b76f25ecf4da599fc80aca90eae7ef70cc0",
+      "url": "https://crates.io/api/v1/crates/ptr_meta/0.3.2/download",
+      "version": "0.3.2"
+    },
+    {
+      "name": "ptr_meta_derive",
+      "sha256": "1c8d9ca532f185d5d4db7a7c9d51420b452168ea1c2b913953281bd6fe1fcbd0",
+      "url": "https://crates.io/api/v1/crates/ptr_meta_derive/0.3.2/download",
+      "version": "0.3.2"
+    },
+    {
+      "name": "r-efi",
+      "sha256": "69cdb34c158ceb288df11e18b4bd39de994f6657d83847bdffdbd7f346754b0f",
+      "url": "https://crates.io/api/v1/crates/r-efi/5.3.0/download",
+      "version": "5.3.0"
+    },
+    {
+      "name": "rancor",
+      "sha256": "9b534442d0fcdb55d66f373d9cac6d33b6293a2335bc2136dbd06ce0e87d2572",
+      "url": "https://crates.io/api/v1/crates/rancor/0.1.3/download",
+      "version": "0.1.3"
+    },
+    {
+      "name": "ref-cast",
+      "sha256": "7e440fb4e4b4147295338efb76001ab9e4efc0e5839df2c47fc5ac2381d365c3",
+      "url": "https://crates.io/api/v1/crates/ref-cast/1.0.27/download",
+      "version": "1.0.27"
+    },
+    {
+      "name": "ref-cast-impl",
+      "sha256": "92ecd8964f8453721699a1ed72037b0db49ce2f5a5138486ee89bed6f67cdf3a",
+      "url": "https://crates.io/api/v1/crates/ref-cast-impl/1.0.27/download",
+      "version": "1.0.27"
+    },
+    {
+      "name": "rend",
+      "sha256": "663ba70707f96e871406fe10d68128412e619b06d1d47cb91c3a4c6501176240",
+      "url": "https://crates.io/api/v1/crates/rend/0.5.4/download",
+      "version": "0.5.4"
+    },
+    {
+      "name": "rkyv",
+      "sha256": "d9776093b7ca170454ab1406954f7b7d97a57c51dc6c0642957fb2ef25c2d399",
+      "url": "https://crates.io/api/v1/crates/rkyv/0.8.18/download",
+      "version": "0.8.18"
+    },
+    {
+      "name": "rkyv_derive",
+      "sha256": "1c25ef604ac7dd839d44d64648952ea23c97866f124ff671b0ed2cf3ad9bb06e",
+      "url": "https://crates.io/api/v1/crates/rkyv_derive/0.8.18/download",
+      "version": "0.8.18"
+    },
+    {
+      "name": "rustversion",
+      "sha256": "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f",
+      "url": "https://crates.io/api/v1/crates/rustversion/1.0.23/download",
+      "version": "1.0.23"
+    },
+    {
+      "name": "slab",
+      "sha256": "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5",
+      "url": "https://crates.io/api/v1/crates/slab/0.4.12/download",
+      "version": "0.4.12"
+    },
+    {
+      "name": "sonic-number",
+      "sha256": "d7c350a05f295f922fc153a3af8b443c10db70904a9291a624ddb6058c6110d0",
+      "url": "https://crates.io/api/v1/crates/sonic-number/0.1.3/download",
+      "version": "0.1.3"
+    },
+    {
+      "name": "sonic-rs",
+      "sha256": "756586caeeb21126a57c17d1ef2b9386e2613ba784aae0f27104f5e9982335ec",
+      "url": "https://crates.io/api/v1/crates/sonic-rs/0.5.10/download",
+      "version": "0.5.10"
+    },
+    {
+      "name": "sonic-simd",
+      "sha256": "f99e664ecd2d85a68c87e3c7a3cfe691f647ea9e835de984aba4d54a41f817d4",
+      "url": "https://crates.io/api/v1/crates/sonic-simd/0.1.4/download",
+      "version": "0.1.4"
+    },
+    {
+      "name": "uuid",
+      "sha256": "7cc1186384beb7dd8eedea376413fd654937285ea6c9cfbb928dc3043ea4b606",
+      "url": "https://crates.io/api/v1/crates/uuid/1.28.0/download",
+      "version": "1.28.0"
+    },
+    {
+      "name": "version_check",
+      "sha256": "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a",
+      "url": "https://crates.io/api/v1/crates/version_check/0.9.5/download",
+      "version": "0.9.5"
+    },
+    {
+      "name": "wasip2",
+      "sha256": "b67efb37e106e55ce722a510d6b5f9c17f083e5fc79afc2badeb12cc313d9487",
+      "url": "https://crates.io/api/v1/crates/wasip2/1.0.4+wasi-0.2.12/download",
+      "version": "1.0.4+wasi-0.2.12"
+    },
+    {
+      "name": "wasm-bindgen",
+      "sha256": "9bb54f33acc68fd454578d9820b0bde1a1a3d17aa17bb7b6595806d02886d409",
+      "url": "https://crates.io/api/v1/crates/wasm-bindgen/0.2.129/download",
+      "version": "0.2.129"
+    },
+    {
+      "name": "wasm-bindgen-macro",
+      "sha256": "2e29d0c35b16e224a7eeb5cd2d25e3e1968fbd65604117b44d3b789d00ee8535",
+      "url": "https://crates.io/api/v1/crates/wasm-bindgen-macro/0.2.129/download",
+      "version": "0.2.129"
+    },
+    {
+      "name": "wasm-bindgen-macro-support",
+      "sha256": "6f501a8bc3719dba86ef8ae4728879c08001bea749eb1333ac5b91e040e2a6b7",
+      "url": "https://crates.io/api/v1/crates/wasm-bindgen-macro-support/0.2.129/download",
+      "version": "0.2.129"
+    },
+    {
+      "name": "wasm-bindgen-shared",
+      "sha256": "23f0c9c52aa7cd7d77769a4cfe2a9adb1b331f489a41d912ce14513d5ab995c6",
+      "url": "https://crates.io/api/v1/crates/wasm-bindgen-shared/0.2.129/download",
+      "version": "0.2.129"
+    },
+    {
+      "name": "wit-bindgen",
+      "sha256": "1ebf944e87a7c253233ad6766e082e3cd714b5d03812acc24c318f549614536e",
+      "url": "https://crates.io/api/v1/crates/wit-bindgen/0.57.1/download",
+      "version": "0.57.1"
+    },
+    {
+      "name": "extended",
+      "sha256": "af9673d8203fcb076b19dfd17e38b3d4ae9f44959416ea532ce72415a6020365",
+      "url": "https://crates.io/api/v1/crates/extended/0.1.0/download",
+      "version": "0.1.0"
+    },
+    {
+      "name": "hound",
+      "sha256": "62adaabb884c94955b19907d60019f4e145d091c75345379e70d1ee696f7854f",
+      "url": "https://crates.io/api/v1/crates/hound/3.5.1/download",
+      "version": "3.5.1"
+    },
+    {
+      "name": "lazy_static",
+      "sha256": "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb",
+      "url": "https://crates.io/api/v1/crates/lazy_static/1.5.1/download",
+      "version": "1.5.1"
+    },
+    {
+      "name": "num-complex",
+      "sha256": "73f88a1307638156682bada9d7604135552957b7818057dcef22705b4d509495",
+      "url": "https://crates.io/api/v1/crates/num-complex/0.4.6/download",
+      "version": "0.4.6"
+    },
+    {
+      "name": "regex-lite",
+      "sha256": "cab834c73d247e67f4fae452806d17d3c7501756d98c8808d7c9c7aa7d18f973",
+      "url": "https://crates.io/api/v1/crates/regex-lite/0.1.9/download",
+      "version": "0.1.9"
+    },
+    {
+      "name": "symphonia",
+      "sha256": "a7edef6a96b696d4e0cab5ee9ebb7ca155ed95f30a6b45bbb8b97d2727f02424",
+      "url": "https://crates.io/api/v1/crates/symphonia/0.6.1/download",
+      "version": "0.6.1"
+    },
+    {
+      "name": "symphonia-codec-adpcm",
+      "sha256": "445932ecb0c59362fde9c082dd63a75380650c5077fdb8b80b8cac850442a74c",
+      "url": "https://crates.io/api/v1/crates/symphonia-codec-adpcm/0.6.1/download",
+      "version": "0.6.1"
+    },
+    {
+      "name": "symphonia-codec-pcm",
+      "sha256": "e04ba75686acbe43542fdd374571195f0530c0b7785ca25cc6840e9c6c4b6eea",
+      "url": "https://crates.io/api/v1/crates/symphonia-codec-pcm/0.6.1/download",
+      "version": "0.6.1"
+    },
+    {
+      "name": "symphonia-core",
+      "sha256": "01c412864d599d4750d0c3d684d7e093ec05e5309681ef5252cc1096a437f6e0",
+      "url": "https://crates.io/api/v1/crates/symphonia-core/0.6.1/download",
+      "version": "0.6.1"
+    },
+    {
+      "name": "symphonia-format-riff",
+      "sha256": "1ff70929083a8c1a5f6cd7c904b6071c7914ad04739b510c2f7239dfc9b7dabe",
+      "url": "https://crates.io/api/v1/crates/symphonia-format-riff/0.6.1/download",
+      "version": "0.6.1"
+    },
+    {
+      "name": "symphonia-metadata",
+      "sha256": "83713a97705d77bdef7cdbc0768fd6e5a54e4cd7e48d60a806ae85639e2c87c6",
+      "url": "https://crates.io/api/v1/crates/symphonia-metadata/0.6.1/download",
+      "version": "0.6.1"
+    },
+    {
+      "name": "core_detect",
+      "sha256": "7f8f80099a98041a3d1622845c271458a2d73e688351bf3cb999266764b81d48",
+      "url": "https://crates.io/api/v1/crates/core_detect/1.0.0/download",
+      "version": "1.0.0"
+    },
+    {
+      "name": "encoding_rs",
+      "sha256": "8e985e0451871ad22fb8d2b6b076e2028a502a0d3950998c2c5c0a4f9b5d9679",
+      "url": "https://crates.io/api/v1/crates/encoding_rs/0.8.42/download",
+      "version": "0.8.42"
+    },
+    {
+      "name": "multiversion_no_op",
+      "sha256": "743fb55ba31b18fb1ecef6bdc9aa2743314978ac084044301a7eee33fb99a20d",
+      "url": "https://crates.io/api/v1/crates/multiversion_no_op/1.0.0/download",
+      "version": "1.0.0"
+    },
+    {
+      "name": "quick-xml",
+      "sha256": "41b1177fdf999d2321d3fb46ff47159d9c1fb9ad66a4879f8c50a0b504615e9b",
+      "url": "https://crates.io/api/v1/crates/quick-xml/0.42.0/download",
+      "version": "0.42.0"
+    },
+    {
+      "name": "roxmltree",
+      "sha256": "f1964b10c76125c36f8afe190065a4bf9a87bf324842c05701330bba9f1cacbb",
+      "url": "https://crates.io/api/v1/crates/roxmltree/0.21.1/download",
+      "version": "0.21.1"
+    },
+    {
+      "name": "scopeguard",
+      "sha256": "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49",
+      "url": "https://crates.io/api/v1/crates/scopeguard/1.2.0/download",
+      "version": "1.2.0"
+    },
+    {
+      "name": "xml",
+      "sha256": "2f45bb2c13fec6a6cb4c0f76a7e94839e110a14ec803ec2940777a94c347bc52",
+      "url": "https://crates.io/api/v1/crates/xml/1.4.0/download",
+      "version": "1.4.0"
+    }
+  ],
+  "go_modules": [
+    {
+      "h1": "h1:eSqaRmdlZ9JsJ7JuWfDr3ym3monToXRczohBOL+heVQ=",
+      "module": "github.com/ftrvxmtrx/tga",
+      "url": "https://proxy.golang.org/github.com/ftrvxmtrx/tga/@v/v0.0.0-20150524081124-bd8e8d5be13a.zip",
+      "version": "v0.0.0-20150524081124-bd8e8d5be13a"
+    },
+    {
+      "h1": "h1:NHZPxuUjJXQjX9itA785y/5NKSlI4HQ+S7noZsmI7hs=",
+      "module": "github.com/fxamacker/cbor/v2",
+      "url": "https://proxy.golang.org/github.com/fxamacker/cbor/v2/@v/v2.9.6.zip",
+      "version": "v2.9.6"
+    },
+    {
+      "h1": "h1:qLwI1I70+NjRFUR3zs1JPUCgaCXSh3SW62uAKT1mSBM=",
+      "module": "github.com/x448/float16",
+      "url": "https://proxy.golang.org/github.com/x448/float16/@v/v0.8.4.zip",
+      "version": "v0.8.4"
+    },
+    {
+      "h1": "h1:za/8gVz++PPZqmZJBNSISICN5Rrj5zixP/8K++fgmqo=",
+      "module": "golang.org/x/image",
+      "url": "https://proxy.golang.org/golang.org/x/image/@v/v0.47.0.zip",
+      "version": "v0.47.0"
+    },
+    {
+      "h1": "h1:jdZv93Tt4ioR8yW1CoNsvSxrcZlCXAUU1aZXN7gpXUA=",
+      "module": "github.com/goccy/go-json",
+      "url": "https://proxy.golang.org/github.com/goccy/go-json/@v/v0.11.2.zip",
+      "version": "v0.11.2"
+    },
+    {
+      "h1": "h1:zS9vebldgbQqktK4H0lUqWrG8P0NxCJVqcj7ZpNnwd4=",
+      "module": "github.com/go-audio/audio",
+      "url": "https://proxy.golang.org/github.com/go-audio/audio/@v/v1.0.0.zip",
+      "version": "v1.0.0"
+    },
+    {
+      "h1": "h1:d8iCGbDvox9BfLagY94fBynxSPHO80LmZCaOsmKxokA=",
+      "module": "github.com/go-audio/riff",
+      "url": "https://proxy.golang.org/github.com/go-audio/riff/@v/v1.0.0.zip",
+      "version": "v1.0.0"
+    },
+    {
+      "h1": "h1:jQgLtbqBzY7G+BM8fXF7AHUk1uHUviWS4X39d5rsL2g=",
+      "module": "github.com/go-audio/wav",
+      "url": "https://proxy.golang.org/github.com/go-audio/wav/@v/v1.1.0.zip",
+      "version": "v1.1.0"
+    }
+  ],
+  "npm": [],
+  "pypi": [
+    {
+      "name": "cbor2",
+      "url": "https://pypi.org/project/cbor2/6.1.5/",
+      "version": "6.1.5"
+    },
+    {
+      "name": "numpy",
+      "url": "https://pypi.org/project/numpy/2.5.4/",
+      "version": "2.5.4"
+    },
+    {
+      "name": "opencv-python-headless",
+      "url": "https://pypi.org/project/opencv-python-headless/5.0.0.93/",
+      "version": "5.0.0.93"
+    },
+    {
+      "name": "pillow",
+      "url": "https://pypi.org/project/pillow/12.2.0/",
+      "version": "12.2.0"
+    },
+    {
+      "name": "pypng",
+      "url": "https://pypi.org/project/pypng/0.20220715.0/",
+      "version": "0.20220715.0"
+    },
+    {
+      "name": "scipy",
+      "url": "https://pypi.org/project/scipy/1.18.1/",
+      "version": "1.18.1"
+    },
+    {
+      "name": "ujson",
+      "url": "https://pypi.org/project/ujson/6.0.0/",
+      "version": "6.0.0"
+    }
+  ],
+  "sources": [
+    {
+      "bytes": 63179698,
+      "license": "MIT",
+      "name": "JSONTestSuite",
+      "sha256": "32ab2fb37cc26679dbd9164dbb7053bcef10134643d53cb0cef45de7680dcdcc",
+      "url": "https://github.com/nst/JSONTestSuite/archive/1ef36fa01286573e846ac449e8683f8833c5b26a.tar.gz",
+      "version": "commit 1ef36fa (2024-11-22)"
+    },
+    {
+      "bytes": 68521,
+      "license": "permission to use, copy, modify and distribute",
+      "name": "PngSuite",
+      "sha256": "0294b244c95a8342c01b00010cf34abdcabc7c6a34fd0fe1bd963917537bfdc8",
+      "url": "http://www.schaik.com/pngsuite/PngSuite-2017jul19.tgz",
+      "version": "2017jul19"
+    },
+    {
+      "bytes": 623952,
+      "license": "MIT",
+      "name": "jansson",
+      "sha256": "0c7114dc0b2d22a670724a1f95922029d7077c19dbf79a584cb8084d2f267f2f",
+      "url": "https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz",
+      "version": "2.15.1"
+    },
+    {
+      "bytes": 317101,
+      "license": "MIT",
+      "name": "libcbor",
+      "sha256": "a8c1516e741562cf95aa4479c64916c3d4d2623e24fdc35e414e2320e7300aae",
+      "url": "https://github.com/PJK/libcbor/archive/refs/tags/v0.14.0.tar.gz",
+      "version": "0.14.0"
+    },
+    {
+      "bytes": 1592190,
+      "license": "libpng-2.0",
+      "name": "libpng",
+      "sha256": "a9d4df463d36a6e5f9c29bd6f4967312d17e996c1854f3511f833924eb1993cf",
+      "url": "https://github.com/pnggroup/libpng/archive/refs/tags/v1.6.58.tar.gz",
+      "version": "1.6.58"
+    },
+    {
+      "bytes": 312689,
+      "license": "Zlib",
+      "name": "lodepng",
+      "sha256": "6aec876971ec860527859458d3095220fc5ee1258ec37eb59e1e7dd9cf136a81",
+      "url": "https://raw.githubusercontent.com/lvandeve/lodepng/e584a8490db1b76b81bf298c11c09d3b55d9c270/lodepng.cpp",
+      "version": "commit e584a84 (2026-10-06)"
+    },
+    {
+      "bytes": 108843,
+      "license": "Zlib",
+      "name": "lodepng",
+      "sha256": "9a1fca0238c38333bdc8545336961b73fd0b76957bbacf033186991be9d7cf85",
+      "url": "https://raw.githubusercontent.com/lvandeve/lodepng/e584a8490db1b76b81bf298c11c09d3b55d9c270/lodepng.h",
+      "version": "commit e584a84 (2026-10-06)"
+    },
+    {
+      "bytes": 9335,
+      "license": "MIT",
+      "name": "microtar",
+      "sha256": "3bb3ab9bbbf2a3a5720fcbf391f7214ee2ee76ebcd9fe0e6380d1f0b744b0a5b",
+      "url": "https://raw.githubusercontent.com/rxi/microtar/27076e1b9290e9c7842bb7890a54fcf172406c84/src/microtar.c",
+      "version": "commit 27076e1 (2017-08-31, after v0.1.0)"
+    },
+    {
+      "bytes": 1958,
+      "license": "MIT",
+      "name": "microtar",
+      "sha256": "cbba3488d2671a16e9281d3f0c8d8d44e504429955fdcc224a469779feebcb42",
+      "url": "https://raw.githubusercontent.com/rxi/microtar/27076e1b9290e9c7842bb7890a54fcf172406c84/src/microtar.h",
+      "version": "commit 27076e1 (2017-08-31, after v0.1.0)"
+    },
+    {
+      "bytes": 953436,
+      "license": "MIT",
+      "name": "nlohmann-json",
+      "sha256": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+      "url": "https://github.com/nlohmann/json/releases/download/v3.12.0/json.hpp",
+      "version": "3.12.0"
+    },
+    {
+      "bytes": 312532,
+      "license": "BSD-3-Clause",
+      "name": "qcbor",
+      "sha256": "286badcef7227533fcd5840386177ff20b1a53ca29f1544092b1fc36d020ade8",
+      "url": "https://github.com/laurencelundblade/QCBOR/archive/refs/tags/v1.6.1.tar.gz",
+      "version": "1.6.1"
+    },
+    {
+      "bytes": 1116703,
+      "license": "MIT",
+      "name": "rapidjson",
+      "sha256": "2d2601a82d2d3b7e143a3c8d43ef616671391034bc46891a9816b79cf2d3e7a8",
+      "url": "https://github.com/Tencent/rapidjson/archive/24b5e7a8b27f42fa16b96fc70aade9106cf7102f.tar.gz",
+      "version": "commit 24b5e7a (2025-02-05)"
+    },
+    {
+      "bytes": 283010,
+      "license": "MIT OR Unlicense",
+      "name": "stb-master",
+      "sha256": "594c2fe35d49488b4382dbfaec8f98366defca819d916ac95becf3e75f4200b3",
+      "url": "https://raw.githubusercontent.com/nothings/stb/a7d4c2175630e1ea5b6f8dd00ab96fed0b97b96d/stb_image.h",
+      "version": "commit a7d4c21 (2026-10-19)"
+    },
+    {
+      "bytes": 3694724,
+      "license": "Apache-2.0 OR MIT",
+      "name": "wuffs",
+      "sha256": "458066457347bd6d9bc3c906aa8292bea4488577727569ddd9436fdd89d5f04d",
+      "url": "https://raw.githubusercontent.com/google/wuffs/v0.4.0-alpha.12/release/c/wuffs-v0.4.c",
+      "version": "v0.4.0-alpha.12"
+    },
+    {
+      "bytes": 424765,
+      "license": "MIT",
+      "name": "yyjson",
+      "sha256": "d2d58ef0a3b2267862dc363832c4f3185fd375aea933d5d3419d1a940d6ece2e",
+      "url": "https://raw.githubusercontent.com/ibireme/yyjson/0.13.0/src/yyjson.c",
+      "version": "0.13.0"
+    },
+    {
+      "bytes": 330896,
+      "license": "MIT",
+      "name": "yyjson",
+      "sha256": "ef803cda5c06b8962face6dfa39c3284b3bcf3e73f4d7317664690cc779679ca",
+      "url": "https://raw.githubusercontent.com/ibireme/yyjson/0.13.0/src/yyjson.h",
+      "version": "0.13.0"
+    },
+    {
+      "bytes": 3177444,
+      "license": "MIT",
+      "name": "libxml2",
+      "sha256": "98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821",
+      "url": "https://download.gnome.org/sources/libxml2/2.15/libxml2-2.15.4.tar.xz",
+      "version": "2.15.4"
+    },
+    {
+      "bytes": 398377,
+      "license": "MIT",
+      "name": "pugixml",
+      "sha256": "4cee1ca4aad395170f4c7a07824f3bdd41f28316c6e1e1090a1425b278ec0b4b",
+      "url": "https://github.com/zeux/pugixml/releases/download/v1.16/pugixml-1.16.tar.gz",
+      "version": "1.16"
+    },
+    {
+      "bytes": 642878,
+      "license": "Zlib",
+      "name": "tinyxml2",
+      "sha256": "5556deb5081fb246ee92afae73efd943c889cef0cafea92b0b82422d6a18f289",
+      "url": "https://github.com/leethomason/tinyxml2/archive/refs/tags/11.0.0.tar.gz",
+      "version": "11.0.0"
+    },
+    {
+      "bytes": 641522,
+      "license": "W3C Software and Document License",
+      "name": "xmlts",
+      "sha256": "9b61db9f5dbffa545f4b8d78422167083a8568c59bd1129f94138f936cf6fc1f",
+      "url": "https://www.w3.org/XML/Test/xmlts20130923.tar.gz",
+      "version": "20130923"
+    },
+    {
+      "bytes": 47210,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "cfbc1821b7dd3d288d4223859c454d28065f4fbf23eabcdc77a13166a61fd37f",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-Alaw-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 47252,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "c10cf96c55bf6c6d07a0a17172ec42ee2356f168866684f1b46bf0a39881c554",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-AlawWE-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 188168,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "97b727164757c1f6ee556b331cd648fbbde113a2921313c8831907475ccc0477",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-float32-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 188210,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "75e6b774500487e1bd6b3eb91692873108fa7640f34379a14fb1d1989346a57b",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-float32WE-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 376112,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "41108058cb2d5374f04dc85a33aee3132486600504346330b696fb7aac6e3ce2",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-float64-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 376154,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "c5372f6e79616369f91a7347f91020616a24e5b9eacbe2b3a5ee2ad14815d245",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-float64WE-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 94204,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "3ed8c43b73c71b60c6166d4a8583df865f13870573c417a829530ea70fe13b94",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-int12-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 94228,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "da5b129959f163a1e23f53ff66acdf45f57e4c98fbce09f5f755788a22c2d74b",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-int12WE-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 94182,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "1db7bf2d98d753166cd324c30e893f6897c2c6031e1114e97b8930761f7562e0",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-int16-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 94226,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "d1ffc43a0a3eb748b772669bbf492bb7b9c40e5637e38e96752b67f26ee5164b",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-int16WE-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 141168,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "f6632b210fa2168bf2950ffcf18343c8560e3db815a8ca1cbffc26bbf6776bef",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-int24-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 141192,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "9261b8613060992d6dc0d1c19d896afad91af693dbe71d82066793b427c7c708",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-int24WE-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 188154,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "fe5eaca5210f3bad92b7d155eb29b78b8b6eb1cd62376fab4607d8810567b835",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-int32-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 188178,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "0faf7b446b97d3252714f1a4179de3f03bf0744b1f397c381b86d10c5a409885",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-int32WE-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 47210,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "aef5dcee22513418d90dcd9aa45bdd635888fb0e1ca8e35269b6cd4ad3261798",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-mulaw-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 47252,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "80315904994a8889b11552ba9bfc278968fe1d0b10b7e82932148b79175b25ef",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-mulawWE-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 47196,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "c97b28845f2946d530f1a3b8f0a18b5742d2d27a8af17cfeee7849e6984672ac",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-uint8-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 47240,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "e160dc4ed220ad3b4296ed8f8ca7ffad60098afa7cc90232a72c20323808bba8",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/AFsp/M1F1-uint8WE-AFsp.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 9370,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "bc361d7f6a07a93563ac5d3cb7e3c1b9da604a7f49b0917c909341dadd69587f",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/CCRMA/truspech.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 2706,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "dff8426a2ed4320d0a02425e6b75163ecb69dac88360d117350289f5351b842d",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/CCRMA/voxware.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 23948,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "beb94fba0333a7e06d1731d07c37574c7231025f0ba73cf9e35b9bad6c3a12aa",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/Goldwave/addf8-Alaw-GW.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 5018,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "15799fe709b1d7d86a888b0dc8dbf3e528e36472c9abad1a31b58e9ba19d858f",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/Goldwave/addf8-GSM-GW.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 23948,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "8ae40daa5f3a8c9de8e85e077430dda2ed884e143fa4a5016f704fe29bce8812",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/Goldwave/addf8-mulaw-GW.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 3089060,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "eca53093b374070d43ebfd409c0c05cf9a83b5d8bc92c47a213ca733b27f8b0a",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/Microsoft/6_Channel_ID.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 9273320,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "28d51a19272c1d11445d59028e4500820c7bdc74908c430cb3c6fdf59c9682fd",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/Microsoft/8_Channel_ID.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 66,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "085bf800f56bfd85a4177912061cec94308b04e64fcd92975e2fafc2d3840f20",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/Perverse/Pmiscck.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 73,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "d7eaa5258d9a599e23f46989da4e54b7c7bac48c025330146c3b5b1808f1b1f3",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/Perverse/Ptjunk.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 1352316,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "c75be6c9179f9b26e9f9e252d13d04d40b5df680e5d47b950051ab3fb81b243e",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/SoundCardAttrition/4ch.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 844172,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "17e43944d38c24533441c3bf46b4f1bca0f7141b97233c3780c80fd56d4480ea",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/SoundCardAttrition/drmapan.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 234278,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "b2521dfb3ea0fbf19356852b31f216b35bc39b1339ef92be7bf78f8154575087",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/SoundCardAttrition/stereofl.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 118200,
+      "license": "public samples",
+      "name": "afsp-wave-samples",
+      "sha256": "190cdce2162c40e387e606962ca16369e42813d21423e3c452d24c4ed37311af",
+      "url": "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/Samples/SoundCardAttrition/stereol.wav",
+      "version": "page of 2017 (P. Kabal, McGill University)"
+    },
+    {
+      "bytes": 13370,
+      "license": "PSF-2.0",
+      "name": "cpython-audiodata",
+      "sha256": "0c7b9ee51db4a46087da7530ade979f38e5de7a2e068b5a58cc9cc543aa8e394",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.14.7/Lib/test/audiodata/pluck-pcm16.wav",
+      "version": "v3.14.7"
+    },
+    {
+      "bytes": 19922,
+      "license": "PSF-2.0",
+      "name": "cpython-audiodata",
+      "sha256": "0c7a222a2d24b2ecc8523b399aeaa3dd52b113f0ef7ffe0720f669ca21e133b9",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.14.7/Lib/test/audiodata/pluck-pcm24-ext.wav",
+      "version": "v3.14.7"
+    },
+    {
+      "bytes": 19984,
+      "license": "PSF-2.0",
+      "name": "cpython-audiodata",
+      "sha256": "802304af89c305a0d5feb8bf6ba9c7b3abfb6d5e620ba6d4f4d69277ef315e22",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.14.7/Lib/test/audiodata/pluck-pcm24.wav",
+      "version": "v3.14.7"
+    },
+    {
+      "bytes": 26598,
+      "license": "PSF-2.0",
+      "name": "cpython-audiodata",
+      "sha256": "ac87068283e5d1d92cfe4dfb2cc50d5ea5341d5ac0efadfa47db48595daafcfc",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.14.7/Lib/test/audiodata/pluck-pcm32.wav",
+      "version": "v3.14.7"
+    },
+    {
+      "bytes": 6756,
+      "license": "PSF-2.0",
+      "name": "cpython-audiodata",
+      "sha256": "5b7af05fa928568dc9dbf39845da83a48720e019214a0f250aa5e8de0ebec4bb",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.14.7/Lib/test/audiodata/pluck-pcm8.wav",
+      "version": "v3.14.7"
+    },
+    {
+      "bytes": 352844,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "1e2b6d93f83314a7b68330cd1e236ac7927cf6f02e0dad48e059a363f6aa089b",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/32bit.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 88244,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "50cf8c52f3e3af7e77053c3cb2e3dd307ec3dd6962054a9cc25b94c106363f11",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/8bit.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 143786,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "184a63609dd650462580db8e35c321ad2d0fbd77dfb5e0af45530a247d5bfa4d",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/bass.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 27074,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "96a8fe649812c99a93b0eb1e40be7ac494736e2d02ff65969aea1d5f83a18e53",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/bwf.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 132136,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "c5ca3ab966c01813f0ccc9bb3a27dd756c474e9534f70c0b7e774bd6c8fef8e9",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/dirty-kick-24b441k.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 434838,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "d57100648f4632cee30aaea8e018f2618da9b25dac6e03cd393795232a52774c",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/flloop.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 31692,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "8ee790d3e554027b74d5414d9e79fa122c5b83c1058028431c53da3af1efcf5d",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/kick-16b441k.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 9012,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "31dfc6eb17f49d3661bf026b25fa98078c70cf95db2e91fcfdf77388734631ce",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/kick.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 104196,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "8bc326dc4722280a5f51d966abfffbeec6e432167d6e52b821d7f084737563cb",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/listChunkInHeader.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 176720,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "576386e2b24b3055d0bd3a1a5b42f5215397fdd4520031b4fcef78c53b2091be",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/listinfo.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 3441572,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "5ae93540ccd26da43582b831425da94e7eac29c04b1ceeb35461bb631e74ea7a",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/misaligned-chunk.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 24908,
+      "license": "Apache-2.0",
+      "name": "go-audio-wav-tests",
+      "sha256": "69d515b608180fe4e00c9ac77661a9c8644c3c79e71f3d5366d5dd20fe5ba9ba",
+      "url": "https://raw.githubusercontent.com/go-audio/wav/v1.1.0/fixtures/padded24b.wav",
+      "version": "v1.1.0"
+    },
+    {
+      "bytes": 37,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "6774a2f1a32c37b136312b37a307aac7d807f4e314487cd48b2ff7b678c98ac8",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/fuzz/crash-24728523ef4be15c838293b676f6853e73723bf4.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 41,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "78aa38d671b1798bd8eb53127aa0e0791b9395d7f485bd9b403cd8d06737e0e4",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/fuzz/crash-b8447179832529c48f9c6bf17feab6337bbc78ea.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 39,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "1d6ebe1915c26dc2d452f40edaecb5f7cdfdda052fb3792a9b7a5274d81bfa32",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/fuzz/crash-cbd757427cea12bd8a21f86cd8cf74d98ce56bee.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 236,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "f51c2eae01d959402f1a5b2e6733e46472888f0b08d9661a5705684e3f782c68",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/fuzz/crash-e5471f5b58397287b509db7d026e95f1724454f5.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 45,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "ecc1b535f17637d7d4fb4cce3d4544622ca1e4359500edc7db8389643f303be0",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/fuzz/crash-e879de4eb4d206c59e21f0e01def16457af80fdc.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 22,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "7c9c20c0bd5c59325969d3531d1e52c7d15a724f284174aee2381db6a8e188c7",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/fuzz/oom-48ae4cd061ff8578ad3f23dc87624bd365cf5216.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 808,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "3377a068b31b7db0f00744b3dfaeee19f046621f4106fc463d8a743f47c015b2",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/nonstandard-01.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 84,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "bcc284baf80e2abad227dc5e78eaf203957b68f0ac51cfaa832eb2783681aa6d",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/nonstandard-02.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 86,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "d89ccf13dd28d157ab95c4e0fac772e44fd406bee1e5a9604fa4fa9cfc0afb40",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/pcmwaveformat-16bit-44100Hz-mono-extra.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 52,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "dd0c1bcd4356795a3a0214150262405b981636d97b85a756586df4e07c7bf627",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/pcmwaveformat-16bit-44100Hz-mono.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 60,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "e8a891abe7148fa848c0f934d7d13cd50e5b8aab0d31104ae44b6edb641d27e3",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/pcmwaveformat-24bit-4byte-48kHz-stereo.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 48,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "58727f6cb954dbca1a0592d6fb33c71d103419c3857a246d8578ef1d64e270fb",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/pcmwaveformat-8bit-44100Hz-mono.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 268,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "599869f7ba3d1d10b013985976a8caf974d7ae571d4b920c2d18ec29fda64585",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/pop.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 88,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "278359a914ab85aff1840762053df6b1c0de9afe7de8ea81d9ec0d45fd193872",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/waveformatex-16bit-44100Hz-mono-extra.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 54,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "a24ac8c34b92d120f457d46da7fcdbe6c353a2c6a3d441d40af2e43d4fdffd51",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/waveformatex-16bit-44100Hz-mono.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 62,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "83346c35b24de1950b52988be8a90449969bf6eb4a40b194ecd66a08afb44cac",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/waveformatex-16bit-44100Hz-stereo.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 50,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "f1994f24a87832ce675f255c8bac2c96b03d5c69578e9a2b90022a6b45750d91",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/waveformatex-8bit-11025Hz-mono.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 62,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "9979532d223750e1f9eeea99d59f7dc11c7f095b087d6c5a0a7a8e81410a2e38",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/waveformatex-ieeefloat-44100Hz-mono.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 80,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "5c6f48b1abda137ef3c714d61c85505abd07b60990cc69fc709e2af988978b81",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/waveformatextensible-24bit-192kHz-mono.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 84,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "9278d1171735f18d1b88c8b961b7715884b2d21a87978d84a55e2098d57bca0d",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/waveformatextensible-24bit-4byte-48kHz-stereo.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 84,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "1ebf1b85fb7c4c055b653703040d5e7029ede8d90a2e43ed9da920ec6dc1f3ca",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/waveformatextensible-32bit-48kHz-stereo.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 236,
+      "license": "Apache-2.0",
+      "name": "hound-tests",
+      "sha256": "8193c81d59f34c4b77c3d2d6d692344306c540e0e93c94eeab72543d721038a4",
+      "url": "https://raw.githubusercontent.com/ruuda/hound/v3.5.1/testsamples/waveformatextensible-ieeefloat-44100Hz-mono.wav",
+      "version": "v3.5.1"
+    },
+    {
+      "bytes": 730760,
+      "license": "LGPL-2.1-or-later",
+      "name": "libsndfile",
+      "sha256": "3799ca9924d3125038880367bf1468e53a1b7e3686a934f098b7e1d286cdb80e",
+      "url": "https://github.com/libsndfile/libsndfile/releases/download/1.2.2/libsndfile-1.2.2.tar.xz",
+      "version": "1.2.2"
+    },
+    {
+      "bytes": 74,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "87c097b16e7f4a1291d7deedfddf935139600ea399fbbc0afc47151ae711f9a6",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-1234Hz-le-1ch-10S-20bit-extra.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 3586,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "823bfffe783dc47fec9b7e21cb109b0a03b800ffbe3d901f0ce02b1f9a269233",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-44100Hz-2ch-32bit-float-be.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 3586,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "1f42cbcafda573682ecd81a7c780d65d4eaf079ec9ad15fe1bd0dde2a1a1d213",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-44100Hz-2ch-32bit-float-le.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 17720,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "28acfd497bff477817fc055e103dafca16278f806f0f5bb20e22a9093dee959d",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-44100Hz-be-1ch-4bytes.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 72,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "617d60f2a7423801b5eaf5fd1baab84ac7c28f6655935f7d8f30d0f12d335982",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-44100Hz-le-1ch-4bytes-early-eof-no-data.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 1024,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "6c5aec46ac344179ac683b630fa4c53fc859e631183326829adfa46bf0ba18d9",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-44100Hz-le-1ch-4bytes-early-eof.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 13,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "ccc9e1bd9beb3f893239629529f6c19decafd37c6fce0a976211cdc6c0310c9e",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-44100Hz-le-1ch-4bytes-incomplete-chunk.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 17756,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "1922690ae7b396f1db84fdc2af88cd5a6cf8cc6e3a5d9ea3722d9f5ad88c3749",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-44100Hz-le-1ch-4bytes-rf64.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 17720,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "f6a4c2be981dcf7ada79c54dd558a08073e742305fe3bc665e877d8820ec1229",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-44100Hz-le-1ch-4bytes.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 7792,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "12a6019c4813c532af69302d740e47225e3b0821488def77cb885ac11e8fcaed",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-48000Hz-2ch-64bit-float-le-wavex.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 90,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "84661c8714058ebb6f642068d142e2fb1759f24aea5dc29d4e5dcd4947ea7bc9",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-be-3ch-5S-24bit.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 70,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "0685020dcb771a263f24957f1e88211779b301e6d3d7c8f4d9cf8c3a7d7d2b15",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-le-1ch-1byte-ulaw.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 1644,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "47a109b21bd0a79615478181f6ee0a867e4733554c7c9523d3cda2f2d901209f",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-le-2ch-1byteu.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 90,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "b76320ae2de1e892d00de92bc0884304e686e3a394cc7ca7533d2929bbcea4d5",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-le-3ch-5S-24bit-inconsistent.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 126,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "8921b2aa8b97e7735a101df7b732976b5d4d44863dec61b8d3fa6a585fe4e4b4",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-le-3ch-5S-24bit-rf64.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 90,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "c82bf4ba1faec7fb2426cc5e3a3ce88346019376503bf930e4724732ab55c88d",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-le-3ch-5S-24bit.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 120,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "a22315b1057dfaa181cff670b1f024800f416573635db1f8cf1086bef753d116",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-le-3ch-5S-36bit.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 134,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "7bded7a0facf1890c887c9ceea68a2fff562639c95966b783a73d0a03375763b",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-le-3ch-5S-45bit.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 150,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "c1ba272a5cefcd0fdb418c81b23f86c278a164e867d2ec5f2a12ff9c434218d7",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-le-3ch-5S-53bit.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 164,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "52ee503d071bb671659f139de33146c698930b8c20769e893a8609d95319214d",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-le-3ch-5S-64bit.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 116,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "d45ebb87cb6bdb1cf40b92b6d53f72f60b29706034aa748ecec976be302b00cb",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-le-4ch-9S-12bit.wav",
+      "version": "v1.18.1"
+    },
+    {
+      "bytes": 89,
+      "license": "BSD-3-Clause",
+      "name": "scipy-wav-tests",
+      "sha256": "4c9bc653b1a9817742addae3ccc943b6989e0cc9c32be95630caa55a34f6dc16",
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/io/tests/data/test-8000Hz-le-5ch-9S-5bit.wav",
+      "version": "v1.18.1"
+    }
+  ],
+  "system": [
+    {
+      "name": "ffmpeg",
+      "url": "https://ffmpeg.org/",
+      "version": "7:7.1.5-0+deb13u1"
+    },
+    {
+      "name": "imagemagick",
+      "url": "https://www.imagemagick.org/",
+      "version": "8:7.1.1.43+dfsg1-1+deb13u12"
+    },
+    {
+      "name": "libgd3",
+      "url": "https://libgd.github.io/",
+      "version": "2.3.3-14~deb13u1"
+    },
+    {
+      "name": "libgdk-pixbuf-2.0-0",
+      "url": "https://www.gtk.org/",
+      "version": "2.42.12+dfsg-4+deb13u1"
+    },
+    {
+      "name": "libjson-c5",
+      "url": "https://github.com/json-c/json-c/wiki",
+      "version": "0.18+ds-1"
+    },
+    {
+      "name": "libsimdjson-dev",
+      "url": "https://github.com/lemire/simdjson",
+      "version": "3.12.3-1"
+    },
+    {
+      "name": "netpbm",
+      "url": "https://netpbm.sourceforge.net/",
+      "version": "2:11.10.02-1"
+    },
+    {
+      "name": "openjdk-21-jdk-headless",
+      "url": "https://openjdk.java.net/",
+      "version": "21.0.12.1+1-1~deb13u1"
+    },
+    {
+      "name": "p7zip-full",
+      "url": "https://7-zip.org/",
+      "version": "16.02+transitional.1"
+    },
+    {
+      "name": "tar",
+      "url": "https://www.gnu.org/software/tar/",
+      "version": "1.35+dfsg-3.1"
+    },
+    {
+      "name": "unar",
+      "url": "https://theunarchiver.com/command-line",
+      "version": "1.10.8+ds1-9"
+    }
+  ],
+  "toolchains": {
+    "clang": "Debian clang version 19.1.7 (3+b1)",
+    "go": "go version go1.27.1 linux/arm64",
+    "java": "openjdk version \"21.0.12.1\" 2026-08-18",
+    "node": "v26.10.0",
+    "platform": "Linux-7.0.14-linuxkit-aarch64-with-glibc2.41",
+    "python (implementations)": "Python 3.14.9",
+    "rustc": "error: rustup could not choose a version of rustc to run, because one wasn't specified explicitly, and no default is configured."
+  }
+}

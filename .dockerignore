@@ -1,0 +1,15 @@
+.git
+.venv
+**/.venv
+**/build
+**/__pycache__
+**/*.pyc
+**/*.egg-info
+**/*.profraw
+**/*.profdata
+**/.pytest_cache
+evaluation/results
+**/*_harness
+**/*.dSYM
+**/libarchive-3.8.7
+.DS_Store

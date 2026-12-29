@@ -1,0 +1,807 @@
+{
+  "format": "cbor_large",
+  "harness_sha256": "362c41c6620ca08c0c1033425014b37341e5672661e9f69f9dc976dfa2d0dcb5",
+  "units": 30,
+  "failed_units": [],
+  "distinct_inputs": 30872,
+  "implementations": [
+    {
+      "name": "tinycbor",
+      "version": "0.6.0",
+      "language": "C (ASan+UBSan)",
+      "seconds": 30.5
+    },
+    {
+      "name": "libcbor",
+      "version": "0.14.0",
+      "language": "C (ASan+UBSan)",
+      "seconds": 30.9
+    },
+    {
+      "name": "qcbor",
+      "version": "1.6.1",
+      "language": "C (ASan+UBSan)",
+      "seconds": 31.4
+    },
+    {
+      "name": "cbor2",
+      "version": "6.1.5",
+      "language": "Python",
+      "seconds": 32.9
+    },
+    {
+      "name": "go-fxamacker/cbor",
+      "version": "2.9.6",
+      "language": "Go",
+      "seconds": 32.8
+    },
+    {
+      "name": "rust-ciborium",
+      "version": "0.2.2",
+      "language": "Rust",
+      "seconds": 31.4
+    }
+  ],
+  "missing": [],
+  "missing_allowed": false,
+  "agreeing_inputs": 26436,
+  "classes": [
+    {
+      "signature": "libcbor: reject; rust-ciborium: reject",
+      "inputs": 1513,
+      "dissent": [
+        [
+          "libcbor",
+          "reject"
+        ],
+        [
+          "rust-ciborium",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "array/1/indefinite": 111,
+        "array/2/indefinite": 132,
+        "tag/conversion": 141,
+        "map/2/indefinite": 170,
+        "simple": 238,
+        "array/3/indefinite": 77,
+        "map/3/indefinite": 77,
+        "array/1/definite": 109,
+        "map/1/definite": 73,
+        "map/2/definite": 16,
+        "map/1/indefinite": 164,
+        "map/4/indefinite": 52,
+        "array/4/indefinite": 47,
+        "array/3/definite": 22,
+        "array/2/definite": 44,
+        "tag/self-described": 36,
+        "map/3/definite": 4
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 30,
+        "fandango": 30
+      },
+      "class_shares": {
+        "fandango": 0.4421111111111111,
+        "tablao": 0.717,
+        "tablao-nopartition": 0.46955555555555556,
+        "tablao-noturns": 0.2831111111111111
+      },
+      "example_hex": "e0"
+    },
+    {
+      "signature": "qcbor: reject",
+      "inputs": 1467,
+      "dissent": [
+        [
+          "qcbor",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "tag/conversion": 60,
+        "array/1/indefinite": 102,
+        "map/1/indefinite": 120,
+        "map/2/indefinite": 160,
+        "array/2/definite": 40,
+        "nint": 342,
+        "array/2/indefinite": 152,
+        "array/3/indefinite": 65,
+        "tag/decimal": 223,
+        "map/3/indefinite": 62,
+        "map/4/indefinite": 21,
+        "array/4/indefinite": 36,
+        "array/3/definite": 2,
+        "map/1/definite": 17,
+        "array/1/definite": 27,
+        "map/2/definite": 25,
+        "tag/self-described": 10,
+        "tag/epoch": 1,
+        "array/4/definite": 2
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 30,
+        "fandango": 30
+      },
+      "class_shares": {
+        "fandango": 0.5813333333333334,
+        "tablao": 0.7614444444444445,
+        "tablao-nopartition": 0.5894444444444444,
+        "tablao-noturns": 0.33444444444444443
+      },
+      "example_hex": "d801f9ffa6"
+    },
+    {
+      "signature": "go-fxamacker/cbor: reject; qcbor: reject",
+      "inputs": 408,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "reject"
+        ],
+        [
+          "qcbor",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "map/2/indefinite": 67,
+        "tag/epoch": 79,
+        "map/1/definite": 42,
+        "map/1/indefinite": 64,
+        "array/3/indefinite": 23,
+        "map/4/indefinite": 17,
+        "array/2/indefinite": 18,
+        "map/3/indefinite": 25,
+        "tag/conversion": 13,
+        "array/4/indefinite": 9,
+        "map/2/definite": 21,
+        "array/1/definite": 10,
+        "map/3/definite": 5,
+        "array/1/indefinite": 6,
+        "array/3/definite": 3,
+        "tag/self-described": 2,
+        "array/2/definite": 4
+      },
+      "units_exposing": {
+        "tablao": 28,
+        "tablao-noturns": 24,
+        "tablao-nopartition": 30,
+        "fandango": 24
+      },
+      "class_shares": {
+        "fandango": 0.42433333333333334,
+        "tablao": 0.6983333333333334,
+        "tablao-nopartition": 0.4617777777777778,
+        "tablao-noturns": 0.181
+      },
+      "example_hex": "c1fa77167068"
+    },
+    {
+      "signature": "go-fxamacker/cbor: map.kind; rust-ciborium: map.kind",
+      "inputs": 288,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "map.kind"
+        ],
+        [
+          "rust-ciborium",
+          "map.kind"
+        ]
+      ],
+      "classes": {
+        "map/1/definite": 37,
+        "map/3/indefinite": 42,
+        "map/2/indefinite": 53,
+        "map/1/indefinite": 84,
+        "array/4/indefinite": 17,
+        "map/3/definite": 1,
+        "array/2/indefinite": 13,
+        "array/3/indefinite": 10,
+        "map/4/indefinite": 13,
+        "map/2/definite": 6,
+        "tag/self-described": 2,
+        "array/2/definite": 1,
+        "tag/conversion": 9
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 17,
+        "tablao-nopartition": 27,
+        "fandango": 23
+      },
+      "class_shares": {
+        "fandango": 0.32,
+        "tablao": 0.555,
+        "tablao-nopartition": 0.3264444444444444,
+        "tablao-noturns": 0.11733333333333333
+      },
+      "example_hex": "a1399fc6f7"
+    },
+    {
+      "signature": "go-fxamacker/cbor: array.kind; rust-ciborium: array.kind",
+      "inputs": 283,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "array.kind"
+        ],
+        [
+          "rust-ciborium",
+          "array.kind"
+        ]
+      ],
+      "classes": {
+        "map/2/indefinite": 24,
+        "array/3/indefinite": 24,
+        "array/2/indefinite": 79,
+        "tag/conversion": 11,
+        "map/3/indefinite": 17,
+        "array/1/indefinite": 35,
+        "map/4/indefinite": 7,
+        "array/4/indefinite": 12,
+        "array/1/definite": 35,
+        "array/2/definite": 31,
+        "map/3/definite": 2,
+        "array/3/definite": 2,
+        "tag/self-described": 2,
+        "map/2/definite": 2
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 18,
+        "tablao-nopartition": 28,
+        "fandango": 17
+      },
+      "class_shares": {
+        "fandango": 0.3433333333333333,
+        "tablao": 0.5861111111111111,
+        "tablao-nopartition": 0.3468888888888889,
+        "tablao-noturns": 0.12088888888888889
+      },
+      "example_hex": "81f7"
+    },
+    {
+      "signature": "libcbor: reject; qcbor: reject; rust-ciborium: reject (tie)",
+      "inputs": 125,
+      "dissent": [
+        [
+          "libcbor",
+          "reject"
+        ],
+        [
+          "qcbor",
+          "reject"
+        ],
+        [
+          "rust-ciborium",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "map/3/indefinite": 28,
+        "map/2/indefinite": 14,
+        "array/3/indefinite": 20,
+        "array/2/indefinite": 21,
+        "array/4/indefinite": 7,
+        "array/1/definite": 3,
+        "array/1/indefinite": 6,
+        "array/2/definite": 5,
+        "map/1/indefinite": 5,
+        "map/4/indefinite": 11,
+        "map/2/definite": 1,
+        "tag/conversion": 2,
+        "tag/self-described": 1,
+        "array/4/definite": 1
+      },
+      "units_exposing": {
+        "tablao-nopartition": 24,
+        "tablao": 19,
+        "tablao-noturns": 9,
+        "fandango": 13
+      },
+      "class_shares": {
+        "fandango": 0.368,
+        "tablao": 0.6587777777777778,
+        "tablao-nopartition": 0.4043333333333333,
+        "tablao-noturns": 0.14455555555555555
+      },
+      "example_hex": "9ff8bc414dd805820d3814ff"
+    },
+    {
+      "signature": "cbor2: accepts; tinycbor: accepts",
+      "inputs": 83,
+      "dissent": [
+        [
+          "cbor2",
+          "accepts"
+        ],
+        [
+          "tinycbor",
+          "accepts"
+        ]
+      ],
+      "classes": {
+        "map/2/indefinite": 22,
+        "map/3/indefinite": 17,
+        "map/1/definite": 6,
+        "map/1/indefinite": 10,
+        "array/2/indefinite": 7,
+        "map/4/indefinite": 8,
+        "array/3/indefinite": 3,
+        "array/4/indefinite": 4,
+        "map/2/definite": 4,
+        "tag/conversion": 1,
+        "array/3/definite": 1
+      },
+      "units_exposing": {
+        "tablao": 17,
+        "tablao-nopartition": 17,
+        "fandango": 11,
+        "tablao-noturns": 3
+      },
+      "class_shares": {
+        "fandango": 0.28644444444444445,
+        "tablao": 0.48133333333333334,
+        "tablao-nopartition": 0.2956666666666667,
+        "tablao-noturns": 0.10911111111111112
+      },
+      "example_hex": "9fd801fbe384b7d134f7b813e09800ff"
+    },
+    {
+      "signature": "go-fxamacker/cbor: array.kind; libcbor: reject; rust-ciborium: reject",
+      "inputs": 64,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "array.kind"
+        ],
+        [
+          "libcbor",
+          "reject"
+        ],
+        [
+          "rust-ciborium",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "map/3/indefinite": 3,
+        "array/4/indefinite": 9,
+        "map/2/indefinite": 7,
+        "array/1/definite": 10,
+        "array/3/indefinite": 8,
+        "array/2/indefinite": 14,
+        "map/4/indefinite": 3,
+        "array/1/indefinite": 6,
+        "array/2/definite": 2,
+        "tag/conversion": 2
+      },
+      "units_exposing": {
+        "tablao": 14,
+        "tablao-nopartition": 10,
+        "tablao-noturns": 4,
+        "fandango": 11
+      },
+      "class_shares": {
+        "fandango": 0.31266666666666665,
+        "tablao": 0.5255555555555556,
+        "tablao-nopartition": 0.31822222222222224,
+        "tablao-noturns": 0.1111111111111111
+      },
+      "example_hex": "82f7f829"
+    },
+    {
+      "signature": "go-fxamacker/cbor: map.kind; libcbor: reject; rust-ciborium: reject",
+      "inputs": 47,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "map.kind"
+        ],
+        [
+          "libcbor",
+          "reject"
+        ],
+        [
+          "rust-ciborium",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "array/2/definite": 2,
+        "map/2/indefinite": 6,
+        "map/4/indefinite": 7,
+        "array/3/indefinite": 4,
+        "map/3/indefinite": 12,
+        "map/1/definite": 3,
+        "map/1/indefinite": 5,
+        "array/2/indefinite": 7,
+        "array/4/indefinite": 1
+      },
+      "units_exposing": {
+        "tablao-noturns": 4,
+        "fandango": 6,
+        "tablao": 12,
+        "tablao-nopartition": 10
+      },
+      "class_shares": {
+        "fandango": 0.2281111111111111,
+        "tablao": 0.374,
+        "tablao-nopartition": 0.229,
+        "tablao-noturns": 0.08933333333333333
+      },
+      "example_hex": "990001d817b900025ffff7399a45f8a0"
+    },
+    {
+      "signature": "go-fxamacker/cbor: item.kind; rust-ciborium: item.kind",
+      "inputs": 42,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "item.kind"
+        ],
+        [
+          "rust-ciborium",
+          "item.kind"
+        ]
+      ],
+      "classes": {
+        "tag/conversion": 17,
+        "map/3/indefinite": 5,
+        "array/2/indefinite": 4,
+        "map/1/indefinite": 5,
+        "array/1/definite": 6,
+        "map/1/definite": 4,
+        "array/3/indefinite": 1
+      },
+      "units_exposing": {
+        "tablao-nopartition": 13,
+        "fandango": 8,
+        "tablao": 16,
+        "tablao-noturns": 5
+      },
+      "class_shares": {
+        "fandango": 0.27455555555555555,
+        "tablao": 0.4127777777777778,
+        "tablao-nopartition": 0.30266666666666664,
+        "tablao-noturns": 0.1292222222222222
+      },
+      "example_hex": "d5f7"
+    },
+    {
+      "signature": "go-fxamacker/cbor: map.kind; qcbor: reject; rust-ciborium: map.kind",
+      "inputs": 26,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "map.kind"
+        ],
+        [
+          "qcbor",
+          "reject"
+        ],
+        [
+          "rust-ciborium",
+          "map.kind"
+        ]
+      ],
+      "classes": {
+        "map/3/indefinite": 8,
+        "map/4/indefinite": 3,
+        "map/2/indefinite": 6,
+        "array/4/indefinite": 2,
+        "tag/conversion": 1,
+        "map/1/indefinite": 3,
+        "array/2/indefinite": 3
+      },
+      "units_exposing": {
+        "tablao-nopartition": 9,
+        "tablao": 9,
+        "fandango": 2,
+        "tablao-noturns": 2
+      },
+      "class_shares": {
+        "fandango": 0.22077777777777777,
+        "tablao": 0.4078888888888889,
+        "tablao-nopartition": 0.24133333333333334,
+        "tablao-noturns": 0.07188888888888889
+      },
+      "example_hex": "9fd90017db0000000000000015bf41a5f738053b8612c4bc53709259396c1bf6ffff"
+    },
+    {
+      "signature": "cbor2: accepts; go-fxamacker/cbor: accepts; tinycbor: accepts",
+      "inputs": 25,
+      "dissent": [
+        [
+          "cbor2",
+          "accepts"
+        ],
+        [
+          "go-fxamacker/cbor",
+          "accepts"
+        ],
+        [
+          "tinycbor",
+          "accepts"
+        ]
+      ],
+      "classes": {
+        "array/3/indefinite": 4,
+        "map/3/indefinite": 9,
+        "array/2/definite": 1,
+        "array/4/indefinite": 4,
+        "map/4/indefinite": 6,
+        "map/1/definite": 1
+      },
+      "units_exposing": {
+        "tablao-nopartition": 7,
+        "fandango": 6,
+        "tablao": 3,
+        "tablao-noturns": 1
+      },
+      "class_shares": {
+        "fandango": 0.13111111111111112,
+        "tablao": 0.10677777777777778,
+        "tablao-nopartition": 0.10055555555555555,
+        "tablao-noturns": 0.03911111111111111
+      },
+      "example_hex": "9a000000029803fbdfb802c876a6fd25f7e53bed2c7cf369bea936"
+    },
+    {
+      "signature": "go-fxamacker/cbor: array.kind; qcbor: reject; rust-ciborium: array.kind",
+      "inputs": 23,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "array.kind"
+        ],
+        [
+          "qcbor",
+          "reject"
+        ],
+        [
+          "rust-ciborium",
+          "array.kind"
+        ]
+      ],
+      "classes": {
+        "array/1/indefinite": 4,
+        "map/3/indefinite": 3,
+        "array/4/indefinite": 5,
+        "array/2/indefinite": 6,
+        "array/3/indefinite": 3,
+        "array/2/definite": 1,
+        "array/1/definite": 1
+      },
+      "units_exposing": {
+        "tablao": 9,
+        "tablao-nopartition": 7,
+        "fandango": 5
+      },
+      "class_shares": {
+        "fandango": 0.203,
+        "tablao": 0.29555555555555557,
+        "tablao-nopartition": 0.19333333333333333,
+        "tablao-noturns": 0.0758888888888889
+      },
+      "example_hex": "9ffb02e9dd1fe814af15f7d900185805fa43fece8aff"
+    },
+    {
+      "signature": "go-fxamacker/cbor: reject; qcbor: reject; rust-ciborium: map.kind",
+      "inputs": 20,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "reject"
+        ],
+        [
+          "qcbor",
+          "reject"
+        ],
+        [
+          "rust-ciborium",
+          "map.kind"
+        ]
+      ],
+      "classes": {
+        "map/4/indefinite": 3,
+        "map/1/definite": 4,
+        "map/2/indefinite": 6,
+        "map/3/indefinite": 4,
+        "array/2/indefinite": 1,
+        "array/3/indefinite": 1,
+        "tag/conversion": 1
+      },
+      "units_exposing": {
+        "tablao-nopartition": 6,
+        "tablao-noturns": 3,
+        "fandango": 5,
+        "tablao": 3
+      },
+      "class_shares": {
+        "fandango": 0.22677777777777777,
+        "tablao": 0.37622222222222224,
+        "tablao-nopartition": 0.2232222222222222,
+        "tablao-noturns": 0.07988888888888888
+      },
+      "example_hex": "ba000000013b9b591349928bbb58f7"
+    },
+    {
+      "signature": "go-fxamacker/cbor: reject; qcbor: reject; rust-ciborium: array.kind",
+      "inputs": 9,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "reject"
+        ],
+        [
+          "qcbor",
+          "reject"
+        ],
+        [
+          "rust-ciborium",
+          "array.kind"
+        ]
+      ],
+      "classes": {
+        "map/3/indefinite": 5,
+        "map/2/indefinite": 1,
+        "array/3/indefinite": 1,
+        "tag/conversion": 1,
+        "array/2/indefinite": 1
+      },
+      "units_exposing": {
+        "fandango": 2,
+        "tablao-nopartition": 2,
+        "tablao": 1
+      },
+      "class_shares": {
+        "fandango": 0.18466666666666667,
+        "tablao": 0.34244444444444444,
+        "tablao-nopartition": 0.17577777777777778,
+        "tablao-noturns": 0.04855555555555555
+      },
+      "example_hex": "d817990003b8037ffffa8636beb73ba29a1629f11d6fb33b0b742b907ca239f619cb9d3b3b9fb47d9e826bd7f7590004479c3ec5"
+    },
+    {
+      "signature": "go-fxamacker/cbor: item.kind; libcbor: reject; rust-ciborium: reject",
+      "inputs": 4,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "item.kind"
+        ],
+        [
+          "libcbor",
+          "reject"
+        ],
+        [
+          "rust-ciborium",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "map/1/indefinite": 1,
+        "map/2/indefinite": 1,
+        "array/3/indefinite": 1,
+        "map/3/indefinite": 1
+      },
+      "units_exposing": {
+        "tablao": 1,
+        "tablao-noturns": 2,
+        "tablao-nopartition": 1
+      },
+      "class_shares": {
+        "fandango": 0.11644444444444445,
+        "tablao": 0.2068888888888889,
+        "tablao-nopartition": 0.13655555555555557,
+        "tablao-noturns": 0.04411111111111111
+      },
+      "example_hex": "b8025f44a5cc8197ffd817db000000000000d9f7f71a3414bc12f8e6"
+    },
+    {
+      "signature": "go-fxamacker/cbor: kind; rust-ciborium: kind",
+      "inputs": 4,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "kind"
+        ],
+        [
+          "rust-ciborium",
+          "kind"
+        ]
+      ],
+      "classes": {
+        "simple": 1,
+        "tag/self-described": 3
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30,
+        "tablao-nopartition": 29,
+        "fandango": 29
+      },
+      "class_shares": {
+        "fandango": 0.05344444444444445,
+        "tablao": 0.059444444444444446,
+        "tablao-nopartition": 0.05333333333333334,
+        "tablao-noturns": 0.1121111111111111
+      },
+      "example_hex": "f7"
+    },
+    {
+      "signature": "go-fxamacker/cbor: reject; qcbor: reject; rust-ciborium: item.kind",
+      "inputs": 3,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "reject"
+        ],
+        [
+          "qcbor",
+          "reject"
+        ],
+        [
+          "rust-ciborium",
+          "item.kind"
+        ]
+      ],
+      "classes": {
+        "map/2/indefinite": 1,
+        "map/1/definite": 1,
+        "tag/conversion": 1
+      },
+      "units_exposing": {
+        "tablao": 2,
+        "tablao-nopartition": 1
+      },
+      "class_shares": {
+        "fandango": 0.12777777777777777,
+        "tablao": 0.25733333333333336,
+        "tablao-nopartition": 0.14455555555555555,
+        "tablao-noturns": 0.06588888888888889
+      },
+      "example_hex": "bf79000bed8cb7ed998043f0bcbc8ec1fbe57c141b25c933343b3358afd9e596ceb2d90015194d4248d75c31460a4089a3da00000015f7196755da000000059802385926ff"
+    },
+    {
+      "signature": "go-fxamacker/cbor: item.kind; qcbor: reject; rust-ciborium: item.kind",
+      "inputs": 2,
+      "dissent": [
+        [
+          "go-fxamacker/cbor",
+          "item.kind"
+        ],
+        [
+          "qcbor",
+          "reject"
+        ],
+        [
+          "rust-ciborium",
+          "item.kind"
+        ]
+      ],
+      "classes": {
+        "array/1/indefinite": 1,
+        "map/1/indefinite": 1
+      },
+      "units_exposing": {
+        "tablao": 2
+      },
+      "class_shares": {
+        "fandango": 0.050555555555555555,
+        "tablao": 0.13555555555555557,
+        "tablao-nopartition": 0.09444444444444444,
+        "tablao-noturns": 0.04088888888888889
+      },
+      "example_hex": "bf39911ada00000017d5d90017f739d29ada0000d9f7d5db000000000000000109ff"
+    }
+  ]
+}

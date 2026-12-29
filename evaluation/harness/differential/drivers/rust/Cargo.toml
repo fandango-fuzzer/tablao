@@ -1,0 +1,17 @@
+[package]
+name = "rsdiff"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+image = { version = "=0.25.10", default-features = false, features = ["png", "bmp", "tga"] }
+ciborium = "=0.2.2"
+tar = { version = "=0.4.46", default-features = false }
+serde_json = { version = "=1.0.154", features = ["preserve_order", "arbitrary_precision"] }
+hex = "0.4"
+libc = "0.2"
+
+[profile.release]
+debug = 1
+panic = "unwind"

@@ -1,0 +1,86 @@
+{
+ "subject": "bmp_large",
+ "split_symbols": [
+  "<info_header>",
+  "<bit_count>",
+  "<compression>"
+ ],
+ "fields": [
+  [
+   "<info_header>",
+   false
+  ],
+  [
+   "<bit_count>",
+   true
+  ],
+  [
+   "<compression>",
+   true
+  ]
+ ],
+ "k": 64,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "variants": {
+  "original": {
+   "kind": "original",
+   "sha256": "57cea3f146cafc59814e8176e09682813fa0c3fea7f09217e6a5e74e1217d0e2"
+  },
+  "reorder": {
+   "kind": "rewrite",
+   "sha256": "6257dbc582c17119cff445db9768236a2263e6d16f84b918c8021fb060fbe5c1"
+  },
+  "membership": {
+   "kind": "rewrite",
+   "sha256": "235178c1dfc7bb7526988ea3a0dbc12826129d6c98bc24fd1c82277325b994ef"
+  },
+  "disjunction": {
+   "kind": "rewrite",
+   "sha256": "2f3ca7c6229120e85a5a5f3ba86dd1851b0ee176c4f49b5fc7f888ff847bde7c"
+  },
+  "inline": {
+   "kind": "rewrite",
+   "sha256": "5b2fe9a9275a558005f726d43c0b8eba35a55613d2091242a29874b827ffed7e"
+  },
+  "combined": {
+   "kind": "rewrite",
+   "sha256": "d4e7cf2eec3894de59882274c717944e9640439903fd823d92e1b41654f751b9"
+  }
+ },
+ "not_widened": [
+  "<info_header>",
+  "<bit_count>",
+  "<compression>"
+ ]
+}

@@ -1,0 +1,946 @@
+{
+  "format": "bmp_large",
+  "harness_sha256": "362c41c6620ca08c0c1033425014b37341e5672661e9f69f9dc976dfa2d0dcb5",
+  "units": 30,
+  "failed_units": [],
+  "distinct_inputs": 18000,
+  "implementations": [
+    {
+      "name": "stb_image",
+      "version": "2.30",
+      "language": "C (ASan+UBSan)",
+      "seconds": 19.0
+    },
+    {
+      "name": "wuffs",
+      "version": "0.4.0-alpha.12",
+      "language": "C (ASan+UBSan)",
+      "seconds": 577.8
+    },
+    {
+      "name": "libgd",
+      "version": "system package",
+      "language": "C",
+      "note": "library not instrumented; driver built with sanitizers",
+      "seconds": 3.8
+    },
+    {
+      "name": "gdk-pixbuf",
+      "version": "system package",
+      "language": "C",
+      "note": "loaders not instrumented; driver built with sanitizers",
+      "seconds": 11.3
+    },
+    {
+      "name": "pillow",
+      "version": "12.2.0",
+      "language": "Python",
+      "seconds": 19.3
+    },
+    {
+      "name": "opencv",
+      "version": "5.0.0",
+      "language": "Python",
+      "seconds": 35.8
+    },
+    {
+      "name": "go-x/image/bmp",
+      "version": "x/image 0.47.0",
+      "language": "Go",
+      "seconds": 16.7
+    },
+    {
+      "name": "rust-image",
+      "version": "image 0.25.10",
+      "language": "Rust",
+      "seconds": 20.0
+    },
+    {
+      "name": "java-imageio",
+      "version": "system package",
+      "language": "Java",
+      "seconds": 35.1
+    },
+    {
+      "name": "imagemagick",
+      "version": "system package",
+      "language": "C (system build)",
+      "seconds": 112.8
+    },
+    {
+      "name": "netpbm-bmptopnm",
+      "version": "system package",
+      "language": "C (system build)",
+      "seconds": 90.9
+    },
+    {
+      "name": "ffmpeg",
+      "version": "system package",
+      "language": "C (system build)",
+      "seconds": 856.4
+    }
+  ],
+  "missing": [],
+  "missing_allowed": false,
+  "agreeing_inputs": 2682,
+  "classes": [
+    {
+      "signature": "libgd: pixels",
+      "inputs": 3624,
+      "dissent": [
+        [
+          "libgd",
+          "pixels"
+        ]
+      ],
+      "classes": {
+        "108/1/rgb/bottom-up": 304,
+        "124/1/rgb/top-down": 293,
+        "108/4/rgb/bottom-up": 293,
+        "124/4/rgb/top-down": 285,
+        "108/8/rgb/top-down": 290,
+        "124/8/rgb/top-down": 293,
+        "108/1/rgb/top-down": 328,
+        "108/4/rgb/top-down": 313,
+        "124/4/rgb/bottom-up": 306,
+        "108/8/rgb/bottom-up": 311,
+        "124/8/rgb/bottom-up": 314,
+        "124/1/rgb/bottom-up": 294
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.2,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.20266666666666666
+      },
+      "example_hex": "424d8600000000000000820000006c0000000100000001000000010001000000000004000000314d991404af9a5c02000000000000000000000000000000000000000000000000000000f8c2641a083d9b0d11363c011cebe21639d6c52d09f9a007df4f8d0bc0ec9e04f4fdd43c333302003333020033330200a8c88300479f09005d000000"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; stb_image: pixels",
+      "inputs": 1688,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "stb_image",
+          "pixels"
+        ]
+      ],
+      "classes": {
+        "108/16/rgb/bottom-up": 144,
+        "124/16/rgb/top-down": 137,
+        "40/24/rgb/top-down": 145,
+        "124/24/rgb/top-down": 147,
+        "40/16/rgb/top-down": 132,
+        "108/16/rgb/top-down": 147,
+        "40/24/rgb/bottom-up": 141,
+        "40/16/rgb/bottom-up": 146,
+        "108/24/rgb/top-down": 133,
+        "124/16/rgb/bottom-up": 138,
+        "124/24/rgb/bottom-up": 141,
+        "108/24/rgb/bottom-up": 137
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.19,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.1968888888888889
+      },
+      "example_hex": "424d42000000000000003e000000280000000100000001000000010018000000000004000000def37f774516f4ce0200000000000000a9e7cb004dc6080000693a00"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; libgd: reject; opencv: reject",
+      "inputs": 1642,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "libgd",
+          "reject"
+        ],
+        [
+          "opencv",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "108/16/bitfields-565/bottom-up": 201,
+        "124/16/bitfields-565/top-down": 197,
+        "108/16/bitfields-555/bottom-up": 209,
+        "124/16/bitfields-555/top-down": 220,
+        "124/16/bitfields-565/bottom-up": 205,
+        "108/16/bitfields-555/top-down": 198,
+        "108/16/bitfields-565/top-down": 207,
+        "124/16/bitfields-555/bottom-up": 205
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.12,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.06244444444444444
+      },
+      "example_hex": "424d7e000000000000007a0000006c00000001000000ffffffff0100100003000000040000002b10535024a03992000000000000000000f80000e00700001f0000000000000000000000f8c2641a083d9b0d11363c011cebe21639d6c52d09f9a007df4f8d0bc0ec9e04f4fdd43c33330200333302003333020033c50000"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; libgd: pixels; stb_image: reject; wuffs: sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]",
+      "inputs": 1184,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "libgd",
+          "pixels"
+        ],
+        [
+          "stb_image",
+          "reject"
+        ],
+        [
+          "wuffs",
+          "sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]"
+        ]
+      ],
+      "classes": {
+        "108/4/rle4/bottom-up": 265,
+        "124/8/rle8/bottom-up": 323,
+        "108/8/rle8/bottom-up": 326,
+        "124/4/rle4/bottom-up": 270
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.12,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.13077777777777777
+      },
+      "example_hex": "424dc000000000000000ba0000006c000000010000000100000001000400020000000600000002dc21b40a0af6b610000000000000000000000000000000000000000000000000000000f8c2641a083d9b0d11363c011cebe21639d6c52d09f9a007df4f8d0bc0ec9e04f4fdd43c333302003333020033330200334c7c00b17c8400cecac6001b15640001df9d0047e2c0006ca53a00e8fc0800d300ce00f9ccf10074f4730071010900ae790e0067bf0c00002eca0039fc5c0001b000000001"
+    },
+    {
+      "signature": "go-x/image/bmp: reject",
+      "inputs": 911,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "40/16/rgb/bottom-up": 144,
+        "124/16/rgb/top-down": 152,
+        "108/16/rgb/bottom-up": 145,
+        "124/16/rgb/bottom-up": 143,
+        "108/16/rgb/top-down": 168,
+        "40/16/rgb/top-down": 159
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.1,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.095
+      },
+      "example_hex": "424d3a00000000000000360000002800000001000000ffffffff01001000000000000400000020f6829508c4173400000000000000001f4a0000"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; libgd: reject",
+      "inputs": 857,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "libgd",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "40/16/bitfields-555/bottom-up": 143,
+        "108/32/bitfields/top-down": 157,
+        "124/32/bitfields/top-down": 147,
+        "40/16/bitfields-555/top-down": 145,
+        "124/32/bitfields/bottom-up": 126,
+        "108/32/bitfields/bottom-up": 139
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.04722222222222222,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.048
+      },
+      "example_hex": "424d4a00000000000000420000002800000001000000020000000100100003000000080000004b9f9fd445dc07000000000000000000007c0000e00300001f000000a517000015e50000"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; netpbm-bmptopnm: reject; stb_image: reject; wuffs: sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]",
+      "inputs": 785,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "netpbm-bmptopnm",
+          "reject"
+        ],
+        [
+          "stb_image",
+          "reject"
+        ],
+        [
+          "wuffs",
+          "sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]"
+        ]
+      ],
+      "classes": {
+        "40/4/rle4/bottom-up": 233,
+        "124/8/rle8/bottom-up": 84,
+        "108/4/rle4/bottom-up": 99,
+        "40/8/rle8/bottom-up": 182,
+        "108/8/rle8/bottom-up": 94,
+        "124/4/rle4/bottom-up": 93
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.18,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.20166666666666666
+      },
+      "example_hex": "424d7e000000000000007600000028000000010000000100000001000400020000000800000089d57158c7e6de2e000000000000000010910000cc5c6c00e9e4ae001c66d100dbc7a9001e61d4003bbf08001ead92008ff1c2002211c700afbe89008bf37e00cc342100fc25ab0063ec92005819c4000002010000000001"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; stb_image: reject; wuffs: sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]",
+      "inputs": 634,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "stb_image",
+          "reject"
+        ],
+        [
+          "wuffs",
+          "sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]"
+        ]
+      ],
+      "classes": {
+        "40/4/rle4/bottom-up": 289,
+        "40/8/rle8/bottom-up": 345
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.06,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.07088888888888889
+      },
+      "example_hex": "424d7c00000000000000760000002800000001000000010000000100040002000000060000001581f217a500fd691000000000000000129f3c00fa392e00960efc00ebbf1700a52ea200b71f6c00ba0fc700fd26200082acb2002f515b00c7d3720092b99d00d4e9c900bb7afd00da507700e8292200015d00000001"
+    },
+    {
+      "signature": "ffmpeg: alpha; go-x/image/bmp: alpha; stb_image: alpha",
+      "inputs": 607,
+      "dissent": [
+        [
+          "ffmpeg",
+          "alpha"
+        ],
+        [
+          "go-x/image/bmp",
+          "alpha"
+        ],
+        [
+          "stb_image",
+          "alpha"
+        ]
+      ],
+      "classes": {
+        "124/32/rgb/bottom-up": 151,
+        "108/32/rgb/top-down": 159,
+        "108/32/rgb/bottom-up": 150,
+        "124/32/rgb/top-down": 147
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.06,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.06822222222222223
+      },
+      "example_hex": "424d7e000000000000007a0000006c0000000100000001000000010020000000000004000000bd4dfa8dfaf3658800000000000000000000000000000000000000000000000000000000f8c2641a083d9b0d11363c011cebe21639d6c52d09f9a007df4f8d0bc0ec9e04f4fdd43c333302003333020033330200fd274277"
+    },
+    {
+      "signature": "libgd: reject",
+      "inputs": 586,
+      "dissent": [
+        [
+          "libgd",
+          "reject"
+        ]
+      ],
+      "classes": {
+        "108/32/bitfields-alpha/top-down": 129,
+        "124/32/bitfields-alpha/bottom-up": 147,
+        "108/32/bitfields-alpha/bottom-up": 161,
+        "124/32/bitfields-alpha/top-down": 149
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.029222222222222222,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.03588888888888889
+      },
+      "example_hex": "424d7e000000000000007a0000006c00000001000000010000000100200003000000040000000ed4a7ffc51fecb700000000000000000000ff0000ff0000ff000000000000ff00000000f8c2641a083d9b0d11363c011cebe21639d6c52d09f9a007df4f8d0bc0ec9e04f4fdd43c333302003333020033330200e0206b08"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; libgd: reject; opencv: alpha",
+      "inputs": 560,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "libgd",
+          "reject"
+        ],
+        [
+          "opencv",
+          "alpha"
+        ]
+      ],
+      "classes": {
+        "40/32/bitfields/bottom-up": 294,
+        "40/32/bitfields/top-down": 266
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.03,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.03222222222222222
+      },
+      "example_hex": "424d4a0000000000000042000000280000000100000002000000010020000300000008000000fbfa77222be66e5e00000000000000000000ff0000ff0000ff000000d0242ea95afba198"
+    },
+    {
+      "signature": "ffmpeg: alpha; gdk-pixbuf: reject; go-x/image/bmp: reject; stb_image: pixels and alpha",
+      "inputs": 543,
+      "dissent": [
+        [
+          "ffmpeg",
+          "alpha"
+        ],
+        [
+          "gdk-pixbuf",
+          "reject"
+        ],
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "stb_image",
+          "pixels and alpha"
+        ]
+      ],
+      "classes": {
+        "108/32/rgb/top-down": 147,
+        "124/32/rgb/top-down": 146,
+        "124/32/rgb/bottom-up": 124,
+        "108/32/rgb/bottom-up": 126
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.06,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.06822222222222223
+      },
+      "example_hex": "424d8e00000000000000820000006c000000010000000300000001002000000000000c0000003d71a331c8a063d102000000000000000000000000000000000000000000000000000000f8c2641a083d9b0d11363c011cebe21639d6c52d09f9a007df4f8d0bc0ec9e04f4fdd43c333302003333020033330200b0668f005d649c00541ce95cff2f1524f11e111c"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; libgd: pixels; netpbm-bmptopnm: reject; stb_image: reject; wuffs: sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]",
+      "inputs": 448,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "libgd",
+          "pixels"
+        ],
+        [
+          "netpbm-bmptopnm",
+          "reject"
+        ],
+        [
+          "stb_image",
+          "reject"
+        ],
+        [
+          "wuffs",
+          "sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]"
+        ]
+      ],
+      "classes": {
+        "124/4/rle4/bottom-up": 125,
+        "108/4/rle4/bottom-up": 116,
+        "124/8/rle8/bottom-up": 99,
+        "108/8/rle8/bottom-up": 108
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.12,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.13077777777777777
+      },
+      "example_hex": "424dc400000000000000ba0000006c000000040000000100000001000400020000000a000000011f0dbf5623d58010000000000000000000000000000000000000000000000000000000f8c2641a083d9b0d11363c011cebe21639d6c52d09f9a007df4f8d0bc0ec9e04f4fdd43c333302003333020033330200b374cf002d55180022522b005eedfa00809fe00072b88800232bde0069f786005bd53d0001e5f900bfa0340047706b00875efd0024b00300b6915900aa27f70000020300019800000001"
+    },
+    {
+      "signature": "ffmpeg: alpha; imagemagick: alpha; stb_image: alpha",
+      "inputs": 307,
+      "dissent": [
+        [
+          "ffmpeg",
+          "alpha"
+        ],
+        [
+          "imagemagick",
+          "alpha"
+        ],
+        [
+          "stb_image",
+          "alpha"
+        ]
+      ],
+      "classes": {
+        "40/32/rgb/bottom-up": 161,
+        "40/32/rgb/top-down": 146
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.03,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.03777777777777778
+      },
+      "example_hex": "424d3a00000000000000360000002800000001000000010000000100200000000000040000007c4a985a0d4589700000000000000000e995e2b3"
+    },
+    {
+      "signature": "ffmpeg: alpha; gdk-pixbuf: reject; go-x/image/bmp: reject; imagemagick: alpha; stb_image: pixels and alpha",
+      "inputs": 296,
+      "dissent": [
+        [
+          "ffmpeg",
+          "alpha"
+        ],
+        [
+          "gdk-pixbuf",
+          "reject"
+        ],
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "imagemagick",
+          "alpha"
+        ],
+        [
+          "stb_image",
+          "pixels and alpha"
+        ]
+      ],
+      "classes": {
+        "40/32/rgb/top-down": 154,
+        "40/32/rgb/bottom-up": 142
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.03,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.03777777777777778
+      },
+      "example_hex": "424d4a000000000000003e00000028000000010000000300000001002000000000000c000000a267c6bcc77904a1020000000000000044641600da11c800a73a23158686aefb64a898cf"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; libgd: reject; netpbm-bmptopnm: pixels",
+      "inputs": 251,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "libgd",
+          "reject"
+        ],
+        [
+          "netpbm-bmptopnm",
+          "pixels"
+        ]
+      ],
+      "classes": {
+        "40/16/bitfields-565/top-down": 136,
+        "40/16/bitfields-565/bottom-up": 115
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.013555555555555555,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.014333333333333333
+      },
+      "example_hex": "424d4600000000000000420000002800000001000000010000000100100003000000040000005c363a32baa1a342000000000000000000f80000e00700001f00000029c90000"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; libgd: pixels; netpbm-bmptopnm: reject; opencv: pixels; stb_image: reject; wuffs: sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]",
+      "inputs": 250,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "libgd",
+          "pixels"
+        ],
+        [
+          "netpbm-bmptopnm",
+          "reject"
+        ],
+        [
+          "opencv",
+          "pixels"
+        ],
+        [
+          "stb_image",
+          "reject"
+        ],
+        [
+          "wuffs",
+          "sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]"
+        ]
+      ],
+      "classes": {
+        "108/8/rle8/bottom-up": 53,
+        "124/4/rle4/bottom-up": 79,
+        "108/4/rle4/bottom-up": 69,
+        "124/8/rle8/bottom-up": 49
+      },
+      "units_exposing": {
+        "tablao": 30,
+        "tablao-noturns": 30
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.12,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.13077777777777777
+      },
+      "example_hex": "424dc600000000000000ba0000006c000000010000000200000001000400020000000c000000cc9c59b825110c6800000000000000000000000000000000000000000000000000000000f8c2641a083d9b0d11363c011cebe21639d6c52d09f9a007df4f8d0bc0ec9e04f4fdd43c33330200333302003333020037e70c00239a7c0085b33000b7c5b50096495b0090338800141286009a31a8005002e8000bc3a500062b4500513c2300c81d2600460c68006f26f4007e36c500000201000000014400000001"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; netpbm-bmptopnm: reject; opencv: pixels; stb_image: reject; wuffs: sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]",
+      "inputs": 128,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "netpbm-bmptopnm",
+          "reject"
+        ],
+        [
+          "opencv",
+          "pixels"
+        ],
+        [
+          "stb_image",
+          "reject"
+        ],
+        [
+          "wuffs",
+          "sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]"
+        ]
+      ],
+      "classes": {
+        "40/8/rle8/bottom-up": 51,
+        "40/4/rle4/bottom-up": 77
+      },
+      "units_exposing": {
+        "tablao": 26,
+        "tablao-noturns": 27
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.06,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.07088888888888889
+      },
+      "example_hex": "424d82000000000000007600000028000000010000000200000001000400020000000c0000008e2b258247c4ff8c1000000000000000d1883e009455590092b4fe00e662f7007d7cba007ce05f009fa6f80052e8f8009b31b300046e6300f1c15e00f96a930075eabf007521d10072745a0004684d0000020100000001ce00000001"
+    },
+    {
+      "signature": "ffmpeg: alpha; gdk-pixbuf: reject; go-x/image/bmp: reject; imagemagick: alpha; stb_image: pixels",
+      "inputs": 7,
+      "dissent": [
+        [
+          "ffmpeg",
+          "alpha"
+        ],
+        [
+          "gdk-pixbuf",
+          "reject"
+        ],
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "imagemagick",
+          "alpha"
+        ],
+        [
+          "stb_image",
+          "pixels"
+        ]
+      ],
+      "classes": {
+        "40/32/rgb/bottom-up": 3,
+        "40/32/rgb/top-down": 4
+      },
+      "units_exposing": {
+        "tablao-noturns": 6,
+        "tablao": 1
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.03,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.03777777777777778
+      },
+      "example_hex": "424d42000000000000003e0000002800000001000000010000000100200000000000040000009e9dd17b5e33aac20200000000000000b7dd66007bbc4e00bd6006e9"
+    },
+    {
+      "signature": "ffmpeg: alpha; gdk-pixbuf: reject; go-x/image/bmp: reject; stb_image: pixels",
+      "inputs": 4,
+      "dissent": [
+        [
+          "ffmpeg",
+          "alpha"
+        ],
+        [
+          "gdk-pixbuf",
+          "reject"
+        ],
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "stb_image",
+          "pixels"
+        ]
+      ],
+      "classes": {
+        "108/32/rgb/top-down": 3,
+        "124/32/rgb/bottom-up": 1
+      },
+      "units_exposing": {
+        "tablao-noturns": 2,
+        "tablao": 2
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.030444444444444444,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.034555555555555555
+      },
+      "example_hex": "424d8600000000000000820000006c00000001000000ffffffff010020000000000004000000174206fb7f9324fc02000000000000000000000000000000000000000000000000000000f8c2641a083d9b0d11363c011cebe21639d6c52d09f9a007df4f8d0bc0ec9e04f4fdd43c333302003333020033330200baff5a008e536d001b4bba0c"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; libgd: pixels; pillow: pixels; stb_image: reject; wuffs: sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]",
+      "inputs": 3,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "libgd",
+          "pixels"
+        ],
+        [
+          "pillow",
+          "pixels"
+        ],
+        [
+          "stb_image",
+          "reject"
+        ],
+        [
+          "wuffs",
+          "sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]"
+        ]
+      ],
+      "classes": {
+        "108/4/rle4/bottom-up": 2,
+        "124/4/rle4/bottom-up": 1
+      },
+      "units_exposing": {
+        "tablao-noturns": 2
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.06,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.06455555555555556
+      },
+      "example_hex": "424dc200000000000000ba0000006c0000000300000001000000010004000200000008000000c3ddeed842bc22a310000000000000000000000000000000000000000000000000000000f8c2641a083d9b0d11363c011cebe21639d6c52d09f9a007df4f8d0bc0ec9e04f4fdd43c333302003333020033330200f8dbc900694900008c41c000fbc3590091ef3700fdc2e900ad4cf60086dac300547664000c78f4004488d6005142250000368e00e2be57001d107a00551e8a000003a22e00000001"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; libgd: pixels; netpbm-bmptopnm: reject; pillow: pixels; stb_image: reject; wuffs: sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]",
+      "inputs": 2,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "libgd",
+          "pixels"
+        ],
+        [
+          "netpbm-bmptopnm",
+          "reject"
+        ],
+        [
+          "pillow",
+          "pixels"
+        ],
+        [
+          "stb_image",
+          "reject"
+        ],
+        [
+          "wuffs",
+          "sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]"
+        ]
+      ],
+      "classes": {
+        "108/4/rle4/bottom-up": 1,
+        "124/4/rle4/bottom-up": 1
+      },
+      "units_exposing": {
+        "tablao": 1,
+        "tablao-noturns": 1
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.06,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.06455555555555556
+      },
+      "example_hex": "424dce00000000000000ba0000006c00000004000000020000000100040002000000140000009f0e63399932468800000000000000000000000000000000000000000000000000000000f8c2641a083d9b0d11363c011cebe21639d6c52d09f9a007df4f8d0bc0ec9e04f4fdd43c333302003333020033330200a5120500bf63b400d06bc40091e18300abf22400a6f34d0030d0c2004e050300a5c0a600bde7b000d8901800bb413b008bf317007d184f00c4837e00a3536d0000030b9f01c00000000203000002010000000001"
+    },
+    {
+      "signature": "go-x/image/bmp: reject; pillow: pixels; stb_image: reject; wuffs: sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]",
+      "inputs": 1,
+      "dissent": [
+        [
+          "go-x/image/bmp",
+          "reject"
+        ],
+        [
+          "pillow",
+          "pixels"
+        ],
+        [
+          "stb_image",
+          "reject"
+        ],
+        [
+          "wuffs",
+          "sanitizer [SUMMARY: UndefinedBehaviorSanitizer: undefined-behavior wuffs-v0.4.c:31254:10]"
+        ]
+      ],
+      "classes": {
+        "40/4/rle4/bottom-up": 1
+      },
+      "units_exposing": {
+        "tablao-noturns": 1
+      },
+      "class_shares": {
+        "fandango": null,
+        "tablao": 0.03,
+        "tablao-nopartition": null,
+        "tablao-noturns": 0.03666666666666667
+      },
+      "example_hex": "424d80000000000000007600000028000000040000000100000001000400020000000a0000006686eee9c469b5f2100000000000000072cf6f00c63ca4001429fe00b20ad200e3647900caac3700e1778d00f1058800024ae2009d38bc00b2355000859aed007f1299003b87860005c94c00ea486d0000032c38019400000001"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+ "format": "wave",
+ "source": "build/differential/corpus/wave/fuzz",
+ "inputs": 6,
+ "input_sources": {
+  "corpus": {
+   "files": 6,
+   "distinct": 6
+  }
+ },
+ "implementations": [
+  {
+   "name": "dr_wav",
+   "version": "0.14.5",
+   "language": "C (ASan+UBSan)",
+   "seconds": 0.07
+  },
+  {
+   "name": "libsndfile",
+   "version": "1.2.2",
+   "language": "C (ASan+UBSan)",
+   "seconds": 0.07
+  },
+  {
+   "name": "python-wave",
+   "version": "Python 3.14.7",
+   "language": "Python",
+   "seconds": 0.04
+  },
+  {
+   "name": "scipy",
+   "version": "scipy 1.18.1",
+   "language": "Python",
+   "seconds": 0.21
+  },
+  {
+   "name": "go-audio/wav",
+   "version": "1.1.0",
+   "language": "Go",
+   "seconds": 0.01
+  },
+  {
+   "name": "rust-hound",
+   "version": "3.5.1",
+   "language": "Rust",
+   "seconds": 0.01
+  },
+  {
+   "name": "rust-symphonia",
+   "version": "0.6.1",
+   "language": "Rust",
+   "seconds": 0.01
+  },
+  {
+   "name": "java-sound",
+   "version": "OpenJDK 27 (Homebrew)",
+   "language": "Java",
+   "seconds": 0.06
+  },
+  {
+   "name": "ffmpeg",
+   "version": "9.0.2 (Homebrew)",
+   "language": "C (system build)",
+   "seconds": 0.29
+  }
+ ],
+ "missing": [],
+ "outcomes": {
+  "dr_wav": {
+   "reject": 6
+  },
+  "libsndfile": {
+   "reject": 6
+  },
+  "python-wave": {
+   "reject": 5,
+   "crash": 1
+  },
+  "scipy": {
+   "reject": 4,
+   "crash": 2
+  },
+  "go-audio/wav": {
+   "reject": 6
+  },
+  "rust-hound": {
+   "reject": 6
+  },
+  "rust-symphonia": {
+   "reject": 6
+  },
+  "java-sound": {
+   "reject": 6
+  },
+  "ffmpeg": {
+   "reject": 5,
+   "ok": 1
+  }
+ },
+ "agreeing_inputs": 4,
+ "seconds": 0.8,
+ "classes": [
+  {
+   "signature": "ffmpeg: accepts; scipy: crash [python ZeroDivisionError: division by zero]",
+   "dissent": [
+    [
+     "ffmpeg",
+     "accepts"
+    ],
+    [
+     "scipy",
+     "crash [python ZeroDivisionError: division by zero]"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "python-wave",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:hound/crash-e5471f5b58397287b509db7d026e95f1724454f5.wav": 1
+   },
+   "suites": {
+    "corpus:hound/crash-e5471f5b58397287b509db7d026e95f1724454f5.wav": 1
+   },
+   "example_hex": "52494646e400000057415645666d742028000000feff010044ac0000000000000000000016002000010000000300000000001000800000aa00389b7166616374040000000400000064617461100000000000004000004040003680c600c07e44616673704600000041467370646174653a20323031362d30372d33312031303a32353a3039205554430070726f6772616d3a20436f7079417564696f006c6f7564737065616b6572733a20464c004c49535436000000494e464f4943524418000000323031362d30372d33312031303a32353a30392055544300495346540a000000436f7079417564696f00",
+   "example_island": "None",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "reject",
+     "detail": "drwav_init_memory failed"
+    },
+    "ffmpeg": {
+     "kind": "ok",
+     "value": {
+      "channels": 1,
+      "rate": 44100,
+      "bits": 32,
+      "format": "float",
+      "frames": 4,
+      "samples": "b5cb92867e038661c51d209c4825198d8fbd82df9a5b72f7e823e1b7348bc22c",
+      "head": [
+       "0x1.0000000000000p+1",
+       "0x1.8000000000000p+1",
+       "-0x1.006c000000000p+14",
+       "0x1.fd80000000000p+9"
+      ]
+     }
+    },
+    "go-audio/wav": {
+     "kind": "reject",
+     "detail": "not a valid WAVE file"
+    },
+    "java-sound": {
+     "kind": "reject",
+     "detail": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format"
+    },
+    "libsndfile": {
+     "kind": "reject",
+     "detail": "Unspecified internal error."
+    },
+    "python-wave": {
+     "kind": "reject",
+     "detail": "Error: unknown extended format: 00000003-0000-0010-8000-00aa00389b71"
+    },
+    "rust-hound": {
+     "kind": "reject",
+     "detail": "Ill-formed WAVE file: bits per sample is 0"
+    },
+    "rust-symphonia": {
+     "kind": "reject",
+     "detail": "malformed stream: wav: valid bits per sample for fmt_ext IEEE sub-type must equal bits per sample"
+    },
+    "scipy": {
+     "kind": "crash",
+     "detail": "python ZeroDivisionError: division by zero"
+    }
+   }
+  },
+  {
+   "signature": "python-wave: crash [python RuntimeError: ]; scipy: crash [python UnboundLocalError: cannot access local variable 'fs' ]",
+   "dissent": [
+    [
+     "python-wave",
+     "crash [python RuntimeError: ]"
+    ],
+    [
+     "scipy",
+     "crash [python UnboundLocalError: cannot access local variable 'fs' ]"
+    ]
+   ],
+   "majority": [
+    "dr_wav",
+    "ffmpeg",
+    "go-audio/wav",
+    "java-sound",
+    "libsndfile",
+    "rust-hound",
+    "rust-symphonia"
+   ],
+   "majority_kind": "reject",
+   "inputs": 1,
+   "islands": {
+    "None": 1
+   },
+   "arms": {
+    "corpus:hound/oom-48ae4cd061ff8578ad3f23dc87624bd365cf5216.wav": 1
+   },
+   "suites": {
+    "corpus:hound/oom-48ae4cd061ff8578ad3f23dc87624bd365cf5216.wav": 1
+   },
+   "example_hex": "5249464650494646574156456f6f6f6f524946b14646",
+   "example_island": "None",
+   "example_outcomes": {
+    "dr_wav": {
+     "kind": "reject",
+     "detail": "drwav_init_memory failed"
+    },
+    "ffmpeg": {
+     "kind": "reject",
+     "detail": "/var/folders/0z/2thdxjn91z99pnplfw0z40q40000gn/T/diff_ffmpeg_owv_al_8/5.wav: Invalid data found when processing input"
+    },
+    "go-audio/wav": {
+     "kind": "reject",
+     "detail": "not a valid WAVE file"
+    },
+    "java-sound": {
+     "kind": "reject",
+     "detail": "javax.sound.sampled.UnsupportedAudioFileException: Stream of unsupported format"
+    },
+    "libsndfile": {
+     "kind": "reject",
+     "detail": "Error in WAV file. No 'data' chunk marker."
+    },
+    "python-wave": {
+     "kind": "crash",
+     "detail": "python RuntimeError: "
+    },
+    "rust-hound": {
+     "kind": "reject",
+     "detail": "Failed to read enough bytes."
+    },
+    "rust-symphonia": {
+     "kind": "reject",
+     "detail": "malformed stream: riff: chunk length exceeds parent (list) chunk length"
+    },
+    "scipy": {
+     "kind": "crash",
+     "detail": "python UnboundLocalError: cannot access local variable 'fs' where it is not associated with a value"
+    }
+   }
+  }
+ ],
+ "inputs_per_arm": {
+  "corpus:hound/crash-24728523ef4be15c838293b676f6853e73723bf4.wav": 1,
+  "corpus:hound/crash-b8447179832529c48f9c6bf17feab6337bbc78ea.wav": 1,
+  "corpus:hound/crash-cbd757427cea12bd8a21f86cd8cf74d98ce56bee.wav": 1,
+  "corpus:hound/crash-e5471f5b58397287b509db7d026e95f1724454f5.wav": 1,
+  "corpus:hound/crash-e879de4eb4d206c59e21f0e01def16457af80fdc.wav": 1,
+  "corpus:hound/oom-48ae4cd061ff8578ad3f23dc87624bd365cf5216.wav": 1
+ },
+ "inputs_per_suite": {
+  "corpus:hound/crash-24728523ef4be15c838293b676f6853e73723bf4.wav": 1,
+  "corpus:hound/crash-b8447179832529c48f9c6bf17feab6337bbc78ea.wav": 1,
+  "corpus:hound/crash-cbd757427cea12bd8a21f86cd8cf74d98ce56bee.wav": 1,
+  "corpus:hound/crash-e5471f5b58397287b509db7d026e95f1724454f5.wav": 1,
+  "corpus:hound/crash-e879de4eb4d206c59e21f0e01def16457af80fdc.wav": 1,
+  "corpus:hound/oom-48ae4cd061ff8578ad3f23dc87624bd365cf5216.wav": 1
+ },
+ "disagreeing_per_arm": {
+  "corpus:hound/oom-48ae4cd061ff8578ad3f23dc87624bd365cf5216.wav": 1,
+  "corpus:hound/crash-e5471f5b58397287b509db7d026e95f1724454f5.wav": 1
+ },
+ "islands": {
+  "None": {
+   "inputs": 6,
+   "disagreeing": 2
+  }
+ }
+}

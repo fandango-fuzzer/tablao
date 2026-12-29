@@ -1,0 +1,419 @@
+{
+ "tests": 261,
+ "adapters": {
+  "expat": {
+   "counts": {
+    "dtd: differs": 1,
+    "dtd: matches": 248,
+    "dtd: namespaces, not compared": 12
+   },
+   "tests": {
+    "dtd: differs": [
+     "ibm-valid-P29-ibm29v01.xml"
+    ]
+   }
+  },
+  "libxml2": {
+   "counts": {
+    "dtd: differs": 3,
+    "dtd: matches": 246,
+    "dtd: namespaces, not compared": 12
+   },
+   "tests": {
+    "dtd: differs": [
+     "ibm-valid-P29-ibm29v01.xml",
+     "valid-sa-068",
+     "valid-sa-108"
+    ]
+   }
+  },
+  "pugixml": {
+   "counts": {
+    "dtd: differs": 44,
+    "dtd: matches": 205,
+    "dtd: namespaces, not compared": 12
+   },
+   "tests": {
+    "dtd: differs": [
+     "ibm-invalid-P56-ibm56i03.xml",
+     "ibm-valid-P09-ibm09v01.xml",
+     "ibm-valid-P09-ibm09v02.xml",
+     "ibm-valid-P09-ibm09v04.xml",
+     "ibm-valid-P10-ibm10v01.xml",
+     "ibm-valid-P10-ibm10v02.xml",
+     "ibm-valid-P10-ibm10v03.xml",
+     "ibm-valid-P10-ibm10v04.xml",
+     "ibm-valid-P10-ibm10v05.xml",
+     "ibm-valid-P10-ibm10v06.xml",
+     "ibm-valid-P10-ibm10v07.xml",
+     "ibm-valid-P10-ibm10v08.xml",
+     "ibm-valid-P29-ibm29v01.xml",
+     "ibm-valid-P43-ibm43v01.xml",
+     "ibm-valid-P67-ibm67v01.xml",
+     "sa02",
+     "v-pe03",
+     "v-sgml01",
+     "valid-sa-023",
+     "valid-sa-024",
+     "valid-sa-044",
+     "valid-sa-045",
+     "valid-sa-046",
+     "valid-sa-053",
+     "valid-sa-058",
+     "valid-sa-066",
+     "valid-sa-068",
+     "valid-sa-080",
+     "valid-sa-085",
+     "valid-sa-086",
+     "valid-sa-087",
+     "valid-sa-088",
+     "valid-sa-089",
+     "valid-sa-091",
+     "valid-sa-094",
+     "valid-sa-096",
+     "valid-sa-098",
+     "valid-sa-108",
+     "valid-sa-110",
+     "valid-sa-111",
+     "valid-sa-114",
+     "valid-sa-115",
+     "valid-sa-117",
+     "valid-sa-118"
+    ]
+   }
+  },
+  "tinyxml2": {
+   "counts": {
+    "dtd: differs": 103,
+    "dtd: matches": 130,
+    "dtd: namespaces, not compared": 12,
+    "dtd: reject": 16
+   },
+   "tests": {
+    "dtd: differs": [
+     "element",
+     "ibm-invalid-P39-ibm39i01.xml",
+     "ibm-invalid-P39-ibm39i02.xml",
+     "ibm-invalid-P39-ibm39i03.xml",
+     "ibm-invalid-P39-ibm39i04.xml",
+     "ibm-invalid-P41-ibm41i01.xml",
+     "ibm-invalid-P41-ibm41i02.xml",
+     "ibm-invalid-P45-ibm45i01.xml",
+     "ibm-invalid-P51-ibm51i03.xml",
+     "ibm-invalid-P56-ibm56i02.xml",
+     "ibm-invalid-P56-ibm56i03.xml",
+     "ibm-invalid-P56-ibm56i06.xml",
+     "ibm-invalid-P56-ibm56i07.xml",
+     "ibm-invalid-P56-ibm56i08.xml",
+     "ibm-invalid-P56-ibm56i09.xml",
+     "ibm-invalid-P56-ibm56i10.xml",
+     "ibm-invalid-P56-ibm56i11.xml",
+     "ibm-invalid-P56-ibm56i12.xml",
+     "ibm-invalid-P56-ibm56i13.xml",
+     "ibm-invalid-P56-ibm56i14.xml",
+     "ibm-invalid-P56-ibm56i15.xml",
+     "ibm-invalid-P56-ibm56i16.xml",
+     "ibm-invalid-P56-ibm56i17.xml",
+     "ibm-invalid-P56-ibm56i18.xml",
+     "ibm-invalid-P58-ibm58i01.xml",
+     "ibm-invalid-P58-ibm58i02.xml",
+     "ibm-invalid-P59-ibm59i01.xml",
+     "ibm-invalid-P60-ibm60i01.xml",
+     "ibm-invalid-P60-ibm60i02.xml",
+     "ibm-valid-P09-ibm09v01.xml",
+     "ibm-valid-P09-ibm09v02.xml",
+     "ibm-valid-P09-ibm09v04.xml",
+     "ibm-valid-P10-ibm10v01.xml",
+     "ibm-valid-P10-ibm10v02.xml",
+     "ibm-valid-P10-ibm10v03.xml",
+     "ibm-valid-P10-ibm10v04.xml",
+     "ibm-valid-P10-ibm10v05.xml",
+     "ibm-valid-P10-ibm10v06.xml",
+     "ibm-valid-P10-ibm10v07.xml",
+     "ibm-valid-P10-ibm10v08.xml",
+     "ibm-valid-P18-ibm18v01.xml",
+     "ibm-valid-P19-ibm19v01.xml",
+     "ibm-valid-P21-ibm21v01.xml",
+     "ibm-valid-P39-ibm39v01.xml",
+     "ibm-valid-P40-ibm40v01.xml",
+     "ibm-valid-P41-ibm41v01.xml",
+     "ibm-valid-P42-ibm42v01.xml",
+     "ibm-valid-P43-ibm43v01.xml",
+     "ibm-valid-P44-ibm44v01.xml",
+     "ibm-valid-P45-ibm45v01.xml",
+     "ibm-valid-P47-ibm47v01.xml",
+     "ibm-valid-P51-ibm51v01.xml",
+     "ibm-valid-P52-ibm52v01.xml",
+     "ibm-valid-P54-ibm54v02.xml",
+     "ibm-valid-P54-ibm54v03.xml",
+     "ibm-valid-P55-ibm55v01.xml",
+     "ibm-valid-P56-ibm56v04.xml",
+     "ibm-valid-P56-ibm56v05.xml",
+     "ibm-valid-P56-ibm56v06.xml",
+     "ibm-valid-P56-ibm56v07.xml",
+     "ibm-valid-P56-ibm56v08.xml",
+     "ibm-valid-P56-ibm56v09.xml",
+     "ibm-valid-P56-ibm56v10.xml",
+     "ibm-valid-P57-ibm57v01.xml",
+     "ibm-valid-P58-ibm58v02.xml",
+     "ibm-valid-P59-ibm59v02.xml",
+     "ibm-valid-P60-ibm60v01.xml",
+     "ibm-valid-P60-ibm60v02.xml",
+     "ibm-valid-P60-ibm60v03.xml",
+     "ibm-valid-P67-ibm67v01.xml",
+     "sa01",
+     "sa02",
+     "v-pe03",
+     "v-sgml01",
+     "valid-sa-023",
+     "valid-sa-024",
+     "valid-sa-043",
+     "valid-sa-044",
+     "valid-sa-045",
+     "valid-sa-046",
+     "valid-sa-053",
+     "valid-sa-058",
+     "valid-sa-059",
+     "valid-sa-066",
+     "valid-sa-068",
+     "valid-sa-080",
+     "valid-sa-085",
+     "valid-sa-086",
+     "valid-sa-087",
+     "valid-sa-088",
+     "valid-sa-089",
+     "valid-sa-091",
+     "valid-sa-092",
+     "valid-sa-094",
+     "valid-sa-096",
+     "valid-sa-104",
+     "valid-sa-108",
+     "valid-sa-110",
+     "valid-sa-111",
+     "valid-sa-114",
+     "valid-sa-115",
+     "valid-sa-117",
+     "valid-sa-118"
+    ],
+    "dtd: reject": [
+     "ibm-valid-P01-ibm01v01.xml",
+     "ibm-valid-P16-ibm16v01.xml",
+     "ibm-valid-P16-ibm16v02.xml",
+     "ibm-valid-P16-ibm16v03.xml",
+     "ibm-valid-P17-ibm17v01.xml",
+     "ibm-valid-P27-ibm27v02.xml",
+     "ibm-valid-P29-ibm29v01.xml",
+     "valid-sa-016",
+     "valid-sa-017",
+     "valid-sa-017a",
+     "valid-sa-036",
+     "valid-sa-049",
+     "valid-sa-050",
+     "valid-sa-051",
+     "valid-sa-055",
+     "valid-sa-098"
+    ]
+   }
+  },
+  "go-encoding/xml": {
+   "counts": {
+    "dtd: differs": 14,
+    "dtd: matches": 200,
+    "dtd: namespaces, not compared": 12,
+    "dtd: reject": 35
+   },
+   "tests": {
+    "dtd: differs": [
+     "ibm-invalid-P56-ibm56i03.xml",
+     "v-sgml01",
+     "valid-sa-043",
+     "valid-sa-044",
+     "valid-sa-045",
+     "valid-sa-046",
+     "valid-sa-058",
+     "valid-sa-080",
+     "valid-sa-091",
+     "valid-sa-094",
+     "valid-sa-096",
+     "valid-sa-098",
+     "valid-sa-104",
+     "valid-sa-111"
+    ],
+    "dtd: reject": [
+     "ibm-valid-P09-ibm09v01.xml",
+     "ibm-valid-P09-ibm09v02.xml",
+     "ibm-valid-P09-ibm09v04.xml",
+     "ibm-valid-P10-ibm10v01.xml",
+     "ibm-valid-P10-ibm10v02.xml",
+     "ibm-valid-P10-ibm10v03.xml",
+     "ibm-valid-P10-ibm10v04.xml",
+     "ibm-valid-P10-ibm10v05.xml",
+     "ibm-valid-P10-ibm10v06.xml",
+     "ibm-valid-P10-ibm10v07.xml",
+     "ibm-valid-P10-ibm10v08.xml",
+     "ibm-valid-P29-ibm29v01.xml",
+     "ibm-valid-P43-ibm43v01.xml",
+     "ibm-valid-P67-ibm67v01.xml",
+     "sa02",
+     "v-pe03",
+     "valid-sa-023",
+     "valid-sa-024",
+     "valid-sa-049",
+     "valid-sa-050",
+     "valid-sa-051",
+     "valid-sa-053",
+     "valid-sa-066",
+     "valid-sa-068",
+     "valid-sa-085",
+     "valid-sa-086",
+     "valid-sa-087",
+     "valid-sa-088",
+     "valid-sa-089",
+     "valid-sa-108",
+     "valid-sa-110",
+     "valid-sa-114",
+     "valid-sa-115",
+     "valid-sa-117",
+     "valid-sa-118"
+    ]
+   }
+  },
+  "rust-quick-xml": {
+   "counts": {
+    "dtd: differs": 12,
+    "dtd: matches": 205,
+    "dtd: namespaces, not compared": 12,
+    "dtd: reject": 32
+   },
+   "tests": {
+    "dtd: differs": [
+     "ibm-invalid-P56-ibm56i03.xml",
+     "v-sgml01",
+     "valid-sa-044",
+     "valid-sa-045",
+     "valid-sa-046",
+     "valid-sa-058",
+     "valid-sa-080",
+     "valid-sa-091",
+     "valid-sa-094",
+     "valid-sa-096",
+     "valid-sa-098",
+     "valid-sa-111"
+    ],
+    "dtd: reject": [
+     "ibm-valid-P09-ibm09v01.xml",
+     "ibm-valid-P09-ibm09v02.xml",
+     "ibm-valid-P09-ibm09v04.xml",
+     "ibm-valid-P10-ibm10v01.xml",
+     "ibm-valid-P10-ibm10v02.xml",
+     "ibm-valid-P10-ibm10v03.xml",
+     "ibm-valid-P10-ibm10v04.xml",
+     "ibm-valid-P10-ibm10v05.xml",
+     "ibm-valid-P10-ibm10v06.xml",
+     "ibm-valid-P10-ibm10v07.xml",
+     "ibm-valid-P10-ibm10v08.xml",
+     "ibm-valid-P29-ibm29v01.xml",
+     "ibm-valid-P43-ibm43v01.xml",
+     "ibm-valid-P67-ibm67v01.xml",
+     "sa02",
+     "v-pe03",
+     "valid-sa-023",
+     "valid-sa-024",
+     "valid-sa-053",
+     "valid-sa-066",
+     "valid-sa-068",
+     "valid-sa-085",
+     "valid-sa-086",
+     "valid-sa-087",
+     "valid-sa-088",
+     "valid-sa-089",
+     "valid-sa-108",
+     "valid-sa-110",
+     "valid-sa-114",
+     "valid-sa-115",
+     "valid-sa-117",
+     "valid-sa-118"
+    ]
+   }
+  },
+  "rust-roxmltree": {
+   "counts": {
+    "dtd: differs": 16,
+    "dtd: matches": 226,
+    "dtd: namespaces, not compared": 12,
+    "dtd: reject": 7
+   },
+   "tests": {
+    "dtd: differs": [
+     "ibm-invalid-P56-ibm56i03.xml",
+     "ibm-valid-P29-ibm29v01.xml",
+     "sa02",
+     "v-pe03",
+     "v-sgml01",
+     "valid-sa-044",
+     "valid-sa-045",
+     "valid-sa-046",
+     "valid-sa-058",
+     "valid-sa-068",
+     "valid-sa-080",
+     "valid-sa-091",
+     "valid-sa-094",
+     "valid-sa-096",
+     "valid-sa-098",
+     "valid-sa-111"
+    ],
+    "dtd: reject": [
+     "ibm-invalid-P76-ibm76i01.xml",
+     "valid-sa-024",
+     "valid-sa-049",
+     "valid-sa-050",
+     "valid-sa-051",
+     "valid-sa-085",
+     "valid-sa-087"
+    ]
+   }
+  },
+  "rust-xml-rs": {
+   "counts": {
+    "dtd: differs": 18,
+    "dtd: matches": 231,
+    "dtd: namespaces, not compared": 12
+   },
+   "tests": {
+    "dtd: differs": [
+     "ibm-invalid-P56-ibm56i03.xml",
+     "ibm-valid-P10-ibm10v06.xml",
+     "ibm-valid-P10-ibm10v07.xml",
+     "ibm-valid-P10-ibm10v08.xml",
+     "ibm-valid-P29-ibm29v01.xml",
+     "sa02",
+     "v-sgml01",
+     "valid-sa-044",
+     "valid-sa-045",
+     "valid-sa-046",
+     "valid-sa-058",
+     "valid-sa-080",
+     "valid-sa-091",
+     "valid-sa-094",
+     "valid-sa-096",
+     "valid-sa-108",
+     "valid-sa-110",
+     "valid-sa-111"
+    ]
+   }
+  },
+  "java-sax": {
+   "counts": {
+    "dtd: differs": 2,
+    "dtd: matches": 247,
+    "dtd: namespaces, not compared": 12
+   },
+   "tests": {
+    "dtd: differs": [
+     "ibm-valid-P29-ibm29v01.xml",
+     "valid-sa-068"
+    ]
+   }
+  }
+ }
+}

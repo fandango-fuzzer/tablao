@@ -1,0 +1,18 @@
+[package]
+name = "rsmedia"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# WAVE drivers of the differential harness, kept apart from drivers/rust so that their
+# dependencies do not change the other formats' lock file.
+[dependencies]
+hound = "=3.5.1"
+symphonia = { version = "=0.6.1", default-features = false, features = ["wav", "pcm", "adpcm"] }
+hex = "0.4"
+serde_json = "1"
+libc = "0.2"
+
+[profile.release]
+debug = 1
+panic = "unwind"
